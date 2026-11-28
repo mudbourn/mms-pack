@@ -196,6 +196,11 @@
 				"minecraft": "*"
 			}
 		},
+		"inspectanimations": {
+			"-depends": {
+				"modmenu": "*"
+			}
+		},
 		"kielsonsapi": {
 			"-depends": {
 				"minecraft": "*"
