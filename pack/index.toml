@@ -5313,27 +5313,27 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "460ddff07b50adafe79a1c9f9a3f9822cfd0dc28d7f789654106202690f639c1"
+hash = "855cbfb359c05514dc7990804f8d510999b4e5bbe325553c7909a417fb6c95ec"
 metafile = true
 
 [[files]]
 file = "mods/mms-economy.pw.toml"
-hash = "eefdfe771e5d4838f8fe863a98bcead8c4bdd720ba880451f903afc8c59412be"
+hash = "bc69d26253ebe3ee54093b3eaeb699c4c14857f32f374c248fe34582873b951b"
 metafile = true
 
 [[files]]
 file = "mods/mms-jobs.pw.toml"
-hash = "2bc23cc21fd9fad2996bd6905b02494dce382684ecf95f32e7b64ed848b93487"
+hash = "6918c812f75a9909246ccd6c6dadb7c1139553b14f523acbd82f7e1ebcb0e5db"
 metafile = true
 
 [[files]]
 file = "mods/mms-metro.pw.toml"
-hash = "90cce36b7d7c73388fac47a3135c6c4e0c2ae188f130153ccb70cde843a0d1c4"
+hash = "ab07cb4b185e7dca3f68392eb7576a665b6555a227b3a2c9ae9131bd1a15dcee"
 metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "339e3068bd7eb3072b2faff1fd89b52b5c9399af208411a8a95a60ac70997515"
+hash = "6c2c277ce6f005d5596647083eb8213608feee1dfb538ac30f6cc5e726741919"
 metafile = true
 
 [[files]]
@@ -5343,7 +5343,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-perf.pw.toml"
-hash = "383e2d1a6fb8d8f98535f22c6e6eb9d202207920099d7dbe8814c021e5b362a3"
+hash = "577a9fff9e9ae8a1a41b064fe139784e722a495e5c2155828916cf0404dee350"
 metafile = true
 
 [[files]]

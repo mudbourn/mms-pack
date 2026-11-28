@@ -1,15 +1,15 @@
 name = "mms-economy"
-filename = "mms-economy-1.2.4.jar"
+filename = "mms-economy-1.2.5.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-economy/releases/download/v1.2.4/mms-economy-1.2.4.jar"
+url = "https://github.com/mudbourn/mms-economy/releases/download/v1.2.5/mms-economy-1.2.5.jar"
 hash-format = "sha256"
-hash = "b5e648b6a18ac24ec05b6a9b7607b29538785efa4dd11657dfb62b125c8bbfbe"
+hash = "ce777352c7ac0897e52f5ec47f62f969629c2f6eebe90e148d0f85f21f318e31"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-economy"
-tag = "v1.2.4"
+tag = "v1.2.5"
