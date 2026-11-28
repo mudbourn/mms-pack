@@ -3,11 +3,11 @@ filename = "bettercoppergolem-1.1.8.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/jb8poi1l/versions/OOroIIHp/bettercoppergolem-1.1.8.jar"
+url = "https://cdn.modrinth.com/data/jb8poi1l/versions/BZyWcyKE/bettercoppergolem-1.1.8.jar"
 hash-format = "sha512"
-hash = "bd4e6d1d25f2ba95103e20908a587cc29d498592ff7c6e1c6c35ac11072762233ee1e802438bb808a7061c0c7cfef653b897207ecc8c71c9f675ba25a1f78e33"
+hash = "d3299903ac18177b9d4e7508f50b02601d6ccd3c363f9522327fce44f999daa760ec8e1278ee637f328b07e633c3a92ced0628b515822b81c1a018f3a94c4716"
 
 [update]
 [update.modrinth]
 mod-id = "jb8poi1l"
-version = "OOroIIHp"
+version = "BZyWcyKE"

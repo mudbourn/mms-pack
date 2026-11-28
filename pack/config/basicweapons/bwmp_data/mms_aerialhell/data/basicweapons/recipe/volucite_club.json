@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "volucite_club",
+  "key": {
+    "#": "aerialhell:volucite_vibrant",
+    "/": "aerialhell:sky_stick"
+  },
+  "pattern": [
+    " #",
+    "# ",
+    "/ "
+  ],
+  "result": {
+    "id": "basicweapons:volucite_club"
+  }
+}

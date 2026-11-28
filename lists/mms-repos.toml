@@ -27,7 +27,6 @@ checkout_root = "~/Documents/GitHub"
 mms-render-common            = { role = "library" }
 
 # ── our mods ──
-mms-animation                = { role = "mod" }
 mms-vanity                   = { role = "mod" }
 mms-origins                  = { role = "mod" }
 mms-jobs                     = { role = "mod" }
@@ -36,12 +35,17 @@ mms-economy                  = { role = "mod" }
 mms-weapons                  = { role = "mod" }
 mms-combat                   = { role = "mod" }
 mms-arsenal                  = { role = "mod" }
-mms-worldgen                 = { role = "mod" }
-mms-ferrite                  = { role = "mod" }
+# mms-worldgen and mms-ferrite retired with the 26.3 move (2026-11-27): neither is in the
+# 26.3 pack, and Modrinth's Ferrite replaces mms-ferrite.
+mms-dungeons                 = { role = "mod" }
+mms-perf                     = { role = "mod" }
+mms-restrict                 = { role = "mod" }
+mms-tweaks                   = { role = "mod" }
+mms-uproot                   = { role = "mod" }
+# absolutrevive-26.3 is not released on its own: mms-tweaks embeds its jar (libs/absolutrevive-*.jar).
 # camera-glue was embedded into mms-mod-compat-support (2026-09-16) as a guarded
 # client helper; the standalone repo/jar is retired. Nothing to release here.
 mms-mod-compat-support       = { role = "mod" }
-ks-support                   = { role = "mod" }
 mms-settings                 = { role = "mod" }
 # Vertigo-ScalableLux-Compat-Backports retired 2026-09-18: the stopgap vertical
 # view-distance port was replaced in the pack by Distant Horizons (itself removed 2026-09-25).

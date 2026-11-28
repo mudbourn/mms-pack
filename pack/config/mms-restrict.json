@@ -1,0 +1,359 @@
+{
+    "bypass": {
+        "permission_level": 2
+    },
+    "sweep_mode": "delete",
+    "sweep_interval_seconds": 30,
+    "essential": {
+        "enabled": true,
+        "allow": [
+            "emote_wheel",
+            "emote_selection"
+        ]
+    },
+    "rules": [
+        {
+            "name": "weapons-replaced",
+            "match": [
+                "basicweapons:copper_hammer",
+                "basicweapons:copper_spear",
+                "basicweapons:diamond_hammer",
+                "basicweapons:diamond_spear",
+                "basicweapons:golden_hammer",
+                "basicweapons:golden_spear",
+                "basicweapons:iron_hammer",
+                "basicweapons:iron_spear",
+                "basicweapons:netherite_hammer",
+                "basicweapons:netherite_spear",
+                "basicweapons:stone_hammer",
+                "basicweapons:stone_spear",
+                "basicweapons:wooden_hammer",
+                "basicweapons:wooden_spear",
+                "expanded_weaponry:copper_dagger",
+                "expanded_weaponry:diamond_dagger",
+                "expanded_weaponry:golden_dagger",
+                "expanded_weaponry:iron_dagger",
+                "expanded_weaponry:netherite_dagger",
+                "expanded_weaponry:stone_dagger",
+                "expanded_weaponry:wooden_dagger",
+                "weaponsexpanded:copper_glaive",
+                "weaponsexpanded:copper_greatsword",
+                "weaponsexpanded:copper_hammer",
+                "weaponsexpanded:copper_hatchet",
+                "weaponsexpanded:diamond_glaive",
+                "weaponsexpanded:diamond_greatsword",
+                "weaponsexpanded:diamond_hammer",
+                "weaponsexpanded:diamond_hatchet",
+                "weaponsexpanded:golden_glaive",
+                "weaponsexpanded:golden_greatsword",
+                "weaponsexpanded:golden_hammer",
+                "weaponsexpanded:golden_hatchet",
+                "weaponsexpanded:iron_glaive",
+                "weaponsexpanded:iron_greatsword",
+                "weaponsexpanded:iron_hammer",
+                "weaponsexpanded:iron_hatchet",
+                "weaponsexpanded:longbow",
+                "weaponsexpanded:netherite_glaive",
+                "weaponsexpanded:netherite_greatsword",
+                "weaponsexpanded:netherite_hammer",
+                "weaponsexpanded:netherite_hatchet",
+                "weaponsexpanded:stone_glaive",
+                "weaponsexpanded:stone_greatsword",
+                "weaponsexpanded:stone_hammer",
+                "weaponsexpanded:stone_hatchet",
+                "weaponsexpanded:wooden_glaive",
+                "weaponsexpanded:wooden_greatsword",
+                "weaponsexpanded:wooden_hammer",
+                "weaponsexpanded:wooden_hatchet"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "use",
+                "sweep"
+            ],
+            "reason": "replaced by mms-weapons"
+        },
+        {
+            "name": "creative-embargo",
+            "match": [
+                "basicweapons:wooden_hammer",
+                "basicweapons:stone_hammer",
+                "basicweapons:copper_hammer",
+                "basicweapons:iron_hammer",
+                "basicweapons:golden_hammer",
+                "basicweapons:diamond_hammer",
+                "basicweapons:netherite_hammer",
+                "basicweapons:wooden_spear",
+                "basicweapons:stone_spear",
+                "basicweapons:copper_spear",
+                "basicweapons:iron_spear",
+                "basicweapons:golden_spear",
+                "basicweapons:diamond_spear",
+                "basicweapons:netherite_spear",
+                "expanded_weaponry:wooden_dagger",
+                "expanded_weaponry:stone_dagger",
+                "expanded_weaponry:copper_dagger",
+                "expanded_weaponry:iron_dagger",
+                "expanded_weaponry:golden_dagger",
+                "expanded_weaponry:diamond_dagger",
+                "expanded_weaponry:netherite_dagger",
+                "weaponsexpanded:wooden_hatchet",
+                "weaponsexpanded:stone_hatchet",
+                "weaponsexpanded:copper_hatchet",
+                "weaponsexpanded:iron_hatchet",
+                "weaponsexpanded:golden_hatchet",
+                "weaponsexpanded:diamond_hatchet",
+                "weaponsexpanded:netherite_hatchet",
+                "weaponsexpanded:wooden_greatsword",
+                "weaponsexpanded:stone_greatsword",
+                "weaponsexpanded:copper_greatsword",
+                "weaponsexpanded:iron_greatsword",
+                "weaponsexpanded:golden_greatsword",
+                "weaponsexpanded:diamond_greatsword",
+                "weaponsexpanded:netherite_greatsword",
+                "weaponsexpanded:wooden_hammer",
+                "weaponsexpanded:stone_hammer",
+                "weaponsexpanded:copper_hammer",
+                "weaponsexpanded:iron_hammer",
+                "weaponsexpanded:golden_hammer",
+                "weaponsexpanded:diamond_hammer",
+                "weaponsexpanded:netherite_hammer",
+                "weaponsexpanded:wooden_glaive",
+                "weaponsexpanded:stone_glaive",
+                "weaponsexpanded:copper_glaive",
+                "weaponsexpanded:iron_glaive",
+                "weaponsexpanded:golden_glaive",
+                "weaponsexpanded:diamond_glaive",
+                "weaponsexpanded:netherite_glaive",
+                "weaponsexpanded:longbow"
+            ],
+            "layers": [
+                "obtain",
+                "hide"
+            ],
+            "reason": "weapon duplicates embargoed"
+        },
+        {
+            "name": "paladins-duplicates",
+            "match": [
+                "paladins:wooden_great_hammer",
+                "paladins:stone_great_hammer",
+                "paladins:iron_great_hammer",
+                "paladins:golden_great_hammer",
+                "paladins:diamond_great_hammer",
+                "paladins:netherite_great_hammer",
+                "paladins:stone_claymore",
+                "paladins:iron_claymore",
+                "paladins:golden_claymore",
+                "paladins:diamond_claymore",
+                "paladins:netherite_claymore",
+                "paladins:iron_mace",
+                "paladins:golden_mace",
+                "paladins:diamond_mace",
+                "paladins:netherite_mace"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "duplicates existing weapons"
+        },
+        {
+            "name": "shield-morningstar-tiers",
+            "match": [
+                "weaponsexpanded:wooden_morningstar",
+                "weaponsexpanded:stone_morningstar",
+                "weaponsexpanded:copper_morningstar",
+                "weaponsexpanded:golden_morningstar",
+                "weaponsexpanded:diamond_morningstar",
+                "paladins:golden_kite_shield",
+                "paladins:diamond_kite_shield",
+                "mms_weapons:azurite_kite_shield",
+                "mms_weapons:lunatic_kite_shield",
+                "mms_weapons:magmatic_gel_kite_shield",
+                "mms_weapons:obsidian_kite_shield",
+                "mms_weapons:ruby_kite_shield",
+                "mms_weapons:shadoline_kite_shield",
+                "mms_weapons:shadow_kite_shield",
+                "mms_weapons:sky_wood_kite_shield",
+                "mms_weapons:stellar_stone_kite_shield",
+                "mms_weapons:volucite_kite_shield",
+                "mms_weapons:azurite_morningstar",
+                "mms_weapons:lunatic_morningstar",
+                "mms_weapons:magmatic_gel_morningstar",
+                "mms_weapons:obsidian_morningstar",
+                "mms_weapons:ruby_morningstar",
+                "mms_weapons:shadoline_morningstar",
+                "mms_weapons:shadow_morningstar",
+                "mms_weapons:sky_wood_morningstar",
+                "mms_weapons:stellar_stone_morningstar",
+                "mms_weapons:volucite_morningstar"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "kite shields and morningstars only in iron, netherite and phoenix, like Paladins armor"
+        },
+        {
+            "name": "hammer-tiers",
+            "match": [
+                "weaponsexpanded:wooden_warhammer",
+                "weaponsexpanded:stone_warhammer",
+                "weaponsexpanded:copper_warhammer",
+                "weaponsexpanded:golden_warhammer",
+                "weaponsexpanded:diamond_warhammer",
+                "basicweapons:tin_hammer",
+                "basicweapons:bronze_hammer",
+                "paladins:aeternium_great_hammer",
+                "paladins:aether_great_hammer",
+                "paladins:ruby_great_hammer",
+                "mms_weapons:azurite_hammer",
+                "mms_weapons:azurite_warhammer",
+                "mms_weapons:lunatic_hammer",
+                "mms_weapons:lunatic_warhammer",
+                "mms_weapons:magmatic_gel_hammer",
+                "mms_weapons:magmatic_gel_warhammer",
+                "mms_weapons:obsidian_hammer",
+                "mms_weapons:obsidian_warhammer",
+                "mms_weapons:ruby_hammer",
+                "mms_weapons:ruby_warhammer",
+                "mms_weapons:shadoline_hammer",
+                "mms_weapons:shadoline_warhammer",
+                "mms_weapons:shadow_hammer",
+                "mms_weapons:shadow_warhammer",
+                "mms_weapons:sky_wood_hammer",
+                "mms_weapons:sky_wood_warhammer",
+                "mms_weapons:stellar_stone_hammer",
+                "mms_weapons:stellar_stone_warhammer",
+                "mms_weapons:volucite_hammer",
+                "mms_weapons:volucite_warhammer",
+                "mms_weapons:heavy_hammer"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "hammers only in iron, netherite and phoenix, like Paladins armor; the hulk hammer stays as an outlier"
+        },
+        {
+            "name": "class-gear-unsmeltable",
+            "recipes": [
+                "paladins:*_from_smelting_*",
+                "paladins:*_from_blasting_*",
+                "wizards:*_from_smelting_*",
+                "wizards:*_from_blasting_*"
+            ],
+            "layers": [
+                "obtain"
+            ],
+            "reason": "Paladins and Wizards gear does not smelt back into materials, like Aerial Hell gear"
+        },
+        {
+            "name": "ddd-no-natural-gen",
+            "match": [
+                "ddd:*"
+            ],
+            "layers": [
+                "worldgen"
+            ],
+            "dimensions": [
+                "minecraft:overworld",
+                "minecraft:the_nether",
+                "minecraft:the_end"
+            ],
+            "reason": "Deadly Deadly Dungeon is sited by hand"
+        },
+        {
+            "name": "unstable-vanilla-embargo",
+            "match": [
+                "aerialhell:*",
+                "mutantmonsters:*",
+                "uselessreptile:*"
+            ],
+            "layers": [
+                "worldgen"
+            ],
+            "dimensions": [
+                "minecraft:overworld",
+                "minecraft:the_nether",
+                "minecraft:the_end"
+            ],
+            "reason": "unstable mods stay out of the vanilla dimensions"
+        },
+        {
+            "name": "alexscaves-embargo",
+            "match": [
+                "alexscaves:underground_cabin"
+            ],
+            "layers": [
+                "worldgen"
+            ],
+            "dimensions": [
+                "minecraft:overworld"
+            ],
+            "reason": "Alex's Caves is embargoed"
+        },
+        {
+            "name": "unstable-recipe-embargo",
+            "match": [
+                "uselessreptile:dragon_helmet_iron",
+                "uselessreptile:dragon_helmet_gold",
+                "uselessreptile:dragon_helmet_diamond",
+                "uselessreptile:dragon_chestplate_iron",
+                "uselessreptile:dragon_chestplate_gold",
+                "uselessreptile:dragon_chestplate_diamond",
+                "uselessreptile:dragon_tail_armor_iron",
+                "uselessreptile:dragon_tail_armor_gold",
+                "uselessreptile:dragon_tail_armor_diamond",
+                "uselessreptile:vortex_horn",
+                "uselessreptile:flute",
+                "aerialhell:iron_shuriken",
+                "aerialhell:gold_shuriken",
+                "aerialhell:diamond_shuriken",
+                "aerialhell:netherite_shuriken",
+                "aerialhell:frozen_chicken",
+                "aerialhell:vibrant_chicken",
+                "aerialhell:frozen_mutton",
+                "aerialhell:crystal_block",
+                "aerialhell:stellar_clay"
+            ],
+            "layers": [
+                "obtain"
+            ],
+            "reason": "unstable mod items are not craftable"
+        },
+        {
+            "name": "alexscaves-recipe-embargo",
+            "match": [
+                "alexscaves:cookie_block",
+                "alexscaves:metal_barrel",
+                "alexscaves:hollow_bone",
+                "alexscaves:thin_bone",
+                "alexscaves:cinder_brick",
+                "alexscaves:bone_nodule",
+                "alexscaves:fern_thatch",
+                "alexscaves:smooth_bone"
+            ],
+            "layers": [
+                "obtain"
+            ],
+            "reason": "Alex's Caves items are not craftable"
+        },
+        {
+            "name": "fantasy-armor-embargo",
+            "match": [
+                "fantasy_armor:*"
+            ],
+            "layers": [
+                "obtain",
+                "hide"
+            ],
+            "reason": "Fantasy Armor is vanity only, given by mms-vanity kits"
+        }
+    ]
+}

@@ -5,5 +5,8 @@
   "waila:vanilla": true,
   "waila:harvest": true,
   "waila:extra": true,
-  "waila:fabric": true
+  "waila:fabric": true,
+  "mms_weapons:origin": true,
+  "netherdescent:plugin": true,
+  "mms_dungeons:mimic_disguise": true
 }

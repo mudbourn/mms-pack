@@ -21,7 +21,7 @@ defaultGlobalExecutorParallelismExpression = "default"
 # (Default: 8) Configures the parallelism of global executor
 globalExecutorParallelism = "default"
 # ================================================================
-# (Default: LOW) Sets the thread priority preset for worker threads
+# (Default: LOWER) Sets the thread priority preset for worker threads
 # 
 # Available presets:
 # - UNSET: do not touch any thread priority settings, restores legacy behavior
@@ -31,26 +31,37 @@ globalExecutorParallelism = "default"
 #   MacOS: priority=30
 #   FreeBSD: priority=12
 # - LOW:
-#   Linux: SCHED_BATCH, nice=3
-#   Windows: Below Normal priority, enable power throttling
+#   Linux: SCHED_BATCH, nice=2
+#   Windows: Lowest priority
 #   MacOS: priority=28
 #   FreeBSD: priority=6
 # - LOWER
-#   Linux: SCHED_BATCH, nice=8
+#   Linux: SCHED_BATCH, nice=5, prefers efficiency cores if available
 #   Windows: Lowest priority, enable power throttling
 #   MacOS: priority=23
 #   FreeBSD: priority=3
 # - LOWEST
-#   Linux: SCHED_BATCH, nice=16
+#   Linux: SCHED_BATCH, nice=12, prefers efficiency cores if available
 #   Windows: Idle priority, enable power throttling
 #   MacOS: priority=15
 #   FreeBSD: priority=0
 # 
-# Defaults to LOW on clients and BELOW_NORMAL for dedicated servers
+# "prefer efficiency cores" on Linux requires Linux 5.3+ on x86, x86_64, arm, arm64
+# "enable power throttling" on Windows requires Windows 8 or newer, ideally Windows 11 or newer
+# 
+# Defaults to LOWER on clients and BELOW_NORMAL for dedicated servers
 # 
 # Please preserve quotes so the config don't break
 # 
 threadPoolPriorityPreset = "default"
+# ================================================================
+# (Default: true) Whether to attempt to apply boosting for the render thread on the client
+# 
+# Currently works on:
+# - Linux 5.3+ on x86, x86_64, arm, arm64
+# - Windows 8 or newer
+# 
+applyBoostingForRenderThread = "default"
 
 [fixes]
 	# ================================================================
@@ -77,10 +88,10 @@ threadPoolPriorityPreset = "default"
 		# ================================================================
 		# (Default: true) Whether to modify maximum view distance
 		# Set to false for the following reasons: 
-		# Incompatible with bobby@5.2.11.1+mc1.21.11 (*) (defined in c2me) 
+		# Incompatible with bobby@5.2.16+mc26.3 (*) (defined in c2me) 
 		enabled = "default"
 		# ================================================================
-		# (Default: 66) Max render distance allowed in game options
+		# (Default: 56) Max render distance allowed in game options
 		maxViewDistance = "default"
 		# ================================================================
 		# (Default: true) Enable client-side support for extended render distance protocol (c2me:ext_render_distance_v1)
@@ -133,7 +144,7 @@ threadPoolPriorityPreset = "default"
 	# (may cause incompatibility with other mods)
 	# 
 	# Set to false for the following reasons: 
-	# Incompatible with architectury@19.0.1 (*) (defined in c2me) 
+	# Incompatible with architectury@22.0.6 (*) (defined in c2me) 
 	gcFreeChunkSerializer = "default"
 	# ================================================================
 	# (Default: true) Whether to use the optimized implementation of IO system
@@ -145,35 +156,23 @@ threadPoolPriorityPreset = "default"
 	# (may cause incompatibility with other mods)
 	optimizeAquifer = "default"
 	# ================================================================
-	# (Default: true) Whether to enable End Biome Cache to accelerate The End worldgen 
-	# This is no longer included in lithium-fabric 
-	# (may cause incompatibility with other mods)
-	# 
-	useEndBiomeCache = "default"
-	# ================================================================
 	# (Default: true) Whether to enable StructureWeightSampler optimizations to accelerate world generation
 	# 
 	optimizeStructureWeightSampler = "default"
-	# ================================================================
-	# (Default: true) Whether to use density function compiler to accelerate world generation
-	# 
-	# Density function: https://minecraft.wiki/w/Density_function
-	# 
-	# This functionality compiles density functions from world generation
-	# datapacks (including vanilla generation) to JVM bytecode to increase
-	# performance by allowing JVM JIT to better optimize the code
-	# 
-	# Currently, all functions provided by vanilla are implemented.
-	# Chunk upgrades from pre-1.18 versions are not implemented and will
-	# fall back to the unoptimized version of density functions.
-	# 
-	useDensityFunctionCompiler = "default"
-	# ================================================================
-	# (Default: true) Enables the built-in integrations with other worldgen mods in density function compiler.
-	# 
-	# Depends on vanillaWorldGenOptimizations.useDensityFunctionCompiler
-	# 
-	enableBuiltinDFCIntegrations = "default"
+
+	[vanillaWorldGenOptimizations.nativeAcceleration]
+		# ================================================================
+		# (Default: false) Enable the use of AVX512 for native acceleration
+		# 
+		# Currently, AVX512 implementation is generally slower than AVX2 implementations.
+		# If you ever decide to enable this, make sure you have verified that
+		# AVX512 implementations are faster on your machine.
+		# 
+		allowAVX512 = "default"
+		# ================================================================
+		# (Default: true) Enable the use of bundled native libraries to accelerate world generation
+		# 
+		enabled = "default"
 
 [generalOptimizations]
 	# ================================================================
@@ -280,3 +279,10 @@ threadPoolPriorityPreset = "default"
 	# Do not change this unless you know what you are doing
 	# 
 	delayFullChunkEvents = "default"
+	# ================================================================
+	# (Default: false) Whether to attempt to propagate chunk system errors as crashes
+	# 
+	# Not all errors can be detected and not all detected errors can be propagated,
+	# but this should cover most of them.
+	# 
+	crashEagerlyOnError = "default"

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "/": "aerialhell:sky_stick",
+    "O": "aerialhell:azurite_crystal"
+  },
+  "pattern": [
+    " OO",
+    "O/ ",
+    "/  "
+  ],
+  "result": {
+    "id": "basicweapons:azurite_glaive"
+  }
+}

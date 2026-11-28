@@ -1,13 +1,13 @@
 name = "Inspect Animations"
-filename = "inspectanimations-0.2.7-fabric+1.21.11.jar"
+filename = "inspectanimations-0.2.7-fabric+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fRpkaLG9/versions/6LieFVBW/inspectanimations-0.2.7-fabric%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/fRpkaLG9/versions/QnEfoNEp/inspectanimations-0.2.7-fabric%2B26.3.jar"
 hash-format = "sha512"
-hash = "f43281bdd72c5ec3d45f1a57cf2a56ecc4e5c87e04f13a3e258ac9da3f3d15810c38d10fd980743d4f0f0d506bb85d4e6036b3c549d45f9e6027cdafd25d7180"
+hash = "537800404663cc3b4e78f520589fd2185e3b9bab5cd28f90de5d2bd62503510af2ae2d1df22fd820efc71ffde504dac60b97721199f00c0d94d8f3814558d7b1"
 
 [update]
 [update.modrinth]
 mod-id = "fRpkaLG9"
-version = "6LieFVBW"
+version = "QnEfoNEp"

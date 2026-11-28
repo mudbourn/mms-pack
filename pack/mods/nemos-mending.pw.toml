@@ -1,13 +1,13 @@
 name = "Nemo's Mending"
-filename = "nemos-mending-Fabric-1.21.11-1.1.2.jar"
+filename = "nemos-mending-Fabric-26.3-1.1.2.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/D9vJXeSm/versions/lqFeqIDE/nemos-mending-Fabric-1.21.11-1.1.2.jar"
+url = "https://cdn.modrinth.com/data/D9vJXeSm/versions/QV7Hf05u/nemos-mending-Fabric-26.3-1.1.2.jar"
 hash-format = "sha512"
-hash = "13043f8af121b0ae68d3bab074db9cb918fc55f809dd3916b2c94bb427c2a759952169d291708e61a4b4e676f210e686c65c968b8d390851e11bbca8b3dd3d51"
+hash = "2f24c0c8ae0d8d20ffca5baedea0f15ad7aaaa92dd4070f56b1efe5d6e617f029a10512e1a5051bb3dc012e6133143260ea68ba288efa294095c6af2f40ba7ef"
 
 [update]
 [update.modrinth]
 mod-id = "D9vJXeSm"
-version = "lqFeqIDE"
+version = "QV7Hf05u"

@@ -1,13 +1,13 @@
 name = "Stackable"
-filename = "stackable-fabric-1.21.11-2.0.5.jar"
+filename = "stackable-fabric-26.3-2.1.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Bc74RbD1/versions/gFCpw5gZ/stackable-fabric-1.21.11-2.0.5.jar"
+url = "https://cdn.modrinth.com/data/Bc74RbD1/versions/9oHyLSTb/stackable-fabric-26.3-2.1.1.jar"
 hash-format = "sha512"
-hash = "3f1b66bbae3be563c76f6dec6b8a63adb2e2ca26bb7a5148b6eb1bb4520d31f0a0310506208fbf823f1ac31766e8c751795bf9892c0391ee47f00268daa777ea"
+hash = "dae44e5c41e8f50342da068a8ff913761012ad0bbfaf9994a8c9dcd15f6feebeef9ae10a6d8274f94eb32e56777656d546fc3d5d9d2e86d4f9fe433ca114f1e0"
 
 [update]
 [update.modrinth]
 mod-id = "Bc74RbD1"
-version = "gFCpw5gZ"
+version = "9oHyLSTb"

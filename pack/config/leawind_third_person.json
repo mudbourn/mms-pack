@@ -2,17 +2,17 @@
   "schemaVersion": 2,
   "camera": {
     "normal": {
-      "distance": 0.5629499534213118,
-      "offsetX": -0.5013437755320372,
-      "offsetY": -0.055192189275957246,
+      "distance": 0.5507717149151707,
+      "offsetX": -0.7542013610747973,
+      "offsetY": 0.024026175246709483,
       "centeredOffsetY": -0.254,
       "fovMultiplier": 1.0,
       "centered": false
     },
     "aiming": {
       "distance": 0.448,
-      "offsetX": -1.0,
-      "offsetY": -0.3900365825704383,
+      "offsetX": -0.8708836561645453,
+      "offsetY": -0.26752679300915344,
       "centeredOffsetY": -0.43,
       "fovMultiplier": 0.9,
       "centered": false
@@ -39,21 +39,16 @@
     }
   },
   "aiming": {
-    "smartAiming": true,
-    "useToAimItemPatterns": [
-      "minecraft:bow",
-      "minecraft:crossbow",
-      "expanded_weaponry:slingshot"
-    ]
+    "smartAiming": true
   },
   "player": {
     "normalMode": "camera_crosshair",
     "autoRotateInteracting": true,
     "doNotRotateWhenEating": true,
-    "raycastOrigin": "player_eye"
+    "raycastOrigin": "camera"
   },
   "sound": {
-    "centerCameraEntitySounds": true
+    "centerCameraEntitySounds": false
   },
   "hud": {
     "crosshair": "always",

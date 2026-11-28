@@ -1,0 +1,37 @@
+{
+	"cavern_abandoned_portal": {
+		"salt": 731902211,
+		"separation": 48,
+		"spacing": 64
+	},
+	"ddd_dungeons": {
+		"salt": 518203377,
+		"separation": 126,
+		"spacing": 160
+	},
+	"ddd_dungeons_deepslate": {
+		"salt": 518203378,
+		"separation": 126,
+		"spacing": 160
+	},
+	"kobold_den": {
+		"salt": 278731254,
+		"separation": 8,
+		"spacing": 12
+	},
+	"kobold_den_pirate": {
+		"salt": 778910456,
+		"separation": 12,
+		"spacing": 21
+	},
+	"orpiment_arid_sanctum": {
+		"salt": 337020949,
+		"separation": 34,
+		"spacing": 47
+	},
+	"orpiment_catacombs": {
+		"salt": 379202080,
+		"separation": 56,
+		"spacing": 75
+	}
+}

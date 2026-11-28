@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"mms_weapons:arsonist_katana"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"fluid":"minecraft:lava"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"basicweapons:netherite_glaive"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

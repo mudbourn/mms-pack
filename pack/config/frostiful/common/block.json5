@@ -1,0 +1,20 @@
+{
+	// When enabled, icicles hanging from a ceiling will have a chance to become unstable and fall.
+	enableIcicleInstability: true,
+	// If icicle instability is enabled, multiplies the chance that an icicle hanging from a ceiling will become unstable and fall. Must be at least 0.
+	icicleInstabilityChanceMultiplier: 1.0,
+	// Multiplies the chance that an icicle hanging from a ceiling will attempt to grow. Must be at least 0.
+	icicleGrowthChanceMultiplier: 1.0,
+	// Multiplies the duration that a Hot Sun Lichen will burn a warm entity that touches it. Must be at least 0.
+	sunLichenBurnTimeMultiplier: 1.0,
+	// Multiplies the duration of the Warming effect that Sun Lichen will apply to any entity that touches it. Must be at least 0.
+	sunLichenEffectTimeMultiplier: 1.0,
+	// When enabled, players can right-click any lit campfire with a burnable log to receive the Warmth and Warmhearted mob effects.
+	enableCampfireLogs: true,
+	// Multiplies the range of the Warmth effect applied to entities around a Campfire, after adding a log. The base range is 10 blocks. Must be at least 0.
+	campfireWarmthSearchRadiusMultiplier: 1.0,
+	// Multiplies the duration of the Warming effect that will be applied to entities near a campfire when a log is added to it. Must be at least 0.
+	campfireWarmingTimeMultiplier: 1.0,
+	// Multiplies the duration of the Warmhearted effect that will be applied to entities near a campfire when a log is added to it. Must be at least 0.
+	campfireWarmheartedTimeMultiplier: 1.0
+}

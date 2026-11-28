@@ -3,8 +3,10 @@
   "countPvE": false,
   "bodyLingerTicks": 600,
   "bodyForceLoad": true,
+  "nerfLogoutGear": true,
+  "nerfPvpEnchants": true,
   "hudUpdateInterval": 10,
-  "streakDecayTicks": 1200,
+  "streakDecayTicks": 200,
   "streakDecayAmount": 1,
   "streakTiersVersion": 6,
   "streakTiers": [

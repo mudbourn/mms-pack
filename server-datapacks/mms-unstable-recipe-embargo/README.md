@@ -94,3 +94,19 @@ the audit on update rather than assuming this list still holds.
 The 706 untouched recipes are only safe for as long as the other two packs hold.
 If a quarantined mod is ever promoted, or its spawns/structures re-enabled, this
 pack stops being sufficient on its own.
+
+## Fantasy Armor (`fantasy_armor`)
+
+Fantasy Armor is installed only so mms-vanity can hand out its sets as vanity
+kits (`FantasyArmorVanity`). Players must not be able to craft the real,
+stat-bearing armor.
+
+Its only obtain route is crafting: every set piece is a smithing upgrade of a
+netherite piece with a Moon Crystal (honeycomb template), and the Moon Crystal
+is crafted from vanilla ingredients (8 glow ink sacs around an amethyst shard).
+The mod adds no loot or trades.
+
+**121 recipes** are stubbed: `moon_crystal` and all 120
+`<set>_<helmet|chestplate|leggings|boots>` smithing recipes. The 120
+`*_dyed` `crafting_dye` recipes are left alone. They need an existing Fantasy
+Armor piece as input, so they only ever recolour a vanity piece.

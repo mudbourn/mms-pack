@@ -75,6 +75,10 @@ bump_version() {
                 minor) m=$((m + 1)); p=0 ;;
                 patch) p=$((p + 1)) ;;
             esac
+            # Each part stays 0-9: every 10 rolls into the part to its left
+            # (0.1.9 -patch-> 0.2.0, 0.9.9 -patch-> 1.0.0).
+            m=$((m + p / 10)); p=$((p % 10))
+            M=$((M + m / 10)); m=$((m % 10))
             printf '%s.%s.%s\n' "$M" "$m" "$p"
             ;;
         *)

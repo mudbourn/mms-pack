@@ -1,13 +1,13 @@
 name = "Alex's Caves Continued"
-filename = "alexscaves-1.1.3-fabric+1.21.11.jar"
+filename = "alexscaves-1.1.3-fabric+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cO2CvXug/versions/oOlR5ny2/alexscaves-1.1.3-fabric%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/cO2CvXug/versions/dq5bmMF9/alexscaves-1.1.3-fabric%2B26.3.jar"
 hash-format = "sha512"
-hash = "ec8e6b11cfe6339d771728b436251f2cbd3314d836d3668b2bca54b548fbb99070de722d908a0c7c0f27b1ae05c0baa536e8762f962c67e7fafa1f7fbb940313"
+hash = "4427428e0fe178ab33070ff5f7f30de9c7c19e9614c756213b1efac9673ff937048ffa11339a3ea9150bca6cac307d257101c3bc572de23fdffc2903493cf3c6"
 
 [update]
 [update.modrinth]
 mod-id = "cO2CvXug"
-version = "oOlR5ny2"
+version = "dq5bmMF9"

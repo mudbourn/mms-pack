@@ -11,7 +11,7 @@ particles:1
 renderClouds:"fast"
 cloudRange:32
 renderDistance:8
-simulationDistance:6
+simulationDistance:8
 weatherRadius:5
 advancedItemTooltips:true
 darkMojangStudiosBackground:true
@@ -19,7 +19,7 @@ guiScale:3
 joinedFirstServer:true
 onboardAccessibility:true
 operatorItemsTab:true
-resourcePacks:["vanilla","file/FreshAnimations_v1.10.4","file/FA+Spiders-v2.2","file/FA+Emissive-v1.6","file/FA+Details-v2.2.1","file/FA+Creepers-v2.1","file/FA+All_Extensions-v1.8.1","controlify:legacy_console","file/Mod Menu Helper","file/Chat Reporting Helper","continuity:glass_pane_culling_fix","file/FA+Objects-v2.1.2","file/Better-Leaves-9.5","file/Freshly Modded 3.0.3","file/Semos Animations Lib 2.0.3","file/Fresh Patch - Variants and Ventures","file/DetailedAnimationsV0.19","file/jobsplus_renames","file/lowlands-vanity","mms_combat:weapon_models","chloride:solid_chests","chloride:solid_beds","file/toheee1234\u0027s Better Combat Animations"]
+resourcePacks:["vanilla","file/FreshAnimations_v1.10.4","file/FA+Spiders-v2.2","file/FA+Emissive-v1.6","file/FA+Details-v2.2.1","file/FA+Creepers-v2.1","file/FA+All_Extensions-v1.8.1","controlify:legacy_console","file/Mod Menu Helper","file/Chat Reporting Helper","continuity:glass_pane_culling_fix","file/FA+Objects-v2.1.2","file/Better-Leaves-9.5","file/Freshly Modded 3.0.3","file/Semos Animations Lib 2.0.3","file/Fresh Patch - Variants and Ventures","file/DetailedAnimationsV0.19","file/jobsplus_renames","file/aerialhell-trident-3d","file/lowlands-vanity","chloride:solid_chests","chloride:solid_beds","file/bountifulfish-anchor-3d","file/bountifulfish-tuna-3d","file/toheee1234\u0027s Better Combat Animations"]
 incompatibleResourcePacks:[]
 skipMultiplayerWarning:true
 telemetryOptInExtra:false
@@ -32,9 +32,3 @@ key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_key.fabricskyboxes.toggle:key.keyboard.unknown
 key_key.optigui.inspect:key.keyboard.unknown
 key_key.bigshot.take_screenshot_2x:key.keyboard.f9
-key_key.mms_economy.open_hub:key.keyboard.unknown
-key_gui.xaero_pac_key_open_menu:key.keyboard.unknown
-key_gui.xaero_minimap_settings:key.keyboard.unknown
-key_key.origins.view_origin:key.keyboard.unknown
-key_key.opacui.open_party_screen:key.keyboard.unknown
-key_key.mms_settings.open_hub:key.keyboard.semicolon

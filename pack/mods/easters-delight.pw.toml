@@ -1,13 +1,13 @@
 name = "Easter's Delight"
-filename = "eastersdelight-fabric-1.21.11-1.1.0.jar"
+filename = "eastersdelight-fabric-26.3-1.3.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Eg1DyRej/versions/ypah16tt/eastersdelight-fabric-1.21.11-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/Eg1DyRej/versions/llCPGpxJ/eastersdelight-fabric-26.3-1.3.1.jar"
 hash-format = "sha512"
-hash = "7f47fc1f4b6e3847da564f67bf5e502929dd4a0058becbc12a65ad1efe9d14e8c6dc39f9131c4fba601f279a5b2292e0bf11cdfbd79b10da6161f9cd7eb1cacc"
+hash = "a5b50e92da4dd82b4c2f1f649900318242a44a2d8f6143036e8ceb874fbcf109d198469d6d1136a1798139fcbf880e033130c77787c6155ff5c0f3cbf48f3cca"
 
 [update]
 [update.modrinth]
 mod-id = "Eg1DyRej"
-version = "ypah16tt"
+version = "llCPGpxJ"

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "/": "aerialhell:sky_stick",
+    "^": "aerialhell:obsidian_shard"
+  },
+  "pattern": [
+    "  ^",
+    " ^ ",
+    "/  "
+  ],
+  "result": {
+    "id": "basicweapons:obsidian_pike"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "lunatic_club",
+  "key": {
+    "#": "aerialhell:lunatic_crystal",
+    "/": "aerialhell:sky_stick"
+  },
+  "pattern": [
+    "# ",
+    " #",
+    " /"
+  ],
+  "result": {
+    "id": "basicweapons:lunatic_club"
+  }
+}

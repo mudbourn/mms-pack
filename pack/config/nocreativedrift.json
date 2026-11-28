@@ -1,5 +1,5 @@
 {
-  "disableVerticalDrift": true,
+  "disableVerticalDrift": false,
   "enableToggleKeyBind": false,
   "saveConfigOnToggle": false,
   "enableHudMessage": false,

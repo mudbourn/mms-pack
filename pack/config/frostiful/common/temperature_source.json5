@@ -1,0 +1,32 @@
+{
+	// Multiplies the final temperature point change of all non-environment heating sources like fire and sun lichen.
+	heatingMultiplier: 1.0,
+	// Multiplies the final temperature point change of all non-environment cooling sources like powder snow and glacial arrows.
+	coolingMultiplier: 1.0,
+	// Multiplies the cooling applied to entities in powder snow each tick.
+	powderSnowTemperatureChangeMultiplier: 1.0,
+	// Multiplies the number of temperature points the Frostologer removes from nearby entities each tick when casting their Blizzard spell.
+	frostologerBlizzardPlayerTemperatureChangeMultiplier: 1.0,
+	// Multiplies cooling applied by a Packed Snowball to a target when hit.
+	packedSnowballTemperatureChangeMultiplier: 1.0,
+	// Multiplies the cooling applied to a target struck by a Glacial Arrow.
+	glacialArrowTemperatureChangeMultiplier: 1.0,
+	// Multiplies the cooling applied to a target struck by a Thrown Icicle.
+	thrownIcicleTemperatureChangeMultiplier: 1.0,
+	// Multiplies the cooling applied to a target that falls on an icicle or is struck by a falling icicle.
+	icicleCollisionTemperatureChangeMultiplier: 1.0,
+	// Multiplies the cooling applied to entities that collide with Freezing Wind.
+	freezingWindTemperatureChangeMultiplier: 1.0,
+	// Multiplies the freezing applied to entities with the Freezing effect each tick. The Freezing effect decreases the temperature of cold entities by 5% per second. Must be at least 0.
+	freezingMobEffectTemperatureChangeMultiplier: 1.0,
+	// Multiplies the heating applied to entities with the Warming effect each tick. The Warming effect increases the temperature of cold entities by 5% per second. It does not apply to warm entities and is thus strictly beneficial. Must be at least 0.
+	warmingMobEffectTemperatureChangeMultiplier: 1.0,
+	// Multiplies the heating applied each tick to underwater entities with the Conduit Power effect.
+	conduitPowerTemperatureChangeMultiplier: 1.0,
+	// Multiplies the heating applied each tick to entities that are standing on hot floor blocks like Magma.
+	hotFloorTemperatureChangeMultiplier: 1.0,
+	// Multiplies the heating applied each tick to entities that are on fire.
+	onFireTemperatureChangeMultiplier: 1.0,
+	// Multiplies the heating applied each tick to entities standing in an area with high artificial/block light.
+	lightTemperatureChangeMultiplier: 1.0
+}

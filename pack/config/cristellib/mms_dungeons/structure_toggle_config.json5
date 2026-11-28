@@ -1,0 +1,32 @@
+{
+	"cavern_abandoned_portal": {
+		"cavern_abandoned_portal": true
+	},
+	"ddd_labyrinth": {
+		"ddd_labyrinth": true,
+		"ddd_labyrinth_desert": true,
+		"ddd_labyrinth_frozen": true
+	},
+	"ddd_labyrinth_deep": {
+		"ddd_labyrinth_deep": true,
+		"ddd_labyrinth_desert_deep": true,
+		"ddd_labyrinth_frozen_deep": true
+	},
+	"ddd_labyrinth_sanctuary": {
+		"ddd_labyrinth_desert_sanctuary": true,
+		"ddd_labyrinth_frozen_sanctuary": true,
+		"ddd_labyrinth_sanctuary": true
+	},
+	"kobold_den": {
+		"kobold_den": true
+	},
+	"kobold_den_pirate": {
+		"kobold_den_pirate": true
+	},
+	"orpiment_arid_sanctum": {
+		"orpiment_arid_sanctum": true
+	},
+	"orpiment_catacombs": {
+		"orpiment_catacombs": true
+	}
+}

@@ -1,13 +1,13 @@
 name = "TrashSlot"
-filename = "trashslot-fabric-1.21.11-21.11.4.jar"
+filename = "trashslot-fabric-26.3-26.3.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vRYk0bv7/versions/h27RWnjv/trashslot-fabric-1.21.11-21.11.4.jar"
+url = "https://cdn.modrinth.com/data/vRYk0bv7/versions/q7WqRzFd/trashslot-fabric-26.3-26.3.0.2.jar"
 hash-format = "sha512"
-hash = "9bc79b2b81735c764a9dcf72544decb6fccb08070ca2c0b73a3f8d3d9e16611fa66969cdfeeb68924f23c00c8214c19996fa8258499cfb2377cf7b66d2387aa1"
+hash = "645c6d48e90ceb4e21373a9dba77c56544ab386d2ae2ed3e83fdadab126038e6778ce12007cb012c71d6455c8af7c61eab8d4fe82038d5a6e64d4dad77f271ac"
 
 [update]
 [update.modrinth]
 mod-id = "vRYk0bv7"
-version = "h27RWnjv"
+version = "q7WqRzFd"

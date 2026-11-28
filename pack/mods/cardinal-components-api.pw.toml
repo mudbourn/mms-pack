@@ -1,13 +1,13 @@
 name = "Cardinal Components API"
-filename = "cardinal-components-api-7.3.2.jar"
+filename = "cardinal-components-api-8.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/K01OU20C/versions/HZMLTuxY/cardinal-components-api-7.3.2.jar"
+url = "https://cdn.modrinth.com/data/K01OU20C/versions/TPEXA0ew/cardinal-components-api-8.1.0.jar"
 hash-format = "sha512"
-hash = "8a97604b1d34bc66231f4b10e4394325297e55340cf0abce49e63fea5be9a5983907f7cfa22464b5a643f95eaaae7b1c258e8c95119d526fbe7289a99e9c94d6"
+hash = "8507faea758d820ebddedb2ff087510ac52f262b14fba7b2d2fee2fbb731bee819e253cdaaefcb580f281f2d14b081dc06f2fdb9b78e73664f3a42065be7459c"
 
 [update]
 [update.modrinth]
 mod-id = "K01OU20C"
-version = "HZMLTuxY"
+version = "TPEXA0ew"

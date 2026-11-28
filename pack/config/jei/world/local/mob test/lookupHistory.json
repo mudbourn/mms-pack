@@ -1,0 +1,12 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"origins:orb_of_origin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mms_jobs:orb_of_occupation"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:bedrock"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"wizards:staff_netherite_fire"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mms_dungeons:human_spawn_egg"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mms_weapons:phoenix_shield"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:poplar_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:dark_oak_fence"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mms_weapons:heavy_phoenix_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

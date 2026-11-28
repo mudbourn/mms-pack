@@ -1,13 +1,13 @@
 name = "bad packets"
-filename = "badpackets-fabric-0.11.2.jar"
+filename = "badpackets-fabric-0.12.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ftdbN0KK/versions/SZTlaMHp/badpackets-fabric-0.11.2.jar"
+url = "https://cdn.modrinth.com/data/ftdbN0KK/versions/1Gg68vyY/badpackets-fabric-0.12.3.jar"
 hash-format = "sha512"
-hash = "edcdcda86958194f3b822ff8aed2d8e8830b62763d33bd713a8955a6ecbd8280f17de1a9753917538bda029f5ecd77d2254b652e630eb29a9ebba015931746d0"
+hash = "b838a763c04cee043a3d0844186fa27e6c67dd1b7e4f9bdcdb7d32823784056c357813ef3351e1436faf703ac3b2abb007b34e80b86b44accd50d18828bdd339"
 
 [update]
 [update.modrinth]
 mod-id = "ftdbN0KK"
-version = "SZTlaMHp"
+version = "1Gg68vyY"

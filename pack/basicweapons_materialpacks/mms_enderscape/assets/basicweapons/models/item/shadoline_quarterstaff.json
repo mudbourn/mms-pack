@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "basicweapons:item/shadoline_quarterstaff"
+  }
+}

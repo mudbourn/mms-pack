@@ -1,0 +1,20 @@
+{
+  "inviteSeconds": 60,
+  "hudEnabled": true,
+  "hudHorizontal": "left",
+  "hudVertical": "middle",
+  "hudOffsetX": 4,
+  "hudOffsetY": 0,
+  "syncIntervalTicks": 5,
+  "outlineDistance": 256.0,
+  "alertSeconds": 5,
+  "alertCooldownTicks": 40,
+  "portalWarningRadius": 64.0,
+  "portalBlastPower": 6.0,
+  "deepRebuildDays": 3.0,
+  "deepRebuildForceHours": 6.0,
+  "deepRebuildCountdownSeconds": 300,
+  "deepRebuildUnloadSeconds": 30,
+  "mercenaryCoverChance": 0.3,
+  "betterCombatMobSwings": true
+}

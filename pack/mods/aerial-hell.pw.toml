@@ -1,14 +1,13 @@
 name = "Aerial Hell"
-filename = "aerialhell-0.7.7.9_fabric1.21.11.jar"
+filename = "aerialhell-0.7.9_fabric26.3.jar"
 side = "both"
-pin = true
 
 [download]
-url = "https://cdn.modrinth.com/data/hvaVU41U/versions/3Qa1vOwf/aerialhell-0.7.7.9_fabric1.21.11.jar"
+url = "https://cdn.modrinth.com/data/hvaVU41U/versions/nshV2jyf/aerialhell-0.7.9_fabric26.3.jar"
 hash-format = "sha512"
-hash = "373e5cc636c7ef3bc10c14bdeafd83f5364104817a96666100e9b7a2b4e727a5986c0e2f1c9ded1b16c04423e1f51bda4cd272b0ac503abccf9fb720dfac486c"
+hash = "0e973987e35542273c89ca131e34c8fde78510f3787589f8bf2b12f362d42a52de78563dbfbde07067b51ca66f918ac53137b5f450aff9772680837daf30d043"
 
 [update]
 [update.modrinth]
 mod-id = "hvaVU41U"
-version = "3Qa1vOwf"
+version = "nshV2jyf"

@@ -3,11 +3,11 @@ filename = "deadly-deadly-dungeon-1.0.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/H1POBnTh/versions/4qS84CL2/deadly-deadly-dungeon-1.0.6.jar"
+url = "https://cdn.modrinth.com/data/H1POBnTh/versions/RBo0UYF5/deadly-deadly-dungeon-1.0.6.jar"
 hash-format = "sha512"
-hash = "8e513501332f51b3e50cb55754a46a58dbb86e85b1bbc9d8ed7df18d3fa96fa00a3768da8587ad7aed2e9713b91a4809b1ada985c1864363dd32ee2119c9358d"
+hash = "33c1c2f22e867dbdd965bd1c8c324080add56b98979c9fcd3d32863a2109ab96ae2e1656850eeea2c090743a3bd760c55e549ba2714da1a19d667bc3bda37487"
 
 [update]
 [update.modrinth]
 mod-id = "H1POBnTh"
-version = "4qS84CL2"
+version = "RBo0UYF5"

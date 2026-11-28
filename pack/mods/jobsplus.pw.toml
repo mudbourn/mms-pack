@@ -1,13 +1,13 @@
 name = "Jobs+"
-filename = "jobsplus-19.1.2-fabric.jar"
+filename = "jobsplus-fabric-21.2.5.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hxGLlCnq/versions/OwdOmog1/jobsplus-19.1.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/hxGLlCnq/versions/8v0484qJ/jobsplus-fabric-21.2.5.jar"
 hash-format = "sha512"
-hash = "95255da88e4db36b0614537d8ced266024bc8a8670edf611f61f14d374c1dce06e42550afba26b7782ca6b8c177135c9cd41dbb1fcb182bbd7a96a08bcfca4eb"
+hash = "356ade237ac58027aa26081cf2eb8f70b59d591dc779679e76ea786e4e7e8b52e50a9e1b8cabfeeaeb47d1dd33c57f2c84bedc08e45561d331b2bae42dda961f"
 
 [update]
 [update.modrinth]
 mod-id = "hxGLlCnq"
-version = "OwdOmog1"
+version = "8v0484qJ"

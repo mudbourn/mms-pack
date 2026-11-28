@@ -46,8 +46,8 @@
     }
   },
   "debug": {
-    "enableStructureCenterPosRender": true,
-    "displayStructureCenterPosInfo": true,
+    "enableStructureCenterPosRender": false,
+    "displayStructureCenterPosInfo": false,
     "structureCenterPosRangeLimit": 64,
     "spawnBeaconAtShoal": false
   }

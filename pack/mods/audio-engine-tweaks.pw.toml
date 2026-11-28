@@ -1,13 +1,13 @@
 name = "Audio Engine Tweaks"
-filename = "audio_engine_tweaks-1.2.13+MC1.21.11 build 3.jar"
+filename = "audio_engine_tweaks-1.2.16+MC26.3 build 2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/DZ81JNQ1/versions/FrCzUhaB/audio_engine_tweaks-1.2.13%2BMC1.21.11%20build%203.jar"
+url = "https://cdn.modrinth.com/data/DZ81JNQ1/versions/tvigy9QA/audio_engine_tweaks-1.2.16%2BMC26.3%20build%202.jar"
 hash-format = "sha512"
-hash = "230de5f7b1f3cbf287eaab5367c3cf75bf57fca0364e571e31ef635e0c7964906d77c9a59ccac0928856f20619009a7e6a2f7c54588583c70eba21b39081bb8c"
+hash = "3300d6229a5a2153c77188fe11a11cc91d2650b3b5228dfcfd4c7089e6859bd617862e82e0019d930f30f566f997b922711701b3cba8ca5753fc0dd42581dfc8"
 
 [update]
 [update.modrinth]
 mod-id = "DZ81JNQ1"
-version = "FrCzUhaB"
+version = "tvigy9QA"

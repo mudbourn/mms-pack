@@ -1,13 +1,13 @@
 name = "Easy Craft of Chainmail Armor"
-filename = "CraftableChainmail-1.21.11-1.7.3.jar"
+filename = "CraftableChainmailArmor-fabric-26.3-3.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/3kDEXeHU/versions/MM28eWti/CraftableChainmail-1.21.11-1.7.3.jar"
+url = "https://cdn.modrinth.com/data/3kDEXeHU/versions/I75qXBzp/CraftableChainmailArmor-fabric-26.3-3.4.1.jar"
 hash-format = "sha512"
-hash = "ac5c52dab9847659a74c0bf3e57a75df283a57dffbbf4709ab421a514db46d9122fc325a07f0fc8066b35cdfafbada12239dc7de2dfb9dddd7e862bc2f828aee"
+hash = "278a35719d70841d412bb4fedd1950ca0037a7972c1a9cce6146e9091e0adbc7d0bf493dae86965992927596d70c5387680f0811dd8b57dea312c7f60c9dd0a6"
 
 [update]
 [update.modrinth]
 mod-id = "3kDEXeHU"
-version = "MM28eWti"
+version = "I75qXBzp"

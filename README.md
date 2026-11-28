@@ -1,6 +1,6 @@
 # MMS Live: Minecraft Modpack
 
-**Minecraft 1.21.11 | Fabric loader 0.20.1 | Java 21 | pack version 2.6.0**
+**Minecraft 26.3 | Fabric loader 0.20.1 | Java 25 | pack version 3.1.0**
 
 This repo is a [packwiz](https://packwiz.infra.link/) pack, which means once
 your launcher is pointed at it, **you get every update automatically just by launching the game**.

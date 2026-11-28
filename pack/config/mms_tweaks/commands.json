@@ -1,0 +1,21 @@
+{
+  "bot_token": "",
+  "guild_id": "",
+  "link_file": "DiscordIntegration-Data/LinkedPlayers.json",
+  "discord_config_file": "DiscordIntegration-Data/Discord-Integration.toml",
+  "tier_roles": {
+    "TEMP_MOD": [],
+    "MODERATOR": [],
+    "ADMIN": [],
+    "OWNER": []
+  },
+  "afk_minutes": 15,
+  "rtp_radius": 1000,
+  "rtp_min": 1000,
+  "rtp_cooldown_seconds": 30,
+  "rules": [
+    "Be kind to other players.",
+    "No griefing or stealing.",
+    "Ask a moderator if unsure."
+  ]
+}

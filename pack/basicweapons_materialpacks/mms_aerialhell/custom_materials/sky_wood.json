@@ -1,0 +1,10 @@
+{
+  "material_name": "sky_wood",
+  "durability": 59,
+  "mining_speed": 2.0,
+  "attack_damage_bonus": 0.0,
+  "attack_speed_bonus": 0.0,
+  "reach_bonus": 0.0,
+  "enchantability": 15,
+  "repair_ingredient": "#aerialhell:aerialhell_planks"
+}

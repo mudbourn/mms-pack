@@ -1,13 +1,13 @@
 name = "Skniro's Furniture"
-filename = "SkniroFurniture-1.5.2-1.21.11-Fabric.jar"
+filename = "SkniroFurniture-1.6.4-26.3-Fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pezpt98N/versions/QzA9pkSA/SkniroFurniture-1.5.2-1.21.11-Fabric.jar"
+url = "https://cdn.modrinth.com/data/pezpt98N/versions/PIZFZ1Un/SkniroFurniture-1.6.4-26.3-Fabric.jar"
 hash-format = "sha512"
-hash = "36883d98f23f2f7450991da26ca2aced57ddaf8ac30990188a04fb09f86040faf77782c9c60466aca3f7e6737c530c0abbd799c236453f3887d578e6a680701e"
+hash = "621600fb837201f047eb024141050283f12ded9d33a2fbf141ac592c0adb5e90572180243deab9b03fa04ae6606b78f561a3938b506cde02189416b728201390"
 
 [update]
 [update.modrinth]
 mod-id = "pezpt98N"
-version = "QzA9pkSA"
+version = "PIZFZ1Un"

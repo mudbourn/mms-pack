@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "/": "aerialhell:sky_stick",
+    "^": "aerialhell:magmatic_gel"
+  },
+  "pattern": [
+    "  ^",
+    " ^ ",
+    "/  "
+  ],
+  "result": {
+    "id": "basicweapons:magmatic_gel_pike"
+  }
+}

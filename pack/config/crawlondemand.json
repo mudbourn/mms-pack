@@ -1,3 +1,5 @@
 {
-  "onlyAllowCrawlingOnGround": false
+  "onlyAllowCrawlingOnGround": false,
+  "hideFromLocatorBarWhileCrawling": true,
+  "hideNameTagWhileCrawling": true
 }

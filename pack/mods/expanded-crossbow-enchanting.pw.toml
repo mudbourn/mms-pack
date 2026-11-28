@@ -1,13 +1,13 @@
 name = "Expanded Crossbow Enchanting"
-filename = "expanded-crossbow-enchanting-1.0.13.jar"
+filename = "expanded-crossbow-enchanting-1.0.15.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/K3OgPF57/versions/UoU1dtRK/expanded-crossbow-enchanting-1.0.13.jar"
+url = "https://cdn.modrinth.com/data/K3OgPF57/versions/xScdrveR/expanded-crossbow-enchanting-1.0.15.jar"
 hash-format = "sha512"
-hash = "74b9f0dcde5c9b594693cd16500d98b43ea72c3e685e9a2ddeda0a85212435b64f0f39068e38044bcce42d4919de01e40f28a5b6f14b93f76ae5d145a7098fc8"
+hash = "fece78404a814bc55770b5a7d8f2545d97756b6da5685da2c5f3a1896765fa8267de86db30231774c2bd1c706218beecf759f2a7ce0689294ea761f42c3815bd"
 
 [update]
 [update.modrinth]
 mod-id = "K3OgPF57"
-version = "UoU1dtRK"
+version = "xScdrveR"

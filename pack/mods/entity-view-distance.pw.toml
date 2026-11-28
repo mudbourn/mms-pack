@@ -1,13 +1,13 @@
 name = "Entity View Distance"
-filename = "entity-view-distance-1.7.1+1.21.11.jar"
+filename = "entity-view-distance-1.9.0+26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ihnBJ6on/versions/4DbrCkoK/entity-view-distance-1.7.1%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/ihnBJ6on/versions/sgCd8b9b/entity-view-distance-1.9.0%2B26.2.jar"
 hash-format = "sha512"
-hash = "a4995173d36feb9dfcbe8d5c26b1a7f5071e84297e4f9d21ee43514e3e3e31d59ccfb8aa26f807996dc274d35773092e607553f1863ffd8ee1061a8c1e531193"
+hash = "0a31a8659c163ec241208f0494e3f5b8902bde9773b4ac68bb68a3b023c1fd5953bfd955f059f2f8cb2d790259f0bd6e4f62621339185881f20e8b5631f6a4ea"
 
 [update]
 [update.modrinth]
 mod-id = "ihnBJ6on"
-version = "4DbrCkoK"
+version = "sgCd8b9b"

@@ -1,13 +1,13 @@
 name = "Expanded Armor Enchanting"
-filename = "expanded-armor-enchanting-1.0.20.jar"
+filename = "expanded-armor-enchanting-1.0.22.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/mbBFD52c/versions/1naBfpy3/expanded-armor-enchanting-1.0.20.jar"
+url = "https://cdn.modrinth.com/data/mbBFD52c/versions/ivIPzWJ9/expanded-armor-enchanting-1.0.22.jar"
 hash-format = "sha512"
-hash = "cbbaa7326ffc0f09ad8dd2f18e639686328e2bbaa8cf174d43b4e3917d1bf3977886754e85aba5afd306429e5ab12382b15d9a33533bcf55197daa6c7948f92a"
+hash = "18f2b54be0fedf56c65520879bc778cbb5e8092474070f5b2a8f660e880666555d7427feb61dc0f8fdfbc9bef320683d5bc90e5ca01997280c4cfa23fca04505"
 
 [update]
 [update.modrinth]
 mod-id = "mbBFD52c"
-version = "1naBfpy3"
+version = "ivIPzWJ9"

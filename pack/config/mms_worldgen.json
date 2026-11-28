@@ -32,10 +32,13 @@
     "reject_unready_chunks": true
   },
   "templates": {
-    "disk_cache": false
+    "disk_cache": true
   },
   "prechunk": {
     "enabled": true,
     "margin": 3
+  },
+  "storage": {
+    "region_compression": "lz4"
   }
 }

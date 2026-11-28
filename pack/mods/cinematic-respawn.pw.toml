@@ -1,13 +1,13 @@
 name = "Cinematic Respawn"
-filename = "cinematic_respawn-1.21.11-fabric-1.4.3.jar"
+filename = "cinematic_respawn-26.3-fabric-1.4.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/CFJWaa89/versions/9P3N0AYR/cinematic_respawn-1.21.11-fabric-1.4.3.jar"
+url = "https://cdn.modrinth.com/data/CFJWaa89/versions/xv4HZecN/cinematic_respawn-26.3-fabric-1.4.3.jar"
 hash-format = "sha512"
-hash = "a13d1807dcb24a48c36aa9cd252b11002c6a96cf1bc7a5c6de54779fe5515df9303e9619fa30dc0128fa068fb7499a83cd337377686c1270f21ef28e4ef197b0"
+hash = "41a439c7ffc35f0d5bd561fa949a0958bb875a026ed4fd611cffd288aad89f702ffa82a5eb76a801b4f314298b9252b231035341b620d1c7e7bda41937963629"
 
 [update]
 [update.modrinth]
 mod-id = "CFJWaa89"
-version = "9P3N0AYR"
+version = "xv4HZecN"

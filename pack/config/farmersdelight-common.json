@@ -20,11 +20,10 @@
   "crafting": {
     "enableCookingPotRecipeBook": true,
     "enableVanillaCropCrates": true,
-    "cuttingBoardFortuneBonus": 0.1,
-    "farmersBuyFDCrops": true,
-    "wanderingTraderSellsFDItems": true
+    "cuttingBoardFortuneBonus": 0.1
   },
   "overrides": {
+    "enableVanillaStrawBedRename": true,
     "enableVanillaSoupExtraEffects": true,
     "enableRabbitStewBuff": true,
     "enablePumpkinPieSneakToPlace": false,

@@ -1,8 +1,24 @@
 {
   "enableCustomLootTables": true,
+  "enableExtraDamageEnchants": true,
+  "enableExtraDamageEnchantsVillager": false,
+  "enableExtraDamageEnchantsLoot": false,
   "enableEntityMeleeEquipment": true,
   "enableTrialChamberMeleeEquipment": true,
+  "enableEntityTypeChanges": true,
+  "enableExtraNetherEntities": false,
   "enableWeaponsmithTrades": true,
-  "altTwoHandedSwordHandling": true,
-  "disableExtraDurabilityDamageForAxes": true
+  "enableFletcherTrades": true,
+  "altTwoHandedSwordHandling": false,
+  "disableExtraDurabilityDamageForAxes": true,
+  "frostbitePotionRecipe": true,
+  "weaponModeSwapSetsShieldCooldown": false,
+  "dynamiteArrowsDestroyBlocks": true,
+  "dynamiteArrowDurabilityDamage": 4,
+  "chainCrossbowMagazineSize": 3,
+  "chainCrossbowCooldown": 8,
+  "chainCrossbowLoadTime": 38,
+  "chainCrossbowExtraSizePerCapacityLevel": 1,
+  "autoLoadChargeMultiplier": 2.0,
+  "autoLoadFiringDelay": 20
 }

@@ -218,6 +218,10 @@ def bump(cur: str, spec: str) -> str:
             m, p = m + 1, 0
         else:
             p = p + 1
+        # Each part stays 0-9: every 10 rolls into the part to its left
+        # (0.1.9 -patch-> 0.2.0, 0.9.9 -patch-> 1.0.0).
+        m, p = m + p // 10, p % 10
+        M, m = M + m // 10, m % 10
         return f"{M}.{m}.{p}"
     return spec  # explicit X.Y.Z
 

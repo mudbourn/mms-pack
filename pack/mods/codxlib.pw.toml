@@ -1,13 +1,13 @@
 name = "CodxLib"
-filename = "codxlib-1.6.1-fabric+1.21.11.jar"
+filename = "codxlib-1.6.1-fabric+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6oyMM4yX/versions/Gs8yqEvq/codxlib-1.6.1-fabric%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/6oyMM4yX/versions/W7Cpzahs/codxlib-1.6.1-fabric%2B26.3.jar"
 hash-format = "sha512"
-hash = "ed98f7b3d9d1c3772f4e2bb98b4bc97b37b982ce9fb17e27c797008970a4014c00e2c990820b43b6bc8114bf65df3255183018e4cc72f678ca184a695d88aaee"
+hash = "ecea04cc5957dbe9b870f54918ad5a3d1df7c6286c815ea5589559cd39c1b170fbbc5549499515932a19da065634cac963d7f05d57a353be8b8ce97913cb5242"
 
 [update]
 [update.modrinth]
 mod-id = "6oyMM4yX"
-version = "Gs8yqEvq"
+version = "W7Cpzahs"

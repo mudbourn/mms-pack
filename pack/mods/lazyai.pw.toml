@@ -1,13 +1,13 @@
 name = "LazyAI"
-filename = "lazy-ai-1.6.1.jar"
+filename = "lazy-ai-1.7.2.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/qgWgCnzi/versions/sF1PSBbf/lazy-ai-1.6.1.jar"
+url = "https://cdn.modrinth.com/data/qgWgCnzi/versions/1cPf8ULW/lazy-ai-1.7.2.jar"
 hash-format = "sha512"
-hash = "fe41c209156f7228bd29c4e3812cea258a6a01bcea03b80725550803db73e4a63b826f14f26e3303efda93c81119933a9e63d96bc9c685c9db91a4c87d288403"
+hash = "4fccf8ad7f453b8f1e8487d4d2820b35a6d103755142e9136e8329774c4ee785e6dea25d739021c666dab56a85a1a37c679a4ae51dac4a52aeb2821975e10561"
 
 [update]
 [update.modrinth]
 mod-id = "qgWgCnzi"
-version = "sF1PSBbf"
+version = "1cPf8ULW"

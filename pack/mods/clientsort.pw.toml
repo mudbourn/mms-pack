@@ -1,13 +1,13 @@
 name = "Client Sort"
-filename = "clientsort-fabric-2.2.2+1.21.11.jar"
+filename = "clientsort-fabric-3.104.1+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/K0AkAin6/versions/GOo6sdCe/clientsort-fabric-2.2.2%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/K0AkAin6/versions/UWMryUad/clientsort-fabric-3.104.1%2B26.3.jar"
 hash-format = "sha512"
-hash = "6cd31623a37ef8fe848fa2716a799c5305952e5e679b8dd742ce43e3880e28db7ff7e4969266b52ed43b5f23b03384603e944eac019a8faa76a3e13567c019bc"
+hash = "99554db1c60c149f0fa0e6238d397d6cff2408bcfbdf111f9f2e5c701fa4db3d5e516cd5a5248319f64dda6a6676f350e2d29932f35cb2ad5340c13d682f04ec"
 
 [update]
 [update.modrinth]
 mod-id = "K0AkAin6"
-version = "GOo6sdCe"
+version = "UWMryUad"

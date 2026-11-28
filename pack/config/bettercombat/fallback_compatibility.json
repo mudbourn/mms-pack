@@ -3,6 +3,10 @@
   "blacklist_item_id_regex": "pickaxe",
   "fallback_compatibility": [
     {
+      "item_id_regex": "shield$",
+      "weapon_attributes": "mms_weapons:shield"
+    },
+    {
       "item_id_regex": "claymore|great_sword|greatsword",
       "weapon_attributes": "bettercombat:claymore"
     },
@@ -24,7 +28,7 @@
     },
     {
       "item_id_regex": "glaive",
-      "weapon_attributes": "bettercombat:glaive"
+      "weapon_attributes": "mms_weapons:glaive"
     },
     {
       "item_id_regex": "spear",

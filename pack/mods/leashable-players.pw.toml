@@ -1,13 +1,13 @@
 name = "Leashable Players"
-filename = "leashmod-fabric-1.21.11.jar"
+filename = "leashmod-fabric-26.2.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/BKyMf6XK/versions/mgWrfIQ8/leashmod-fabric-1.21.11.jar"
+url = "https://cdn.modrinth.com/data/BKyMf6XK/versions/P2V6h49H/leashmod-fabric-26.2.jar"
 hash-format = "sha512"
-hash = "d935bb51c027bd3ca4623383a1583e75ed194b4d90e9d168aadd86b579c83aa561e5d623c15c4c0a16eae92da9b9de4386978627278463839a16f736bdfc30cb"
+hash = "87e6a02496689510d3892cb6410534a56b4b904bcd88da1fcfc7cf1075ade41ed2c051ec69962c85c25d232f0a52baed0323f520a9d1b639f6b898954f976984"
 
 [update]
 [update.modrinth]
 mod-id = "BKyMf6XK"
-version = "mgWrfIQ8"
+version = "P2V6h49H"

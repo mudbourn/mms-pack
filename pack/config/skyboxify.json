@@ -5,6 +5,5 @@
 	"renderStars": false,
 	"showOverworldForUnknownDimension": true,
 	"filteringMode": "NEAREST",
-	"debug": false,
-	"preloadTextures": false
+	"debug": false
 }

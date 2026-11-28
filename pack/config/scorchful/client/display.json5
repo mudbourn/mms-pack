@@ -4,5 +4,7 @@
 	// Toggle the soaking display on the health bar
 	enableSoakingOverlay: true,
 	// Toggle the dripping particles when wet. This setting overrides Frostiful if installed.
-	enableWetDripParticles: true
+	enableWetDripParticles: true,
+	// When enabled, the armor bar will be made red when the player has the Fear effect.
+	enableFearArmorBar: true
 }

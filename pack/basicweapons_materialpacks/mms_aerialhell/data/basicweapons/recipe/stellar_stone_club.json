@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "stellar_stone_club",
+  "key": {
+    "#": "aerialhell:stellar_cobblestone",
+    "/": "aerialhell:sky_stick"
+  },
+  "pattern": [
+    " #",
+    "# ",
+    "/ "
+  ],
+  "result": {
+    "id": "basicweapons:stellar_stone_club"
+  }
+}
