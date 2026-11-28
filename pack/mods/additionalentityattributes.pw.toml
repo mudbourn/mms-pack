@@ -1,13 +1,13 @@
 name = "Additional Entity Attributes"
-filename = "additionalentityattributes-fabric-2.2.4+1.21.11.jar"
+filename = "additionalentityattributes-fabric-2.2.4+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6oFu5eHi/versions/MMphjoyw/additionalentityattributes-fabric-2.2.4%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/6oFu5eHi/versions/b2o0BJHm/additionalentityattributes-fabric-2.2.4%2B26.3.jar"
 hash-format = "sha512"
-hash = "aa43084e45eae5fcc37a4176e27a1302b24f567c7e36b3daf04fc15db4de3c1241eafe7268aef52b0e1ac3b56c854a589a7f221601a95909f2c29780a238e535"
+hash = "3b1a999d4cefb7215f2634540359825d8a2f705a8b572feb820b3d97a461ed9cff670e3a185a6f8bf349f4ae427f6c44b1a5ba1c71bd390e2fa2418d7a6f0ce4"
 
 [update]
 [update.modrinth]
 mod-id = "6oFu5eHi"
-version = "MMphjoyw"
+version = "b2o0BJHm"

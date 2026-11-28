@@ -1,13 +1,13 @@
 name = "Basic Weapons"
-filename = "basicweapons-fabric-2.3.8+1.21.11.jar"
+filename = "basicweapons-fabric-2.4.2+26.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/sc2Pektv/versions/SitXY3bV/basicweapons-fabric-2.3.8%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/sc2Pektv/versions/axajDRFu/basicweapons-fabric-2.4.2%2B26.1.jar"
 hash-format = "sha512"
-hash = "f3cedf46324c547bf897e1f19e0e416a4182382a4f8f1e8d5f38bdabc1b132618c8d6be40c9182dabfd102dc28318794efaf4f6d0d266ce6ccb0377237b481bc"
+hash = "7b491aee3ed8d16b645776908ac9be7fd31f06a51d1a5573a584fb57e0b6eab4d4c36838d2e2d4eb26ee73080bfae6d87714203f2086849bd49c9388af340e52"
 
 [update]
 [update.modrinth]
 mod-id = "sc2Pektv"
-version = "SitXY3bV"
+version = "axajDRFu"

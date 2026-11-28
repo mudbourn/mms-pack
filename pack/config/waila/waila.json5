@@ -108,32 +108,27 @@
       // 
       "§f%s": {
         // 
-        field_11855: {
-          // 
-          field_24364: 16777215,
-          // 
-          field_24365: "white"
-        },
+        color: null,
         // 
-        field_55191: null,
+        shadowColor: null,
         // 
-        field_11856: false,
+        bold: null,
         // 
-        field_11852: false,
+        italic: null,
         // 
-        field_11851: false,
+        underlined: null,
         // 
-        field_11857: false,
+        strikethrough: null,
         // 
-        field_11861: false,
+        obfuscated: null,
         // 
-        field_11853: null,
+        clickEvent: null,
         // 
-        field_11858: null,
+        hoverEvent: null,
         // 
-        field_11859: null,
+        insertion: null,
         // 
-        field_24361: null
+        font: null
       }
     }
   },

@@ -1,0 +1,9 @@
+[
+  {"version":3},
+  {"ingredient":{"id":"farmersdelight:stuffed_potato"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scorchful:water_skin","components":"{\"scorchful:drink_container\":{num_drinks:16}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"origins:orb_of_origin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mms_jobs:orb_of_occupation"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"farmersdelight:mutton_wrap"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

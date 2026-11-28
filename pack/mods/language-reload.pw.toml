@@ -1,13 +1,13 @@
 name = "Language Reload"
-filename = "language-reload-1.7.7+1.21.11.jar"
+filename = "language-reload-1.7.8+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/uLbm7CG6/versions/rJRsdV10/language-reload-1.7.7%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/uLbm7CG6/versions/QVn4cccd/language-reload-1.7.8%2B26.3.jar"
 hash-format = "sha512"
-hash = "9524eac303b875382fabba4ae15e70408c668daa3ed9ffbee2a538b57c55e890a178d36899cfc369c20c8f19a7aaa6b07b8f5dd83f346ed5e78122bcb3b20198"
+hash = "6366596875e9fa33b6b8119d08e5c18f3514662e319a735cedc8addb00bff4cf3179f3a33533b2070c1ddd776f23e6a5f22b69d0da0589f3091f0db9eead1d43"
 
 [update]
 [update.modrinth]
 mod-id = "uLbm7CG6"
-version = "rJRsdV10"
+version = "QVn4cccd"

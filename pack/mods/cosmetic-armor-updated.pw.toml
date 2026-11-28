@@ -1,13 +1,13 @@
 name = "Cosmetic Armor Updated"
-filename = "CosmeticArmor+1.21.11-1.7.0.jar"
+filename = "CosmeticArmor+26.1.1-1.8.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/J3Ftszs0/versions/8PLDSHkS/CosmeticArmor%2B1.21.11-1.7.0.jar"
+url = "https://cdn.modrinth.com/data/J3Ftszs0/versions/FGGvsGhL/CosmeticArmor%2B26.1.1-1.8.0.jar"
 hash-format = "sha512"
-hash = "82622007853e987cae5ec17365c53d1871b5447b9eb60bc3cf37e71330d35d29d99e0827f780e2aa54ffec10ea38b5a5ba7cbc38cf8ef7b0e095190410ac202e"
+hash = "f7b7912a79b6df2ad60d582547a071ec1ce040c0a2e2d11d52ded60abdb2085959a8b3784623fcae73714ce22b3c6123d9b13dbf4718ea9bb8fd3c9955efeb34"
 
 [update]
 [update.modrinth]
 mod-id = "J3Ftszs0"
-version = "8PLDSHkS"
+version = "FGGvsGhL"

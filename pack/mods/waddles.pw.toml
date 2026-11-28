@@ -1,13 +1,13 @@
 name = "Waddles"
-filename = "Waddles-fabric-1.21.11-0.12.2.jar"
+filename = "Waddles-fabric-26.3-0.15.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/LlRoNRWC/versions/lzf2dMMp/Waddles-fabric-1.21.11-0.12.2.jar"
+url = "https://cdn.modrinth.com/data/LlRoNRWC/versions/iItlbZrH/Waddles-fabric-26.3-0.15.0.jar"
 hash-format = "sha512"
-hash = "2dbcd0c4c409c10ba98b183ce29cd98e79fa9be844058be30f3a0411e36a21f1250c8a5a32651902bf6e92b807a768d295f681573a49ed1d8ea253d301561a09"
+hash = "82fe51db5ea58147155ade59ad50c624df10254b6478ea41979e2d71465ef3c1ac64f30b90e20eca09e69c0ac6700813528d07d4123dd086c2eba35bd3bb0353"
 
 [update]
 [update.modrinth]
 mod-id = "LlRoNRWC"
-version = "lzf2dMMp"
+version = "iItlbZrH"

@@ -1,13 +1,13 @@
 name = "Dimension Leak Fix"
-filename = "dimension-leak-fix-mc1.21.11-fabric-1.0.4.jar"
+filename = "dimension-leak-fix-mc26.3-fabric-1.0.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nT8BgIrU/versions/PLEUiRAK/dimension-leak-fix-mc1.21.11-fabric-1.0.4.jar"
+url = "https://cdn.modrinth.com/data/nT8BgIrU/versions/eAbN1l1f/dimension-leak-fix-mc26.3-fabric-1.0.4.jar"
 hash-format = "sha512"
-hash = "ccee849debdd16d57fc4960054cc21a1cb29e0a8425012afb4f86e1081f7dac26676d7c8aa86bee79d95b66a04dce0fbb475e55941d77f959c07457ba4ffadfb"
+hash = "966d00ce44d65cf300cc31cf0ad8b222f34ba0ffbc1dacc58de595a0449a8a2a59c6c83c4e1106e8d9240a224b8ce782f35977efe80c1f7c2249950025e49eae"
 
 [update]
 [update.modrinth]
 mod-id = "nT8BgIrU"
-version = "PLEUiRAK"
+version = "eAbN1l1f"

@@ -1,0 +1,13 @@
+name = "Mob Battle Mod"
+filename = "mobbattle-26.3-2.8.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LbrJcAlI/versions/GgjYGiuT/mobbattle-26.3-2.8.2-fabric.jar"
+hash-format = "sha512"
+hash = "bd42305cc6d32dd78020a27810b5cbace3f5218a4440a1f2ced9772204fffb3c3bd11e2dcb5ff22824d685cbeaacfb5e314791c61f58cd9b8d0ab95a42fc4fa0"
+
+[update]
+[update.modrinth]
+mod-id = "LbrJcAlI"
+version = "GgjYGiuT"

@@ -1,0 +1,14 @@
+{
+  "equipped": {
+    "FULL_BODY": "SUIT",
+    "BACK": "CAT_TAIL",
+    "ICON": "BASE_ICON"
+  },
+  "settings": {
+    "CAT_TAIL": [
+      "{\"type\":\"VARIANT\",\"id\":\"BACK\",\"enabled\":true,\"data\":{\"variant\":\"brown\"}}"
+    ],
+    "BASE_ICON": [],
+    "SUIT": []
+  }
+}

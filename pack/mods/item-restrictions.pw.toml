@@ -1,13 +1,13 @@
 name = "Item Restrictions"
-filename = "itemrestrictions-19.1.0-fabric.jar"
+filename = "itemrestrictions-fabric-21.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rU60qFq2/versions/466hf0Pj/itemrestrictions-19.1.0-fabric.jar"
+url = "https://cdn.modrinth.com/data/rU60qFq2/versions/xz7DtfIp/itemrestrictions-fabric-21.1.0.jar"
 hash-format = "sha512"
-hash = "d72c79ce865003e6b65e0cae9e067bdcfee4e1bce87f064774e42b60d13a2a550f8d89ef9efef6038f136ba8751a1ace3c2531be5493816ded377b6a896cdd2d"
+hash = "14d97baec28fdab4bcc019b961320571471e1b8867ca1ad0f2817c3d51887116a65e4bba9392d9fcfca812f9e30ec5d2f88037b9079969faab4fa76c510fdf53"
 
 [update]
 [update.modrinth]
 mod-id = "rU60qFq2"
-version = "466hf0Pj"
+version = "xz7DtfIp"

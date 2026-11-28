@@ -5,11 +5,11 @@
       "name": "mudbourn",
       "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
     },
-    "time": 1793582297720,
+    "time": 1795496445276,
     "type": "Profiler",
     "data": {
       "type": "url",
-      "value": "https://spark.lucko.me/thnceUi5jd"
+      "value": "https://spark.lucko.me/g0690cYp8C"
     }
   },
   {
@@ -18,11 +18,11 @@
       "name": "mudbourn",
       "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
     },
-    "time": 1790298240981,
-    "type": "Profiler",
+    "time": 1795496034986,
+    "type": "Profiler (live)",
     "data": {
       "type": "url",
-      "value": "https://spark.lucko.me/3jKRglVjyo"
+      "value": "https://spark.lucko.me/rYQlGFtzmT"
     }
   },
   {
@@ -31,11 +31,11 @@
       "name": "mudbourn",
       "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
     },
-    "time": 1790128321687,
+    "time": 1795494804047,
     "type": "Profiler",
     "data": {
       "type": "url",
-      "value": "https://spark.lucko.me/ThUoCCRz9C"
+      "value": "https://spark.lucko.me/7HrTSLZNtH"
     }
   },
   {
@@ -44,11 +44,219 @@
       "name": "mudbourn",
       "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
     },
-    "time": 1790128132507,
+    "time": 1795494523206,
     "type": "Profiler",
     "data": {
       "type": "url",
-      "value": "https://spark.lucko.me/7smCiu8SL9"
+      "value": "https://spark.lucko.me/DwZK3FtvCP"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795494042053,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "/Volumes/道具/PrismLauncher/instances/MMS 26.3 Test/minecraft/config/spark/profile-2026-11-23_23.20.41.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795395777037,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/QPsYxQR9TJ"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795394216989,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/CuTCWdZj1R"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795394214191,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/PeewQ4ddBH"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795394213889,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/0PuGk7011w"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795377497725,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/OHDTHv4ZUo"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795198114746,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/NgBsWevELV"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795148901718,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/eTCkIVUayM"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795148421144,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/Amk54Ao671"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795148420426,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/7ihF6yhpVk"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795148419899,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/O8xQXfsnQK"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795148419215,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/Z0ZfeTqixk"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795148418523,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/YrMixOaY0P"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795148418124,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/zJdpQx6XVo"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795148411286,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/8aTZv9dbO8"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "mudbourn",
+      "uniqueId": "49cad3d9-0ece-4536-b469-16b1c2c0fdd4"
+    },
+    "time": 1795047017506,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/n0RnZ0E5dy"
     }
   }
 ]

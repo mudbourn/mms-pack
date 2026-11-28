@@ -1,0 +1,17 @@
+{
+  "foundingCostPice": 50000,
+  "questExpiryDays": 7,
+  "contractExpiryDays": 7,
+  "bountiesPerParty": 3,
+  "bountiesPerGuild": 50,
+  "contractCommissionPercent": 15,
+  "otherGuildPostingPercent": 13,
+  "otherGuildOwnPercent": 15,
+  "noGuildPostingPercent": 26,
+  "finishedRetentionDays": 1,
+  "maxProofCount": 2304,
+  "boardReach": 8,
+  "maxNameLength": 24,
+  "maxCharterLength": 600,
+  "guildClaims": 80
+}

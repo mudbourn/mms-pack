@@ -1,13 +1,13 @@
 name = "Expanded Trident Enchanting"
-filename = "expanded-trident-enchanting-1.1.10.jar"
+filename = "expanded-trident-enchanting-1.1.12.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/nHOlhRg9/versions/QPFObSsg/expanded-trident-enchanting-1.1.10.jar"
+url = "https://cdn.modrinth.com/data/nHOlhRg9/versions/9SGxKQbn/expanded-trident-enchanting-1.1.12.jar"
 hash-format = "sha512"
-hash = "25af48cb86d7683f2d4d92a9271639e1382360bdb575f7d7b2f405b3932c31f0a3997a07aaf4b332ffd2261b5ef7483a1c8d89882fdb60acf75db406c6a9c5b7"
+hash = "45583b8dbfa3bcb9aa874a8481ab0336cb00ec519094050f4495e755a068ce6989902becdcd9a8a6d76ffe2c7c53ad464d424c294bb316cd6e07eb2d23d4a25e"
 
 [update]
 [update.modrinth]
 mod-id = "nHOlhRg9"
-version = "QPFObSsg"
+version = "9SGxKQbn"

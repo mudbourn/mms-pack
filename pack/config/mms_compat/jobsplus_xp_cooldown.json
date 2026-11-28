@@ -3,7 +3,9 @@
   "easyCooldownTicks": 80,
   "hardCooldownTicks": 40,
   "easyActionTypes": [
+    "arc:on_crouch",
     "arc:on_interact_entity",
+    "arc:on_place_block",
     "arc:on_plant_crop",
     "arc:on_strip_log",
     "arc:on_swim",
@@ -20,6 +22,7 @@
     "arc:on_grind_item",
     "arc:on_harvest_crop",
     "arc:on_hurt_entity",
+    "arc:on_hurt_player",
     "arc:on_kill_entity",
     "arc:on_smelt_item",
     "arc:on_tame_animal",
@@ -31,9 +34,12 @@
     "jobsplus:hunter"
   ],
   "meleeJobs": [
-    "jobsplus:rogue",
     "jobsplus:warrior"
   ],
   "meleeProjectiles": [],
-  "arrowProjectiles": []
+  "arrowProjectiles": [],
+  "thrownProjectiles": [
+    "minecraft:trident",
+    "mms_weapons:thrown_weapon"
+  ]
 }

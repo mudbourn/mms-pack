@@ -3,11 +3,11 @@ filename = "faster-copper-golem-1.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/LVELRHwC/versions/dcsJmuGN/faster-copper-golem-1.0.2.jar"
+url = "https://cdn.modrinth.com/data/LVELRHwC/versions/2h0Bbh71/faster-copper-golem-1.0.2.jar"
 hash-format = "sha512"
-hash = "06c452a47c8e2daaff5b1504edcb2099d4d5cc61ee7e9f6eebcb292531787b44e27da138505ac5f786314cc53b16b17cbdf6190c033c575849794425e478ec53"
+hash = "80b85292a269dfb642e3d225364c28991530b3cca3af7c8d12e59738cb7fd9ede41676030fdd51f7ab380fe45d94076fdf5fe847cdf52c216e5ff9c5c0ee6983"
 
 [update]
 [update.modrinth]
 mod-id = "LVELRHwC"
-version = "dcsJmuGN"
+version = "2h0Bbh71"

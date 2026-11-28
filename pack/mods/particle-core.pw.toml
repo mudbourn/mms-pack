@@ -1,13 +1,13 @@
 name = "Particle Core"
-filename = "particle_core-0.3.2+1.21.11.jar"
+filename = "particle_core-0.3.3+fix1+26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/RSeLon5O/versions/kIlv5noY/particle_core-0.3.2%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/RSeLon5O/versions/NPLw1nMG/particle_core-0.3.3%2Bfix1%2B26.2.jar"
 hash-format = "sha512"
-hash = "a31cfc8cdf8be7f4a7a6351b3c8e48c6576334436c7bcd07db998fd84ca8aa65c061bd4480884fa866d9c4705890a20d7d007cbdc034361fc8c0fd83a3ff944e"
+hash = "7818227221913c2be92f7ef2882abfa85629e126fdd86c5715772df27334c1774aa30a87e88cd373d7d65cebdde2576592b10767ac62fcb5de2cf54d41a8bca5"
 
 [update]
 [update.modrinth]
 mod-id = "RSeLon5O"
-version = "kIlv5noY"
+version = "NPLw1nMG"

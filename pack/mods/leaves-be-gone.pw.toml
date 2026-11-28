@@ -1,13 +1,13 @@
 name = "Leaves Be Gone"
-filename = "LeavesBeGone-v21.11.0-mc1.21.11-Fabric.jar"
+filename = "leavesbegone-v26.3.0-mc26.3.x+fabric.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/AVq17PqV/versions/RhFHpbMN/LeavesBeGone-v21.11.0-mc1.21.11-Fabric.jar"
+url = "https://cdn.modrinth.com/data/AVq17PqV/versions/Ttuy044k/leavesbegone-v26.3.0-mc26.3.x%2Bfabric.jar"
 hash-format = "sha512"
-hash = "34b7218b973aad2ab079e58167a0d493dc0a57eda0ae1f980839e21411abf7fdda0d37bd6633f1b7c59aa7bc09d1043c6bdb2a6fab3f2ecadc1676448bad7385"
+hash = "8b9ac3bd8fb28cf4c1c06ec3d1f4c33b86993461e298fc4517e017518d22b0588fb4ac8a1daa8d6f8f6a74406bc69dcdbc8f39714d7b303d03bdd17e4336ccc2"
 
 [update]
 [update.modrinth]
 mod-id = "AVq17PqV"
-version = "RhFHpbMN"
+version = "Ttuy044k"

@@ -25,6 +25,21 @@
         "value": "AUTO"
       }
     },
+    "enderscape:lodestone_teleportation_screen_effect": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "enderscape:void_noise_screen_effect": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "enderscape:outer_void_warning_screen_effect": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
     "misc_overlays": {
       "enabled": {
         "value": "AUTO"
@@ -41,6 +56,11 @@
       }
     },
     "mms_arsenal:gun_scope": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "brewinandchewin:tipsy_overlay": {
       "enabled": {
         "value": "AUTO"
       }
@@ -95,6 +115,11 @@
         "value": "AUTO"
       }
     },
+    "info_bar_foreground": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
     "held_item_tooltip": {
       "enabled": {
         "value": "AUTO"
@@ -105,7 +130,7 @@
         "value": "AUTO"
       }
     },
-    "status_effects": {
+    "mob_effects": {
       "enabled": {
         "value": "AUTO"
       }
@@ -155,6 +180,21 @@
         "value": "AUTO"
       }
     },
+    "architectury:render_hud": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "absolutrevive:status_effect_layer": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "creativecore:gui": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
     "cinematic_respawn:fade_overlay": {
       "enabled": {
         "value": "AUTO"
@@ -165,47 +205,17 @@
         "value": "AUTO"
       }
     },
+    "mms_settings:speedometer": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
+    "mms_tweaks:slain_aftermath": {
+      "enabled": {
+        "value": "AUTO"
+      }
+    },
     "waila:tooltip": {
-      "enabled": {
-        "value": "AUTO"
-      }
-    },
-    "architectury": {
-      "enabled": {
-        "value": "AUTO"
-      }
-    },
-    "absolutrevive": {
-      "enabled": {
-        "value": "AUTO"
-      }
-    },
-    "net_neoforged_bus": {
-      "enabled": {
-        "value": "AUTO"
-      }
-    },
-    "mm": {
-      "enabled": {
-        "value": "AUTO"
-      }
-    },
-    "collective": {
-      "enabled": {
-        "value": "AUTO"
-      }
-    },
-    "mixson": {
-      "enabled": {
-        "value": "AUTO"
-      }
-    },
-    "mms_metro": {
-      "enabled": {
-        "value": "AUTO"
-      }
-    },
-    "tweaksdelight": {
       "enabled": {
         "value": "AUTO"
       }

@@ -1,13 +1,13 @@
 name = "Display Delight Fabric"
-filename = "display-delight-1.8.0-mc1.21.11.jar"
+filename = "display-delight-1.8.5-mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/jK2xMxSG/versions/3JuqJYU1/display-delight-1.8.0-mc1.21.11.jar"
+url = "https://cdn.modrinth.com/data/jK2xMxSG/versions/1NU2weOx/display-delight-1.8.5-mc26.3.jar"
 hash-format = "sha512"
-hash = "d57c3a203dbb2decf9e1df4e120608afb30c784b33da69303693780c822e969021c3964b487ac476aa8385a2a8ea1449ca5cb427fa2384f50c8a793646d32f01"
+hash = "839859b8df8fbb9b75293c448781b41af3ab98d4023f8d02098c08c5358b768e7a264d4b2086721de8883723cf53cfb071caae98c41b8c318a33f070f9536237"
 
 [update]
 [update.modrinth]
 mod-id = "jK2xMxSG"
-version = "3JuqJYU1"
+version = "1NU2weOx"

@@ -1,13 +1,13 @@
 name = "Superior Stonecutter"
-filename = "superiorstonecutter-v1.3.1.jar"
+filename = "superior-stonecutter-v1.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/yWBAOWPN/versions/uIhsYeCA/superiorstonecutter-v1.3.1.jar"
+url = "https://cdn.modrinth.com/data/yWBAOWPN/versions/dCnBcXLs/superior-stonecutter-v1.4.jar"
 hash-format = "sha512"
-hash = "1430c8f510dc435539ce85271926d702b513cb50cd08cfb7afe78a1394eceba745c1282fda2e0671d3d44ef5be3f8e726ed0d7d0c9691c47e59812cc8a47d0ff"
+hash = "460ccb5df0f6e23a517bfbe282437c905dbc50c1676b225ddc967b20cd47c5341200c321c8dbd67ff1a092fea9ff43b3e83de3cf598cceb325f5aaac8d952afd"
 
 [update]
 [update.modrinth]
 mod-id = "yWBAOWPN"
-version = "uIhsYeCA"
+version = "dCnBcXLs"

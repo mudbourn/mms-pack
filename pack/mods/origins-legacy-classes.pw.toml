@@ -1,13 +1,13 @@
 name = "Origins Legacy: Classes"
-filename = "origins-legacy-classes-1.7.2+1.21.11.jar"
+filename = "origins-legacy-classes-1.7.2+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/2Cg8rBxf/versions/JQHk76XX/origins-legacy-classes-1.7.2%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/2Cg8rBxf/versions/75D4ZQ7Y/origins-legacy-classes-1.7.2%2B26.3.jar"
 hash-format = "sha512"
-hash = "2c14f5eabba09ced8e66b9c04ec289edc8dad898b3335ef10b858eddab61f2d2ac22a41bc15f9e610fce7653db7175f2d9cbacc5dfaf824767540bce9e5b3615"
+hash = "23498d707387ec191f6c9962167db77ba148439d753a1c4de59a55c6a5c097ab4ce4fc5ead4ab6faec6cf8b59e31751001f73dc9e205823b318911b4544c3f64"
 
 [update]
 [update.modrinth]
 mod-id = "2Cg8rBxf"
-version = "JQHk76XX"
+version = "75D4ZQ7Y"

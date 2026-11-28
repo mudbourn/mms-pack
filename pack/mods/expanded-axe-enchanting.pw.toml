@@ -1,13 +1,13 @@
 name = "Expanded Axe Enchanting"
-filename = "expanded-axe-enchanting-1.1.10.jar"
+filename = "expanded-axe-enchanting-1.1.12.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/nmJ9dZtI/versions/oQi8XTmP/expanded-axe-enchanting-1.1.10.jar"
+url = "https://cdn.modrinth.com/data/nmJ9dZtI/versions/1q5T5ORi/expanded-axe-enchanting-1.1.12.jar"
 hash-format = "sha512"
-hash = "45a94eeadae1574a95f3994a3d1be2b9b2bbbf8804ba315575d5a5d4b365eee1d70d613fa330a26ca81a7e3fbb122f4cefb635d0207b64be898955ea5450af1f"
+hash = "de56f3f5e1b337a9b0cb70ca651501d5dbb735f833055cea2fd107aff8eae32c2ff7b261daffb5eb0cf8b2386b1906587b954991f6511729f5fe91c4f654e4d7"
 
 [update]
 [update.modrinth]
 mod-id = "nmJ9dZtI"
-version = "oQi8XTmP"
+version = "1q5T5ORi"

@@ -1,0 +1,22 @@
+{
+	// Multiplies the cooldown time of the Frost Wand after casting a spell. Must be at least 0.
+	frostWandCooldownMultiplier: 1.0,
+	// Multiplies the time that an entity struck by a Frost Wand is rooted in place. Must be at least 0.
+	frostWandRootTimeMultiplier: 1.0,
+	// Multiplies the maximum distance (in blocks) that a spell fired from a Frost Wand can travel before exploding. Must be at least 0.
+	maxFrostSpellDistanceMultiplier: 1.0,
+	// How much damage a Packed Snowball applies to targets. Must be at least 0.
+	packedSnowballDamage: 2.0,
+	// How much damage a Packed Snowball applies to a target that is a vulnerable type (Strider, Blaze, Magma Cube) when hit. Must be at least 0.
+	packedSnowballVulnerableTypesDamage: 5.0,
+	// When enabled, icicles will be able to be thrown.
+	enableIcicleThrowing: true,
+	// The damage a thrown Icicle applies to targets. Must be at least 0.
+	thrownIcicleDamage: 1.0,
+	// How much damage a thrown Icicle applies to a target that is a vulnerable type (Strider, Blaze, Magma Cube) when hit. Must be at least 0.
+	thrownIcicleVulnerableTypesDamage: 3.0,
+	// The chance of an Ice Skate Upgrade Template generating in an Igloo chest. Must be between 0 and 1 (inclusive). Requires a restart after changing!
+	skateUpgradeTemplateIglooGenerateChance: 0.75,
+	// Multiplies the duration of the Warming and Warmhearted mob effects applied to entities after consuming warm food items
+	warmFoodDurationMultiplier: 1.0
+}

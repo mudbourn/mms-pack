@@ -1,15 +1,15 @@
 name = "mms-settings"
-filename = "mms-settings-0.1.5.jar"
+filename = "mms-settings-0.1.8.jar"
 side = "client"
 
 [download]
-url = "https://github.com/mudbourn/mms-settings/releases/download/v0.1.5/mms-settings-0.1.5.jar"
+url = "https://github.com/mudbourn/mms-settings/releases/download/v0.1.8/mms-settings-0.1.8.jar"
 hash-format = "sha256"
-hash = "adb0cc4e8fb109c5df077d232c35fe0e3e6ac2b89ac4241e446a6d6e432e7cec"
+hash = "a6d5a08e7de3828e856cab3980d5969d5ef7230bff3fdfc72250a5eeace57c9d"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-settings"
-tag = "v0.1.5"
+tag = "v0.1.8"

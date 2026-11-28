@@ -1,13 +1,13 @@
 name = "Chef's Delight - Farmer's Delight Villagers"
-filename = "chefs-delight-1.0.5-fabric-1.21.11.jar"
+filename = "chefsdelight-1.0.61-fa-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pvcsfne4/versions/EXu0Q4KH/chefs-delight-1.0.5-fabric-1.21.11.jar"
+url = "https://cdn.modrinth.com/data/pvcsfne4/versions/YE0dXA51/chefsdelight-1.0.61-fa-26.3.jar"
 hash-format = "sha512"
-hash = "cae5e68b53dde6cb9320d4ef33ca764fc69e52b64a3ce63c5f2aa75012430f3866e86401d0b0dea74b702a4ff9999e9bba5bdf28729ed68348afb3c75f6e758b"
+hash = "ef5d953f82b722db0334932caeda3967cc1c3b8c6cf94512a06f09c94e0e103bad26bbd21aa0575519cae4c8fb89eeb034d3bf12109a1ce308f6ac078bf31c88"
 
 [update]
 [update.modrinth]
 mod-id = "pvcsfne4"
-version = "EXu0Q4KH"
+version = "YE0dXA51"

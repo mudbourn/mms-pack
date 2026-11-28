@@ -1,13 +1,13 @@
 name = "Paginated Advancements & Custom Frames"
-filename = "paginatedadvancements-2.8.0+1.21.11.jar"
+filename = "paginatedadvancements-2.9.0+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/pJogNFap/versions/wXMkMWnp/paginatedadvancements-2.8.0%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/pJogNFap/versions/coMs94me/paginatedadvancements-2.9.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "0dc5340ac9a1487ace42faa07c46e974a0771263f598398fbea10dccf608e5b344ec19b74b8f1ee7adceb754087c5d0bfac924b12ccbb933e4dc5051e3a87d34"
+hash = "26960fcc8aa8e69b2a609cf5ab43c3797254e8b12eb07def0b899240f3c56ba644da66302974d928155142be13fdc52032d24129eda52e9070b1edc240df2ee4"
 
 [update]
 [update.modrinth]
 mod-id = "pJogNFap"
-version = "wXMkMWnp"
+version = "coMs94me"

@@ -1,0 +1,13 @@
+name = "Essential Patcher"
+filename = "essentialpatcher-26.3-Fabric-1.0.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1aEzsYFA/versions/aagKmP7w/essentialpatcher-26.3-Fabric-1.0.10.jar"
+hash-format = "sha512"
+hash = "269f750f1cb3464f7c0d69a8275f51421c749ba8bdd733ac8ef597d6c0721168a8fb053838528169f6739b65068fbf6b525e31a59ca8449e723e483be328001d"
+
+[update]
+[update.modrinth]
+mod-id = "1aEzsYFA"
+version = "aagKmP7w"

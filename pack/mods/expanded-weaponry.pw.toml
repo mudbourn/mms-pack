@@ -1,13 +1,13 @@
 name = "Expanded Weaponry"
-filename = "expanded_weaponry-0.8.jar"
+filename = "expanded_weaponry-1.0.3-26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/q8rZUpjS/versions/91zQqaH6/expanded_weaponry-0.8.jar"
+url = "https://cdn.modrinth.com/data/q8rZUpjS/versions/T2OxGigF/expanded_weaponry-1.0.3-26.2.jar"
 hash-format = "sha512"
-hash = "d309ea6248958e28ad032329859d20d84ad504d08703b82a661935f341928f058769cc945c66a1b107316603ca83490d077f34210ac457d00b9ac626544fc540"
+hash = "08a75d21c818c2e1b5d6a55ffdaf75ae22ee2b77e9fdc06bfec6a3e906ab793f08856b268670d22e820e2fca273438c0531bfe29fd950b48b9f17c06ccd9b23a"
 
 [update]
 [update.modrinth]
 mod-id = "q8rZUpjS"
-version = "91zQqaH6"
+version = "T2OxGigF"

@@ -1,0 +1,23 @@
+{
+  "_comment_houses": "--- VILLAGE HOUSE WEIGHTS ---",
+  "plains_chef_house_comment": "Weight (0-100) of the chef house in plains village house pools. Default: 6.",
+  "plains_chef_house": 6,
+  "plains_cook_house_comment": "Weight (0-100) of the cook house in plains village house pools. Default: 5.",
+  "plains_cook_house": 5,
+  "desert_chef_house_comment": "Weight (0-100) of the chef house in desert village house pools. Default: 7.",
+  "desert_chef_house": 7,
+  "desert_cook_house_comment": "Weight (0-100) of the cook house in desert village house pools. Default: 5.",
+  "desert_cook_house": 5,
+  "taiga_chef_house_comment": "Weight (0-100) of the chef house in taiga village house pools. Default: 6.",
+  "taiga_chef_house": 6,
+  "taiga_cook_house_comment": "Weight (0-100) of the cook house in taiga village house pools. Default: 5.",
+  "taiga_cook_house": 5,
+  "savanna_chef_house_comment": "Weight (0-100) of the chef house in savanna village house pools. Default: 7.",
+  "savanna_chef_house": 7,
+  "savanna_cook_house_comment": "Weight (0-100) of the cook house in savanna village house pools. Default: 4.",
+  "savanna_cook_house": 4,
+  "snowy_chef_house_comment": "Weight (0-100) of the chef house in snowy village house pools. Default: 7.",
+  "snowy_chef_house": 7,
+  "snowy_cook_house_comment": "Weight (0-100) of the cook house in snowy village house pools. Default: 4.",
+  "snowy_cook_house": 4
+}

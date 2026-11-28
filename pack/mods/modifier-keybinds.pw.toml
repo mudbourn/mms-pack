@@ -1,13 +1,13 @@
 name = "Modifier Keybinds"
-filename = "modifier_keybinds-fabric-1.1.0+1.21.11.jar"
+filename = "modifier_keybinds-fabric-1.1.0+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/fUIcgq6j/versions/IqSrKyuJ/modifier_keybinds-fabric-1.1.0%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/fUIcgq6j/versions/sDauu7z0/modifier_keybinds-fabric-1.1.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "56ebd2eeb267d204e1b71fe8b02f8571fb98389f8a803c87c7f2984da7aeb0ce65d9b48c1aafcfb57e3f102f1ec57265cc295ad5a1acc3938b9926650a9f6299"
+hash = "8ff877550f17b3617c7b2837fb755fac2149700477eb5aebee119b3090e916f5218537688ce9a261522c77db61cc9d84b801f476c5874f9aaa09126d0e640be3"
 
 [update]
 [update.modrinth]
 mod-id = "fUIcgq6j"
-version = "IqSrKyuJ"
+version = "sDauu7z0"

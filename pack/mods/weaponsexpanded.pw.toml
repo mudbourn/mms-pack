@@ -1,13 +1,13 @@
 name = "Weapons Expanded"
-filename = "weaponsexpanded_1.21.11_1.9.3.1_fabric.jar"
+filename = "weaponsexpanded_26.3_2.1.2.2_fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/8pBLL0kb/versions/YbBlMo0T/weaponsexpanded_1.21.11_1.9.3.1_fabric.jar"
+url = "https://cdn.modrinth.com/data/8pBLL0kb/versions/FLx4ZXuF/weaponsexpanded_26.3_2.1.2.2_fabric.jar"
 hash-format = "sha512"
-hash = "915da866b6cd7a15a8f40e74a44bc1c1869e7188826dfde7760d57c306aac1e5eb48341ddfd0c5d2eed14b2a309c86fc62d88676b35414f78fedbecde6561ea1"
+hash = "b5a68ddea310f70fbddb055c41d14732807cef2dcc9c529cbc12dd96b9a5f05f463ec6c8897263d1db7faf24fcce6a8146100fd0bdc54021bb692b98253705cb"
 
 [update]
 [update.modrinth]
 mod-id = "8pBLL0kb"
-version = "YbBlMo0T"
+version = "FLx4ZXuF"

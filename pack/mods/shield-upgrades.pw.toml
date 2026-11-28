@@ -3,11 +3,11 @@ filename = "shield-upgrades-1.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/qhzGVNi1/versions/FRNsqOsE/shield-upgrades-1.1.2.jar"
+url = "https://cdn.modrinth.com/data/qhzGVNi1/versions/pafBpIy9/shield-upgrades-1.1.2.jar"
 hash-format = "sha512"
-hash = "f09ad77cb09b523e70c660cdc129b66b7de09c0f226e2346b1303b8601c992d71f168d93025446a3a8fb7f5dc8a9a55cffe6ff4edef15df61d230b449724e398"
+hash = "019e1b0ef9e2aad3fee5d0a5fd3532c6cc743b7617097f74c53d068d861a2c3227d39dbb21b485a2321274e63fd2dc2e7a3b7fe643cae56483cfde5e40e261fd"
 
 [update]
 [update.modrinth]
 mod-id = "qhzGVNi1"
-version = "FRNsqOsE"
+version = "pafBpIy9"

@@ -1,7 +1,7 @@
 {
 	// GLOBAL MULTIPLIERS
-	riddenDragonGroundSpeedMultiplier: 1.25,
-	riddenDragonFlyingSpeedMultiplier: 1.6,
+	riddenDragonGroundSpeedMultiplier: 0.82,
+	riddenDragonFlyingSpeedMultiplier: 1.23,
 	// Base dragon attributes.
 	// Note that in vanilla game attribute values are limited by certain range (this can be changed by other mods):
 	// Damage: [0;2048]
@@ -26,9 +26,9 @@
 	wyvernBaseSecondaryAttackCooldown: 30,
 	wyvernBasePrimaryAttackCooldown: 80,
 	wyvernBaseAccelerationDuration: 400,
-	wyvernRotationSpeedGround: 8.0,
-	wyvernRotationSpeedAir: 6.0,
-	wyvernVerticalSpeed: 0.5,
+	wyvernRotationSpeedGround: 12.0,
+	wyvernRotationSpeedAir: 9.0,
+	wyvernVerticalSpeed: 0.8,
 	// MOLECLAW ATTRIBUTES
 	moleclawDamage: 12.0,
 	moleclawKnockback: 0.5,
@@ -37,8 +37,8 @@
 	moleclawArmorToughness: 6.0,
 	moleclawGroundSpeed: 0.3,
 	moleclawBaseSecondaryAttackCooldown: 30,
-	moleclawBasePrimaryAttackCooldown: 60,
-	moleclawRotationSpeedGround: 6.0,
+	moleclawBasePrimaryAttackCooldown: 30,
+	moleclawRotationSpeedGround: 9.0,
 	// RIVER PIKEHORN ATTRIBUTES
 	riverPikehornDamage: 4.0,
 	riverPikehornKnockback: 0.0,
@@ -49,9 +49,9 @@
 	riverPikehornFlyingSpeed: 1.0,
 	riverPikehornBasePrimaryAttackCooldown: 20,
 	riverPikehornBaseAccelerationDuration: 200,
-	riverPikehornRotationSpeedGround: 10.0,
-	riverPikehornRotationSpeedAir: 16.0,
-	riverPikehornVerticalSpeed: 0.2,
+	riverPikehornRotationSpeedGround: 15.0,
+	riverPikehornRotationSpeedAir: 24.0,
+	riverPikehornVerticalSpeed: 0.32,
 	// LIGHTNING CHASER ATTRIBUTES
 	lightningChaserDamage: 14.0,
 	lightningChaserKnockback: 0.3,
@@ -64,9 +64,9 @@
 	lightningChaserBasePrimaryAttackCooldown: 100,
 	lightningChaserBaseSpecialAttackCooldown: 300,
 	lightningChaserBaseAccelerationDuration: 800,
-	lightningChaserRotationSpeedGround: 9.0,
-	lightningChaserRotationSpeedAir: 9.0,
-	lightningChaserVerticalSpeed: 0.5,
+	lightningChaserRotationSpeedGround: 13.5,
+	lightningChaserRotationSpeedAir: 13.5,
+	lightningChaserVerticalSpeed: 0.8,
 	// MAGMAMUNCHER ATTRIBUTES
 	magmamuncherDamage: 5.0,
 	magmamuncherKnockback: 0.2,
@@ -75,5 +75,5 @@
 	magmamuncherArmorToughness: 0.0,
 	magmamuncherGroundSpeed: 0.2,
 	magmamuncherBasePrimaryAttackCooldown: 30,
-	magmamuncherRotationSpeedGround: 20.0
+	magmamuncherRotationSpeedGround: 30.0
 }

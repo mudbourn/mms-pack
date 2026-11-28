@@ -1,13 +1,13 @@
 name = "Skin Restorer"
-filename = "skinrestorer-2.11.1+1.21.11-fabric.jar"
+filename = "skinrestorer-2.11.1+26.3-fabric.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/ghrZDhGW/versions/TnR5nkXO/skinrestorer-2.11.1%2B1.21.11-fabric.jar"
+url = "https://cdn.modrinth.com/data/ghrZDhGW/versions/uPYFkQMi/skinrestorer-2.11.1%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "0bddd14d2475fdd9ddb7bd184a8b6cd7ae8962993c6e34ad6242b5a7378e549dfc5fdeb2f44d6802d59a95ac1900aeb074e3f8e2c9f5055cd5453b837b31e309"
+hash = "5420ca98c018d4b1ef60329c983b8e73ccb034e29175a7660442ca2b24e706c64a15d0afa54a3dc55b188d67623e981aef5e61be36cc57d2fc11d6177b935d3b"
 
 [update]
 [update.modrinth]
 mod-id = "ghrZDhGW"
-version = "TnR5nkXO"
+version = "uPYFkQMi"

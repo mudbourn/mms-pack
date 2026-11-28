@@ -1,13 +1,13 @@
 name = "Mob AI Tweaks"
-filename = "mob-ai-tweaks-1.11.3-1.21.11.jar"
+filename = "mob-ai-tweaks-1.11.0-beta.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/egIM2bKK/versions/bFb56Zw2/mob-ai-tweaks-1.11.3-1.21.11.jar"
+url = "https://cdn.modrinth.com/data/egIM2bKK/versions/CExkBTN8/mob-ai-tweaks-1.11.0-beta.jar"
 hash-format = "sha512"
-hash = "0030724b8ef8757e2778980d84ab2bfdc29296ee660133a348d9574ccbf555ef2272a5762b665dfc3d8caa8c2eab1d6c08fc9bc4ed00eba836c61a0f6ecebc28"
+hash = "087e3707fcb2cb6ba9e6ca6f60f4df0800283d287f68d062b27ea10dce26b60e181b4037d04e94d314c8e58c93c5c7e2f22de8ce82dce55d917dd5b691d0d88d"
 
 [update]
 [update.modrinth]
 mod-id = "egIM2bKK"
-version = "bFb56Zw2"
+version = "CExkBTN8"

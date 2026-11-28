@@ -1,13 +1,13 @@
 name = "SleepWarp (Updated)"
-filename = "sleepwarp-2.10.0+1.21.11.jar"
+filename = "sleepwarp-2.13.0+26.3-rc-3.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/DlSXkZVT/versions/pkJY3v4y/sleepwarp-2.10.0%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/DlSXkZVT/versions/gJSdXSWG/sleepwarp-2.13.0%2B26.3-rc-3.jar"
 hash-format = "sha512"
-hash = "b66374cf2571f17e008c328708f2f97e943ad71bfaa785b71d3c4bb979ab5386109f3cd8e3056cc24a60f8d46d9e97c48c15efa7d32131188b872f8b60507c9c"
+hash = "70a657d9498cc2c80122b7c5f155a8a91d1b13f5e768954a1146d15b993e6f2eb2a3ccd86680fa54db1d87d2030e21693559d13405542d851837a21b477f63fb"
 
 [update]
 [update.modrinth]
 mod-id = "DlSXkZVT"
-version = "pkJY3v4y"
+version = "gJSdXSWG"

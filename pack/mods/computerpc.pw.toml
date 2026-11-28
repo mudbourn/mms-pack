@@ -1,13 +1,13 @@
 name = "Computerpc"
-filename = "computerpc-1.1.1-1.21.11-fabric.jar"
+filename = "computerpc-1.1.0-26.1.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5CM4hrGS/versions/LRPs9rpT/computerpc-1.1.1-1.21.11-fabric.jar"
+url = "https://cdn.modrinth.com/data/5CM4hrGS/versions/r2lvirFX/computerpc-1.1.0-26.1.1-fabric.jar"
 hash-format = "sha512"
-hash = "9acf55c3fd5ed3d0308405d1b5631fa00806ffd26ad7c8485136524dbd9d2cef012bb0bb53a6d64eada55147c6925426a9cf22a62b4cda73a99c4b8eff8f4879"
+hash = "eb16619043beb92dce14428c56cac3b6e7c19d7ee6c4160c559f03171fcede2c7c52d03cf157f5969d6172a6cd379ec96ce7d85e05d69d2275ac7de962bcebce"
 
 [update]
 [update.modrinth]
 mod-id = "5CM4hrGS"
-version = "LRPs9rpT"
+version = "r2lvirFX"

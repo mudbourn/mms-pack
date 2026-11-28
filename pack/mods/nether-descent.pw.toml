@@ -1,0 +1,13 @@
+name = "Nether Descent"
+filename = "Nether-Descent-Fabric-1.0.14-mc26.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OMC5QQv5/versions/OKShjczi/Nether-Descent-Fabric-1.0.14-mc26.2.jar"
+hash-format = "sha512"
+hash = "2807160e1c2453167b9b7cbe0139e3f6109db7a8d359ceef5028499825131cf5eedd37a32ffccea20b200f4f633c1f7af38f486a637a91514cea08f91d53bc69"
+
+[update]
+[update.modrinth]
+mod-id = "OMC5QQv5"
+version = "OKShjczi"

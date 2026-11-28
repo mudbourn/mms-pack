@@ -1,9 +1,9 @@
 {
   "rollWidget": {
-    "origin": "BOTTOM",
+    "origin": "BOTTOM_LEFT",
     "offset": {
-      "field_1343": -216.27734,
-      "field_1342": -23.823345
+      "x": 173.20898,
+      "y": -48.819042
     }
   }
 }

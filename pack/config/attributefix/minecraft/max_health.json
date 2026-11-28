@@ -1,7 +1,7 @@
 {
   "modify_range": {
     "//": "Determines if the range for the attribute should be modified or not.",
-    "//default": false,
+    "//default": true,
     "value": false
   },
   "min": {
@@ -11,7 +11,7 @@
   },
   "max": {
     "//": "The highest possible value for the attribute.",
-    "//default": 1024.0,
+    "//default": 1000000.0,
     "value": 1024.0
   }
 }

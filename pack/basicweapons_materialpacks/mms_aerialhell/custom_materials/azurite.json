@@ -1,0 +1,10 @@
+{
+  "material_name": "azurite",
+  "durability": 110,
+  "mining_speed": 12.0,
+  "attack_damage_bonus": 0.0,
+  "attack_speed_bonus": 0.0,
+  "reach_bonus": 0.0,
+  "enchantability": 22,
+  "repair_ingredient": "#aerialhell:repairs_azurite_material"
+}

@@ -1,0 +1,24 @@
+{
+	// When enabled, players will receive environmental temperature reductions from exposure in cold biomes. This can also be toggled on a per-world basis with the game rule frostiful:enable_environment_freezing.
+	enableEnvironmentFreezing: true,
+	// The interval, in ticks, between applications of environmental freezing to players. Must be at least 0.
+	environmentFreezingTickInterval: 1,
+	// The minimum temperature scale to which environmental freezing will cool a player. Must be between -1 and 0 (inclusive)
+	minEnvironmentalFreezingTemperatureScale: -1.0,
+	// Multiplies the temperature point reduction from environmental freezing.
+	environmentTemperatureMultiplier: 1.0,
+	// The minimum block light level that is considered to be well-lit and warm. Must be at least 0.
+	minLightForWarmth: 5,
+	// Multiples the temperature reduction per tick of entities that are wet. Must be at least 0.
+	environmentFreezingSoakedMultiplier: 2.0,
+	// The maximum temperature that can be cold, in Celsius. May not exceed 15°C.
+	maxTemperatureForColdC: 10.0,
+	// How many degrees Celsius per temperature level decrease. Smaller numbers makes colder areas freeze players faster. Must be positive.
+	degreesCPerTemperatureDecrease: 10.0,
+	// The temperature scale below which entities will begin to shiver. Must be between -1 and 0 (inclusive).
+	shiverBelowTemperatureScale: -0.51,
+	// Multiplies the heating applied each tick to entities that are shivering. Note that the hunger cost of shivering also scales with this multiplier. Must be at least 0.
+	shiveringWarmthMultiplier: 1.0,
+	// When a player is below this food level, the player will stop consuming hunger and stop being warmed by shivering to prevent starvation. Must be between 0 and 20 (inclusive).
+	shiverWarmingMinFoodLevel: 10
+}

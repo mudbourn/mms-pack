@@ -1,13 +1,13 @@
 name = "Raise Sound Limit Simplified"
-filename = "rsls-1.1.17.jar"
+filename = "rsls-1.4.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/SKW62Pht/versions/BA8Hz4ei/rsls-1.1.17.jar"
+url = "https://cdn.modrinth.com/data/SKW62Pht/versions/2sa9UZP2/rsls-1.4.0.jar"
 hash-format = "sha512"
-hash = "fd447886905dd268e26bec159549784a89bba3811b83fd2486e15d5d6dafafb09ab8de8c888aeee282c8f0bd90e69aa939b0874fabab5ce9037566bd9e401737"
+hash = "f04fcfd29d52de8a60f5f24849ec90f32b97d6c8bc70ca37110ed5a8325976ef3b91b971653e169e1ad6bc2372dc08326e807d76ddb337430275c796961ed888"
 
 [update]
 [update.modrinth]
 mod-id = "SKW62Pht"
-version = "BA8Hz4ei"
+version = "2sa9UZP2"

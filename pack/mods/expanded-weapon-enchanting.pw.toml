@@ -1,13 +1,13 @@
 name = "Expanded Weapon Enchanting"
-filename = "expanded-weapon-enchanting-1.2.10.jar"
+filename = "expanded-weapon-enchanting-1.2.12.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/aa4EyFDP/versions/CDYFjtZm/expanded-weapon-enchanting-1.2.10.jar"
+url = "https://cdn.modrinth.com/data/aa4EyFDP/versions/ZSgc26XZ/expanded-weapon-enchanting-1.2.12.jar"
 hash-format = "sha512"
-hash = "9edee157be7682b6340972bf7e345f5e851c173c8d6c120f6dc4e2884160460d32e73e0d4e575129577785376af8217a9069dc432cddf2253c954778fe12ea8a"
+hash = "7f7efc07fd3dea463da1c632202b1ea12ea84fbc5c0ba8198f8f7f7dc35c22ad5d47199d47aacf064bac6a5f4b3f0f3d03f94010bceb32a2d87a22a6b44a9a16"
 
 [update]
 [update.modrinth]
 mod-id = "aa4EyFDP"
-version = "CDYFjtZm"
+version = "ZSgc26XZ"

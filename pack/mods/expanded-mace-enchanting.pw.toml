@@ -1,13 +1,13 @@
 name = "Expanded Mace Enchanting"
-filename = "expanded-mace-enchanting-1.0.10.jar"
+filename = "expanded-mace-enchanting-1.0.12.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/RJgQJsbo/versions/Ru7DkyqU/expanded-mace-enchanting-1.0.10.jar"
+url = "https://cdn.modrinth.com/data/RJgQJsbo/versions/R8cJMYgv/expanded-mace-enchanting-1.0.12.jar"
 hash-format = "sha512"
-hash = "21f800fef2704a38f2546a7a5d0a23aec4309d7988f8841d6de7e5045ecead2ebd0c516b26ac60550e027e7077c6d414a0e94f7a19c21525d913ad391cd4de1e"
+hash = "889351efab7a1c44a62a7a6e29f626287d0a183622499f0bcbd4b78a4fb927128c167778d3dc878f30d199acfdf7ef01c6ee201749d605b843091d5981b84a3c"
 
 [update]
 [update.modrinth]
 mod-id = "RJgQJsbo"
-version = "Ru7DkyqU"
+version = "R8cJMYgv"

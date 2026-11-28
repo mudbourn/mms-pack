@@ -1,13 +1,13 @@
 name = "Combat Amenities"
-filename = "combatamenities-3.1.7-1.21.11.jar"
+filename = "combatamenities-3.2.3-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6xkq8JXv/versions/6o3FVQZE/combatamenities-3.1.7-1.21.11.jar"
+url = "https://cdn.modrinth.com/data/6xkq8JXv/versions/LG5U4iZb/combatamenities-3.2.3-26.3.jar"
 hash-format = "sha512"
-hash = "6e535cdff0d7f45abd333b47140bae9f5a698bd02fac0af8aa8ee1d880f17e1dbc864ab4372212d26959eed22c9b43ddeb3e961d867c7b7c5f1ceda7e3fd1153"
+hash = "dd717a9d93fedc7602eee60b53a67cd19171c4aed025a0ab10cef9c3264d33cd6245f05aeafdcb57c85cfb8236db8cce8e157e2ec376ee99f8f5a7f2f7194826"
 
 [update]
 [update.modrinth]
 mod-id = "6xkq8JXv"
-version = "6o3FVQZE"
+version = "LG5U4iZb"

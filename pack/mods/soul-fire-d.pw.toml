@@ -1,13 +1,13 @@
 name = "Soul Fire'd"
-filename = "soul-fire-d-fabric-1.21.11-6.1.0.jar"
+filename = "soul-fire-d-fabric-26.2-6.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/d6MhxwRo/versions/T2eWznMl/soul-fire-d-fabric-1.21.11-6.1.0.jar"
+url = "https://cdn.modrinth.com/data/d6MhxwRo/versions/TzBdY6Z9/soul-fire-d-fabric-26.2-6.1.0.jar"
 hash-format = "sha512"
-hash = "ac707461ff676cfe6b68c53b94ea18c4a6e780634db927edb4a7d9c62b057c160295afff4f63cd3777abb6db174a5c3e03bc5d60cb18bfa709977cc05d7a36eb"
+hash = "8b66a0aeda7b9830de23a43edf3dfcab34257b85d31926e7fe06aa8b44a6632210d2812f9d44811dcd570b2a784b555c82da8825856bf6aaab2d32d2e35d2344"
 
 [update]
 [update.modrinth]
 mod-id = "d6MhxwRo"
-version = "T2eWznMl"
+version = "TzBdY6Z9"

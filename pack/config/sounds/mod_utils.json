@@ -1,3 +1,4 @@
 {
-	"hideSoundsButtonInSoundMenu": true
+	"hideSoundsButtonInSoundMenu": true,
+	"globalVolume": 1.0
 }

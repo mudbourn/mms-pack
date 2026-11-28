@@ -1,1 +1,490 @@
-{"version":1,"overrides":{"fabricloader":{"+depends":{"fabricloader":">=0.19.2"}},"minecraft":{"+recommends":{"MMS Live":">2.6.0"}},"inspectanimations":{"-depends":{"modmenu":"*"}}}}
+{
+	"version": 1,
+	"overrides": {
+		"accdelight": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"animatica": {
+			"-depends": {
+				"fabric": "*",
+				"minecraft": "*"
+			},
+			"+depends": {
+				"fabric-api": "*",
+				"minecraft": "*"
+			}
+		},
+		"arrowentitylootdrop": {
+			"-depends": {
+				"fabric": "*",
+				"minecraft": "*"
+			},
+			"+depends": {
+				"fabric-api": "*",
+				"minecraft": "*"
+			}
+		},
+		"basicweapons": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"biomeswevegone": {
+			"-depends": {
+				"fabric": "*"
+			},
+			"+depends": {
+				"fabric-api": "*"
+			}
+		},
+		"bountiful-fish": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"bura": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"chatpatches": {
+			"-conflicts": {
+				"morechathistory": "*"
+			}
+		},
+		"cobweb": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"computerpc": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"corgilib": {
+			"-depends": {
+				"fabric": "*"
+			},
+			"+depends": {
+				"fabric-api": "*"
+			}
+		},
+		"crawlondemand": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"debugify": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"disablemod": {
+			"-depends": {
+				"minecraft": "*",
+				"fabric": "*"
+			},
+			"+depends": {
+				"minecraft": "*",
+				"fabric-api": "*"
+			}
+		},
+		"distanthorizons": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"dynamic_fps": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"expanded_weaponry": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"fastquit": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"frostiful": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"furnish": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"ghastfire73": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"immersive_storms": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"kielsonsapi": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"languagereload": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"locator-border": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"mapsyncer": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"midnightlib": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mob-ai-tweaks": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"mr_bubblellaneous": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_craftable_saddlesbackport": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_deadly_deadlydungeon": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_dungeons_andtaverns": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_enchanted_utilities": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_happy_ghastbutfast3xspeed": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_invisible_armorrecipe": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_just_scythe": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_lukis_ancientcities": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_lukis_crazychambers": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_lukis_grandcapitals": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_lukis_strongholds": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_lukis_woodlandmansions": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_nametag_recipebackport": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_shield_upgrades": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_stonecutter_damage": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_superior_stonecutter": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_towerinator": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"mr_training_dummy": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"nocreativedrift": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"optigui": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"prometheus": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"roulettecasino": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"scorchful": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"sodium": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"soul_fire_d": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"stewbeet_random_mob_sizes_dp": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"terraform-wood-api-v1": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"thermoo": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"undergroundworlds": {
+			"-depends": {
+				"minecraft": "*",
+				"forgeconfigapiport": "*"
+			},
+			"+depends": {
+				"minecraft": "*",
+				"forgeconfigapiport": "*"
+			}
+		},
+		"unwrecked_ships_plus": {
+			"-depends": {
+				"fabric-resource-loader-v0": "*"
+			},
+			"+depends": {
+				"fabric-resource-loader-v1": "*"
+			}
+		},
+		"yumi_mc_core": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		}
+	}
+}

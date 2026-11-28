@@ -6,7 +6,7 @@
 	naturalRiverPikehornSpawn: true,
 	// Note: Lightning Chaser doesn't have variants for natural spawn defined and thus won't appear by default.
 	// You have to add name spawns manually via datapack if you want it to spawn naturally
-	naturalLightningChaserSpawn: false,
+	naturalLightningChaserSpawn: true,
 	naturalMagmamuncherSpawn: true,
 	// Defines a chance of Lightning Chaser spawning near player during thunderstorms each 30 seconds (1200 ticks)
 	lightningChaserThunderstormSpawnChance: 10,

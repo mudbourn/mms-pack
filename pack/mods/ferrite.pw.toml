@@ -1,0 +1,13 @@
+name = "Ferrite"
+filename = "ferrite-0.7.5-alpha+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/c2DHmFvV/versions/M5T7xVKr/ferrite-0.7.5-alpha%2B26.3.jar"
+hash-format = "sha512"
+hash = "0382a47cbed17c4e1a02355e215eddb7d8ceaeaa4adad16863555d96c2d257895956dfdfd940fc23ad627836e558e716cc60e4729b5c8ddfb02476d0f5bda9f0"
+
+[update]
+[update.modrinth]
+mod-id = "c2DHmFvV"
+version = "M5T7xVKr"

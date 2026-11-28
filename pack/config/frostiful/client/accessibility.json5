@@ -1,0 +1,6 @@
+{
+	// Whether to shake the player's hand in first person when cold.
+	shakeHandWhenShivering: true,
+	// How intense the hand shaking should be when shivering.
+	handShakeIntensity: 1.0
+}

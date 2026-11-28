@@ -1,13 +1,13 @@
 name = "Compact Help Command"
-filename = "compacthelpcommand-1.21.11-2.9.jar"
+filename = "compacthelpcommand-26.3.0-3.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/XdiGl7ZL/versions/Uo0h0wud/compacthelpcommand-1.21.11-2.9.jar"
+url = "https://cdn.modrinth.com/data/XdiGl7ZL/versions/rkifazvP/compacthelpcommand-26.3.0-3.1.jar"
 hash-format = "sha512"
-hash = "68013f3798fc0c4c470b913e1b930090520e4cdbd4772688f26e00057e42887b521956bfe3f0a3dedde338faf2566550eded58f3d13e397782773197e5936c56"
+hash = "30ff20c995388579004f478433e004971989948a8841e0e220d08c40f1524653d8739ef8a50c68a4f8e2caa61b7ef84e8b968a6e3b0f153fc95175412544f54a"
 
 [update]
 [update.modrinth]
 mod-id = "XdiGl7ZL"
-version = "Uo0h0wud"
+version = "rkifazvP"

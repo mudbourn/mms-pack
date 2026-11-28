@@ -1,13 +1,13 @@
 name = "Enchanted Utilities"
-filename = "enchanted-utilities-1.2.0.jar"
+filename = "enchanted-utilities-1.3.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Tu3w5HjV/versions/M0hBXgk7/enchanted-utilities-1.2.0.jar"
+url = "https://cdn.modrinth.com/data/Tu3w5HjV/versions/AW6Ffc9P/enchanted-utilities-1.3.0.jar"
 hash-format = "sha512"
-hash = "cecef41ed151e15b631f427165d11c669f9b99017567a1acd9731db74f441ed19837ddd01cc63bec2c4dc84e97daa9fe1a812c94973928b9138a3e1b23218d8a"
+hash = "7b3423a8f646f5c59e6aa29f0b9239d3a1985bd662233b319ae12e2e3780f6038834e7c59410bb5337ce7d229f70c99f4dd8fd52a50d0816ecb577d06cff7e26"
 
 [update]
 [update.modrinth]
 mod-id = "Tu3w5HjV"
-version = "M0hBXgk7"
+version = "AW6Ffc9P"

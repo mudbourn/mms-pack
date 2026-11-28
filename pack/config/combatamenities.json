@@ -18,7 +18,7 @@
   "builtInLoyalty": true,
   "throwableFirecharge": true,
   "shieldTweaks": true,
-  "shieldParryTime": 5,
+  "shieldParryTime": 7,
   "enderPearlTweaks": true,
   "bowTweaks": true
 }
