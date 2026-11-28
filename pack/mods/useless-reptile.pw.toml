@@ -1,13 +1,13 @@
 name = "Useless Reptile"
-filename = "useless-reptile-0.14.3-26.3.jar"
+filename = "useless-reptile-0.15.0+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YE4QRt8F/versions/iZWK9bmg/useless-reptile-0.14.3-26.3.jar"
+url = "https://cdn.modrinth.com/data/YE4QRt8F/versions/BnhKyJFO/useless-reptile-0.15.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "8ff363f37bf83249ca8843f77034d31053f58048431042aff452710f4bb13639502948b6c798b109fbbeb65b33014e681c4f9d37e497a9b42a2e0583599b8bb7"
+hash = "24052caaa96f760fb2bf60b5a789927a072304b6e8b39c3e41c0f212d62f644fb96f7513b6e5aa53d61b1cfd16b67f6ddff6a11925c37f72179002c01af72d19"
 
 [update]
 [update.modrinth]
 mod-id = "YE4QRt8F"
-version = "iZWK9bmg"
+version = "BnhKyJFO"

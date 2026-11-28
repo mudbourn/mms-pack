@@ -1,13 +1,13 @@
 name = "RightClickHarvest"
-filename = "rightclickharvest-fabric-4.7.1-26.3.x.jar"
+filename = "rightclickharvest-fabric-4.7.2-26.3.x.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/Cnejf5xM/versions/JqbL9uGG/rightclickharvest-fabric-4.7.1-26.3.x.jar"
+url = "https://cdn.modrinth.com/data/Cnejf5xM/versions/UDkHxLtI/rightclickharvest-fabric-4.7.2-26.3.x.jar"
 hash-format = "sha512"
-hash = "fdb4de2b7dbd55ba3b3de9c27c3648948d29b95a398be0f33fb6c3cb4795f8779c6a3088b02034b7889235d03a3c38cc01e0b00797419b9f504aed2944040325"
+hash = "1e835494b4ca6911283b8b64406be8d0bea61450d2f5d50f683c671fe6698247ab6fee8fdf746eceaef0b2de2f5d5cdab49a29be433eeb6021c8be7282bac2dd"
 
 [update]
 [update.modrinth]
 mod-id = "Cnejf5xM"
-version = "JqbL9uGG"
+version = "UDkHxLtI"

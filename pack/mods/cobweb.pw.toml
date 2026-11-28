@@ -1,13 +1,13 @@
 name = "Cobweb"
-filename = "cobweb-fabric-26.2-1.4.0.jar"
+filename = "cobweb-fabric-26.3-2.0.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/dQcfqGbl/versions/IPHT5hIY/cobweb-fabric-26.2-1.4.0.jar"
+url = "https://cdn.modrinth.com/data/dQcfqGbl/versions/OGK69LnD/cobweb-fabric-26.3-2.0.0.jar"
 hash-format = "sha512"
-hash = "afa7453a04e15c54840877dd1c2e2a37b0b1f7afb380a14875e226f9c944c5f8d0bb89fd183716052be04522c3a1c310c6ab2714c4332f77ec61a03c03d067b1"
+hash = "e61a0e1b1516e234feb2f3b40eb5a2aeafc978636ca843ef22ed13dbf5f676b50b8e1333ed0cd67a68ce808fbca47fa69e1883aaa118f6dac49a4f7e91ee26e4"
 
 [update]
 [update.modrinth]
 mod-id = "dQcfqGbl"
-version = "IPHT5hIY"
+version = "OGK69LnD"

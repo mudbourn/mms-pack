@@ -1,13 +1,13 @@
 name = "Additional Entity Attributes"
-filename = "additionalentityattributes-fabric-2.2.4+26.3.jar"
+filename = "additionalentityattributes-fabric-2.2.5+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6oFu5eHi/versions/b2o0BJHm/additionalentityattributes-fabric-2.2.4%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/6oFu5eHi/versions/KryssaPb/additionalentityattributes-fabric-2.2.5%2B26.3.jar"
 hash-format = "sha512"
-hash = "3b1a999d4cefb7215f2634540359825d8a2f705a8b572feb820b3d97a461ed9cff670e3a185a6f8bf349f4ae427f6c44b1a5ba1c71bd390e2fa2418d7a6f0ce4"
+hash = "53f5cf87da9a9744a5e168d50b74aa06d6fca9c514c1ae4a85275090436babc2be34b672a621b9222e93ebf59868463176534356f7395bbc12b4864a69e810ee"
 
 [update]
 [update.modrinth]
 mod-id = "6oFu5eHi"
-version = "b2o0BJHm"
+version = "KryssaPb"

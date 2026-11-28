@@ -1,13 +1,13 @@
 name = "MineVegas Casino"
-filename = "minevegas-casino-fabric-1.21.11-1.1.2.jar"
+filename = "minevegas-casino-fabric-26.3-1.1.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "505cb0db4c1609f6172318b5faae0426f60c868c"
+hash = "b739881a1e13a69ea6a1e958e90a3609d6f80abc"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9548089
+file-id = 9548106
 project-id = 1732776

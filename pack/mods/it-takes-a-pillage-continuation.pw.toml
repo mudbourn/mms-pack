@@ -3,11 +3,11 @@ filename = "takesapillage-fabric-1.0.13+mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/QOJOg1gE/versions/ea1YvgAO/takesapillage-fabric-1.0.13%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/QOJOg1gE/versions/MaIwx5IZ/takesapillage-fabric-1.0.13%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "856f2c693f45966a1235e0faa0359483b10e527295c275166a595f5514ad564ff97cbcf330ca1eda33489059b1635ef0e68e6e2a00e73b9f0c9e3f75055c22c4"
+hash = "21e27fb02ef6f223906cb0f997923461859ad7521b6fa54363a2e53695bc4b87fa833ba86c598862f071ff3c887f9f311d1e15fb6c3718c7763547dacb49fe18"
 
 [update]
 [update.modrinth]
 mod-id = "QOJOg1gE"
-version = "ea1YvgAO"
+version = "MaIwx5IZ"
