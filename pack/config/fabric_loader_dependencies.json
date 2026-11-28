@@ -37,6 +37,14 @@
 				"minecraft": "*"
 			}
 		},
+		"bettercoppergolem": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
 		"biomeswevegone": {
 			"-depends": {
 				"fabric": "*"
@@ -91,6 +99,14 @@
 			}
 		},
 		"crawlondemand": {
+			"-depends": {
+				"minecraft": "*"
+			},
+			"+depends": {
+				"minecraft": "*"
+			}
+		},
+		"cropsloverain": {
 			"-depends": {
 				"minecraft": "*"
 			},

@@ -3134,7 +3134,7 @@ hash = "62a62ce1a575fe381a62f8e8006b48ed02a7bf073fb68ee4315c7b39e80ecae1"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "11921dd98016820022a7b0c07962b4ea772c639a4e4ea8be7ed3da6f7c3f88b4"
+hash = "c365d16a14c03bbd5ed2d3e4924ccf180f8eb08a6a07c2f3f3e81160c5e1a72b"
 
 [[files]]
 file = "config/fabrishot.properties"
