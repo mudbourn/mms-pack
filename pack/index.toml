@@ -5353,7 +5353,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-restrict.pw.toml"
-hash = "6a08acce099f694431ad3db25b97da13b619d49e18f8777165d4f0b51d1922eb"
+hash = "a64a865d4e9d3373a275b4b4fac5bc003f0000333b490e4e25508a58cfda7c56"
 metafile = true
 
 [[files]]
