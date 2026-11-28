@@ -3770,7 +3770,7 @@ hash = "6a3760d2b7828efc524976294cc6fd17f16bdda9d9827bd55f8fcd58ce724355"
 
 [[files]]
 file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "4ab71565094c73805e8af65a063ca70d4193e03e39aa672f2bd404b40cd5e4ce"
+hash = "21173c5a64fc1edaffa96d95fbf35430aa5f39408f902d0ff908293f972ebdd0"
 
 [[files]]
 file = "config/modpack_defaults/config/fabrishot.properties"

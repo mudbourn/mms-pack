@@ -1,12 +1,12 @@
 name = "MMS Live"
 author = "eli3"
-version = "2.6.0"
+version = "3.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fab1ee1ebae7c579dc50a733958f254c17d05f4fc82100eb84d86004abe97369"
+hash = "6845e6153ec0e6d2d6aa886762cf06b6f2d6d5a9f3169b1895993bc414231a92"
 
 [versions]
 fabric = "0.20.1"
