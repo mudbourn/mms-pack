@@ -48,3 +48,11 @@ config/isxander-main-menu-credits.json
 # main with this same ignore file, so one entry covers both packs. The prod
 # lane warns if a new empty file reaches the index.
 config/essentialcommands/rules.txt
+# Markdown is gitignored repo-wide, so raw.githubusercontent serves a 404 for
+# any .md in the index and packwiz-installer fails on it. Docs are not needed
+# to play either.
+*.md
+# Per-world JEI lookup history and bookmarks from someone's own saves.
+config/jei/world/**
+# Resource pack changelogs are not needed to play.
+resourcepacks/**/changelog*.txt

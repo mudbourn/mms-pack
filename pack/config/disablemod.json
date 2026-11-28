@@ -21,53 +21,30 @@
     "expanded_weaponry:netherite_dagger",
     "expanded_weaponry:stone_dagger",
     "expanded_weaponry:wooden_dagger",
-    "jobsplustools:copper_compound_bow",
-    "jobsplustools:copper_longsword",
-    "jobsplustools:diamond_compound_bow",
-    "jobsplustools:diamond_longsword",
-    "jobsplustools:golden_compound_bow",
-    "jobsplustools:golden_longsword",
-    "jobsplustools:iron_compound_bow",
-    "jobsplustools:iron_longsword",
-    "jobsplustools:netherite_compound_bow",
-    "jobsplustools:netherite_longsword",
-    "jobsplustools:stone_compound_bow",
-    "jobsplustools:stone_longsword",
-    "jobsplustools:wooden_compound_bow",
-    "jobsplustools:wooden_longsword",
     "weaponsexpanded:copper_glaive",
     "weaponsexpanded:copper_greatsword",
     "weaponsexpanded:copper_hammer",
-    "weaponsexpanded:copper_hatchet",
     "weaponsexpanded:diamond_glaive",
     "weaponsexpanded:diamond_greatsword",
     "weaponsexpanded:diamond_hammer",
-    "weaponsexpanded:diamond_hatchet",
     "weaponsexpanded:diamond_morningstar",
     "weaponsexpanded:golden_glaive",
     "weaponsexpanded:golden_greatsword",
     "weaponsexpanded:golden_hammer",
-    "weaponsexpanded:golden_hatchet",
     "weaponsexpanded:golden_morningstar",
     "weaponsexpanded:iron_glaive",
     "weaponsexpanded:iron_greatsword",
     "weaponsexpanded:iron_hammer",
-    "weaponsexpanded:iron_hatchet",
-    "weaponsexpanded:iron_morningstar",
     "weaponsexpanded:longbow",
     "weaponsexpanded:netherite_glaive",
     "weaponsexpanded:netherite_greatsword",
     "weaponsexpanded:netherite_hammer",
-    "weaponsexpanded:netherite_hatchet",
-    "weaponsexpanded:netherite_morningstar",
     "weaponsexpanded:stone_glaive",
     "weaponsexpanded:stone_greatsword",
     "weaponsexpanded:stone_hammer",
-    "weaponsexpanded:stone_hatchet",
     "weaponsexpanded:wooden_glaive",
     "weaponsexpanded:wooden_greatsword",
-    "weaponsexpanded:wooden_hammer",
-    "weaponsexpanded:wooden_hatchet"
+    "weaponsexpanded:wooden_hammer"
   ],
   "refunds": {
     "weaponsexpanded:copper_glaive": {
@@ -78,24 +55,12 @@
       "refund": "expanded_weaponry:copper_greatsword",
       "count": 1
     },
-    "weaponsexpanded:copper_hatchet": {
-      "refund": "jobsplustools:copper_hatchet",
-      "count": 1
-    },
     "weaponsexpanded:diamond_glaive": {
       "refund": "basicweapons:diamond_glaive",
       "count": 1
     },
     "weaponsexpanded:diamond_greatsword": {
       "refund": "expanded_weaponry:diamond_greatsword",
-      "count": 1
-    },
-    "weaponsexpanded:diamond_hatchet": {
-      "refund": "jobsplustools:diamond_hatchet",
-      "count": 1
-    },
-    "weaponsexpanded:diamond_morningstar": {
-      "refund": "paladins:diamond_mace",
       "count": 1
     },
     "weaponsexpanded:golden_glaive": {
@@ -106,28 +71,12 @@
       "refund": "expanded_weaponry:golden_greatsword",
       "count": 1
     },
-    "weaponsexpanded:golden_hatchet": {
-      "refund": "jobsplustools:golden_hatchet",
-      "count": 1
-    },
-    "weaponsexpanded:golden_morningstar": {
-      "refund": "paladins:golden_mace",
-      "count": 1
-    },
     "weaponsexpanded:iron_glaive": {
       "refund": "basicweapons:iron_glaive",
       "count": 1
     },
     "weaponsexpanded:iron_greatsword": {
       "refund": "expanded_weaponry:iron_greatsword",
-      "count": 1
-    },
-    "weaponsexpanded:iron_hatchet": {
-      "refund": "jobsplustools:iron_hatchet",
-      "count": 1
-    },
-    "weaponsexpanded:iron_morningstar": {
-      "refund": "paladins:iron_mace",
       "count": 1
     },
     "weaponsexpanded:netherite_glaive": {
@@ -138,14 +87,6 @@
       "refund": "expanded_weaponry:netherite_greatsword",
       "count": 1
     },
-    "weaponsexpanded:netherite_hatchet": {
-      "refund": "jobsplustools:netherite_hatchet",
-      "count": 1
-    },
-    "weaponsexpanded:netherite_morningstar": {
-      "refund": "paladins:netherite_mace",
-      "count": 1
-    },
     "weaponsexpanded:stone_glaive": {
       "refund": "basicweapons:stone_glaive",
       "count": 1
@@ -154,20 +95,12 @@
       "refund": "expanded_weaponry:stone_greatsword",
       "count": 1
     },
-    "weaponsexpanded:stone_hatchet": {
-      "refund": "jobsplustools:stone_hatchet",
-      "count": 1
-    },
     "weaponsexpanded:wooden_glaive": {
       "refund": "basicweapons:wooden_glaive",
       "count": 1
     },
     "weaponsexpanded:wooden_greatsword": {
       "refund": "expanded_weaponry:wooden_greatsword",
-      "count": 1
-    },
-    "weaponsexpanded:wooden_hatchet": {
-      "refund": "jobsplustools:wooden_hatchet",
       "count": 1
     }
   }

@@ -3034,7 +3034,7 @@ hash = "0f225ab8423940db883938663ef73097674164e1f41aefc79b0179df0893d554"
 
 [[files]]
 file = "config/disablemod.json"
-hash = "352777ac2c83a6fd248b92928739d2f734d4005bdfcf0f97f4fdff658295710f"
+hash = "44a611625b86d55c75b22a6fe3b4feef3dae6a6b085dbeb50a05ee3a53ac89f8"
 
 [[files]]
 file = "config/displaydelight.toml"
@@ -3306,7 +3306,7 @@ hash = "72c171bed9d554dfa0a3d7af64c39194b95feaf3f787c1219603181c1316e58f"
 
 [[files]]
 file = "config/inspect-animations.json5"
-hash = "a70371e840bc3863219d13232e6d8bfe79fdfa203795b77cfabb390efdb31342"
+hash = "77f3754b97e06fc6633584c7e4a1deb4bd06a1379685f324134d050d7899ee6d"
 
 [[files]]
 file = "config/iris-excluded.json"
@@ -3461,70 +3461,6 @@ file = "config/jei/server/world/default/jei-server.ini"
 hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
 
 [[files]]
-file = "config/jei/world/local/New World/bookmarks.json"
-hash = "e9867535264e811b4fc507454e24de5d58dbb802865fe9477963934b69396d77"
-
-[[files]]
-file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "ac681e12ffe3e31ac6495f688bf6aafbeeec8df039e3a6685c9bffa66f54d897"
-
-[[files]]
-file = "config/jei/world/local/Testing/bookmarks.json"
-hash = "781b3abf6673fc901efb26547610554bbfba8be7d807ede9a3ac792e15b4eba9"
-
-[[files]]
-file = "config/jei/world/local/mob test (1)/lookupHistory.json"
-hash = "15e9faf402ed4d55ce1925407b05ca756dbac97bba2ad9310b1e989493827f17"
-
-[[files]]
-file = "config/jei/world/local/mob test (2)/lookupHistory.json"
-hash = "f36202c50f5b52364512ae041c8bc82034be3cc934d6bbc04e3c9c098e6af591"
-
-[[files]]
-file = "config/jei/world/local/mob test/bookmarks.json"
-hash = "966cd0bdbd346a0a709261dd2a4a9ed7d9011a4fea25796fb3c2084bc11831cd"
-
-[[files]]
-file = "config/jei/world/local/mob test/lookupHistory.json"
-hash = "03122200e7060b180f57bdcd68836791ce44b591645e2cfdb7dafc72d99a230b"
-
-[[files]]
-file = "config/jei/world/local/test cuz worlds keep crashing/bookmarks.json"
-hash = "1247f36dece00a07bbcb12e6cd0eb8c6cbd1645fb48cfddff5d4b7af5a7f799f"
-
-[[files]]
-file = "config/jei/world/local/test cuz worlds keep crashing/lookupHistory.json"
-hash = "07b9e64b184e8fc54113ef46e34c3489d484b753086ab2b68bfecd4c9f67ef05"
-
-[[files]]
-file = "config/jei/world/local/test/bookmarks.json"
-hash = "8fa8d3a3b73a2317f78a6dca5c6e4acd9e5eadda3d1a992709905936348fdd5a"
-
-[[files]]
-file = "config/jei/world/local/test/lookupHistory.json"
-hash = "bb82a70395b427076c154a8b5b29e9177bb281c57d988c4eba54166aac4726d7"
-
-[[files]]
-file = "config/jei/world/server/MMS Testing (mct_mudbourn_info)/bookmarks.json"
-hash = "e1b1c4e57b6551e429f60c67d62a89b67e4bb5dbe9b49f24310ae4c84d2a8932"
-
-[[files]]
-file = "config/jei/world/server/MMS Testing (mct_mudbourn_info)/lookupHistory.json"
-hash = "3bce898b589b475e8d167ad7ec97086fbe395df4fe1dc215543b8f854ae77483"
-
-[[files]]
-file = "config/jei/world/server/MMS_Testing_1aa9f7ce/lookupHistory.json"
-hash = "55794e89908d527fc516987a2c1bb3d8f26415b69a4bef930013c38fa3ff599b"
-
-[[files]]
-file = "config/jei/world/server/mudbourn_s_MC_Server__MMS__30c7fcbc/bookmarks.json"
-hash = "263e23ebb030fcb6842abb8c27ecf6d76cf2cf637a8bc633c280f099d012bf49"
-
-[[files]]
-file = "config/jei/world/server/mudbourn_s_MC_Server__MMS__30c7fcbc/lookupHistory.json"
-hash = "7dbf972473c31eba28eb5c03dce3ec1b5a632bd4fed082067f958eee66e43bae"
-
-[[files]]
 file = "config/jobsplus/jobsplus-client.yaml"
 hash = "612a051933f8d867ff14bd0e4f966c4a41ec153bd59d101d7452d011c76dff60"
 
@@ -3618,7 +3554,7 @@ hash = "62e27d531ebb30645777bbd7804645b6c27255c6959df1a9458b9f80364282a1"
 
 [[files]]
 file = "config/mms-restrict.json"
-hash = "8b7891f48b363168429cc8e7f3b6b3ed56f347871a2558e644b2390a06385792"
+hash = "9707ba195faf7fa2fe78c1f3dcaad99594ccc60af92c387f21194ac7f3ed41ef"
 
 [[files]]
 file = "config/mms_arsenal.json"
@@ -4209,14 +4145,6 @@ file = "config/streamsreflowing/bank_features/.withdrew_2_13_2"
 hash = "f3b140ccdb1cebbd5c3375656e6976e0d16a25f87f97c290458e7d4ce4f1eb45"
 
 [[files]]
-file = "config/streamsreflowing/bank_features/GUIDE.md"
-hash = "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/README.md"
-hash = "a83954d7f7b42ec5d3e856c493dfedc51fd9554ed3838533b2a49f28d27ec3b8"
-
-[[files]]
 file = "config/streamsreflowing/bank_features/examples/definition_example.json"
 hash = "913d0599539b99ddc90601fb2cfe3c3583f36176d2543ca45d318f04f11acd16"
 
@@ -4243,14 +4171,6 @@ hash = "3fefd4ede5d87fe46e74c19e642fb8ffc90dffee1b8ee255f1ae823a6bcb7178"
 [[files]]
 file = "config/streamsreflowing/bank_styles/.guide_version"
 hash = "50e7e6b3a76a8e32ef16b9e521d81fc69543c22c262d56f43e2e08a5ccdc30a2"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/GUIDE.md"
-hash = "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/README.md"
-hash = "cdd74c271d3d3683bc47c64a862165fdc423a2c8a73f85cbae29c511c3b94884"
 
 [[files]]
 file = "config/streamsreflowing/bank_styles/examples/01_smallest.json"
@@ -6028,10 +5948,6 @@ preserve = true
 [[files]]
 file = "resourcepacks/Better-Leaves-9.5/LICENSE"
 hash = "e9066842a3606b3f3af056f5db1dae1a35d170710b2ec20838d0f51048e59369"
-
-[[files]]
-file = "resourcepacks/Better-Leaves-9.5/README.md"
-hash = "81498120a4987dbb859913c46fd30c90e2cac5101a0e1b290e8f8e891f5d3dd8"
 
 [[files]]
 file = "resourcepacks/Better-Leaves-9.5/assets/ad_astra/blockstates/glacian_leaves.json"
@@ -29490,10 +29406,6 @@ file = "resourcepacks/FreshAnimations_v1.10.4/assets/minecraft/textures/particle
 hash = "419e172fc136ec1d2c17e2e4e5786034568611bb5e3a335e7d963097a9d63873"
 
 [[files]]
-file = "resourcepacks/FreshAnimations_v1.10.4/changelog1.10.4.txt"
-hash = "cb93a1c3faf0b4a09e524ad1029e2bc70e4ae1aaebe20bcaaa7adb5755308034"
-
-[[files]]
 file = "resourcepacks/FreshAnimations_v1.10.4/pack.mcmeta"
 hash = "342c56aa26b3fec7ee232da8cbf6e8102928d8351a9a0e54f513ddf9d088ab02"
 
@@ -31000,10 +30912,6 @@ hash = "af2ee80e87df66006f6b5a856ac48a2adad3e414062789367765c638d1f16cba"
 [[files]]
 file = "resourcepacks/jobsplus_renames/pack.png"
 hash = "47d6a8e5d7e790e5493dd706c84ff4e4eb4794d1608b75375106d377a0be0f9d"
-
-[[files]]
-file = "resourcepacks/lowlands-vanity/ATTRIBUTION.md"
-hash = "2007d69777324e5fc6b3de4a5fd9775658370c80868f37985c842c9190f7425c"
 
 [[files]]
 file = "resourcepacks/lowlands-vanity/assets/armoroftheages/LICENSE"
