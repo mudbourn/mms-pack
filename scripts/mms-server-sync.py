@@ -108,6 +108,16 @@ def mod_info(path):
         return None, None
 
 
+# A Minecraft 1.x version (1.20, 1.21.11) in a jar's version or filename marks a
+# build for the old game line. Its numbers sort above any 26.x build, so the
+# never-downgrade guard skips such jars and lets the pack replace them.
+OLD_MC = re.compile(r'(?<![\d.])1\.2\d(?:\.\d+)?(?![\d])')
+
+
+def old_mc_build(jar, v):
+    return bool(OLD_MC.search(v or '') or OLD_MC.search(jar))
+
+
 def ver_key(v):
     """Sortable key from a version string; None if it has no numeric parts."""
     nums = re.findall(r'\d+', v or '')
@@ -211,7 +221,8 @@ for name in sorted(os.listdir(mods_dir)):
     newer = [(j, v) for j, (i, v) in server_jars.items()
              if i is not None and i == new_id and j != fname
              and ver_key(v) is not None and ver_key(new_ver) is not None
-             and ver_key(v) > ver_key(new_ver)]
+             and ver_key(v) > ver_key(new_ver)
+             and not old_mc_build(j, v)]
     if newer:
         os.remove(dest)
         for j, v in newer:

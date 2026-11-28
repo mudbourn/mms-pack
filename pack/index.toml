@@ -5362,6 +5362,11 @@ hash = "fffcf4bb1b0eb02b92c1959831107af5ccda37fee0c53dc41e9847378586da1f"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "b4eee8204d2dd73e626cec0c0687595ba40370ae95a40b56fc6874c951c05633"
+metafile = true
+
+[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "f364f593df41130f37f525028432f9a3e1501e5781605482a1f28631cf807284"
 metafile = true
@@ -5927,7 +5932,7 @@ metafile = true
 
 [[files]]
 file = "mods/ui-lib.pw.toml"
-hash = "9314f8eb9b1c3d0805d5b41e38ba3851f167982f66f82e08cdeab308e7067516"
+hash = "84e5e59e7e898423b2d88e8e4af966b0f66ed82cb714f0796a42e9a4d492bc87"
 metafile = true
 
 [[files]]
