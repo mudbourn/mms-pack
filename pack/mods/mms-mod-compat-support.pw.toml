@@ -1,15 +1,15 @@
 name = "mms-mod-compat-support"
-filename = "mms-mod-compat-support-1.9.6.jar"
+filename = "mms-mod-compat-support-1.9.7.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-mod-compat-support/releases/download/v1.9.6/mms-mod-compat-support-1.9.6.jar"
+url = "https://github.com/mudbourn/mms-mod-compat-support/releases/download/v1.9.7/mms-mod-compat-support-1.9.7.jar"
 hash-format = "sha256"
-hash = "f26f94255685ed93bc27ec7cf489147105a72940e0d80b04728bc65aeb9b0e6c"
+hash = "5948be956dff9620e54436273e02413a2a4a34c03a926be83631ae4225b32c77"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-mod-compat-support"
-tag = "v1.9.6"
+tag = "v1.9.7"
