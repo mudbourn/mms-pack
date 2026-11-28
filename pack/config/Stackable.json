@@ -35,6 +35,250 @@
       "value": 16
     },
     {
+      "namespaceID": "aerialhell:iron_liquid_of_gods_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "aerialhell:ruby_liquid_of_gods_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "aerialhell:ruby_milk_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "aerialhell:ruby_water_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:acid_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:gossamer_worm_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:lanternfish_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:purple_soda_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:radgill_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:sea_pig_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:sweetish_fish_blue_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:sweetish_fish_green_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:sweetish_fish_pink_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:sweetish_fish_red_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:sweetish_fish_yellow_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:trilocaris_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "alexscaves:tripodfish_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "biomeswevegone:man_o_war_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:beer_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:bloody_mary_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:dread_nog_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:egg_grog_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:flaxen_cheese_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:glittering_grenadine_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:honey_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:kombucha_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:mead_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:pale_jane_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:red_rum_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:rice_wine_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:saccharine_rum_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:salty_folly_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:scarlet_cheese_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:steel_toe_stout_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:strongroot_ale_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:vodka_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "brewinandchewin:withering_dross_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "enderscape:rustle_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "enderscape:void_lachryma_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:ancientscale_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:battlegill_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:devilfish_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:islehopper_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:plentifin_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:pondie_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:splashtail_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:stormfish_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:wildsplash_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "fishofthieves:wrecker_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:axolotl_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:cod_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:milk_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:powder_snow_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:pufferfish_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:salmon_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:sulfur_cube_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:tadpole_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:tropical_fish_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "mms_dungeons:bucket_of_sap",
+      "value": 16
+    },
+    {
+      "namespaceID": "mms_dungeons:tar_bucket",
+      "value": 16
+    },
+    {
+      "namespaceID": "undergroundworlds:quicksand_bucket",
+      "value": 16
+    },
+    {
       "namespaceID": "minecraft:ender_pearl",
       "value": 24
     },
