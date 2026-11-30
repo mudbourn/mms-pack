@@ -1,15 +1,15 @@
 name = "mms-tweaks"
-filename = "mms-tweaks-0.1.3.jar"
+filename = "mms-tweaks-0.1.4.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-tweaks/releases/download/v0.1.3/mms-tweaks-0.1.3.jar"
+url = "https://github.com/mudbourn/mms-tweaks/releases/download/v0.1.4/mms-tweaks-0.1.4.jar"
 hash-format = "sha256"
-hash = "0f342f5ab6d6da9d1c334377ebc107e07ddcf8b7b31642c9e329d2f06a017f5d"
+hash = "154825b849418b77edb7812e530212545fd1cc588c4acf2ceae937374ddcf428"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-tweaks"
-tag = "v0.1.3"
+tag = "v0.1.4"
