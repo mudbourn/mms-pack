@@ -1,15 +1,15 @@
 name = "mms-perf"
-filename = "mms-perf-0.1.1.jar"
+filename = "mms-perf-0.1.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-perf/releases/download/v0.1.1/mms-perf-0.1.1.jar"
+url = "https://github.com/mudbourn/mms-perf/releases/download/v0.1.2/mms-perf-0.1.2.jar"
 hash-format = "sha256"
-hash = "aeda06185bd68ce3a7b573106c3818ea4f5bad713085c8397f61c2c37ac53260"
+hash = "1b29b5805ec02039c146b33d6ce43210a86bec1f8ec68391f0d8eedf69fe1fba"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-perf"
-tag = "v0.1.1"
+tag = "v0.1.2"
