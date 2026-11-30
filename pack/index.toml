@@ -5313,7 +5313,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "9da4985df6a5c71634812345f137e0d21e80ca65412f0821a317212ed02b8aa4"
+hash = "62b645a06ddb653a82f2e7c58f11224b2e358757c5423a97e9ea41586d9ad960"
 metafile = true
 
 [[files]]
