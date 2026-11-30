@@ -101,6 +101,16 @@ run() {
     fi
 }
 
+# stage everything, waiting out another git process's index.lock
+stage_all() {
+    for _ in {1..20}; do
+        git add -A 2>/dev/null && return 0
+        [ -e .git/index.lock ] || break
+        sleep 0.5
+    done
+    git add -A
+}
+
 if [ "$DEV" = "1" ]; then
     if [ -n "$(git status --porcelain)" ]; then
         echo "!! --dev needs a clean tree: it lets packwiz rewrite the working" >&2
@@ -135,7 +145,7 @@ python3 ./scripts/mms-client-sweep.py "$LIVE_CLIENT" $DRYFLAG
 
 # ship pending local edits before packwiz mixes its changes in with them.
 # --dev guarantees a clean tree, so this branch has nothing to do there.
-git add -A
+stage_all
 if git diff --cached --quiet; then
     echo "pack: no local changes to commit"
 else
@@ -317,7 +327,7 @@ if [ -n "$EMPTY" ]; then
     echo "$EMPTY" | sed 's/^/     /' >&2
 fi
 
-git add -A
+stage_all
 if git diff --cached --quiet; then
     echo "pack: no mod updates to commit"
 else
