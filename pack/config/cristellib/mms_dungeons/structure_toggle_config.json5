@@ -7,10 +7,10 @@
 		"ddd_labyrinth_desert": true,
 		"ddd_labyrinth_frozen": true
 	},
-	"ddd_labyrinth_deep": {
-		"ddd_labyrinth_deep": true,
-		"ddd_labyrinth_desert_deep": true,
-		"ddd_labyrinth_frozen_deep": true
+	"ddd_labyrinth_periculum": {
+		"ddd_labyrinth_desert_periculum": true,
+		"ddd_labyrinth_frozen_periculum": true,
+		"ddd_labyrinth_periculum": true
 	},
 	"ddd_labyrinth_sanctuary": {
 		"ddd_labyrinth_desert_sanctuary": true,
