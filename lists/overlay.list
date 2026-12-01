@@ -21,4 +21,3 @@
 # author's redistribution approval, so it does NOT arrive over packwiz serve; it
 # is hand-dropped in the MMS Dev instance and stays there because untracked
 # assets survive a pack refresh.
-mms-mod-compat-support
