@@ -271,7 +271,7 @@ fi
     git add -A
     git diff --cached --quiet || git commit -m "$TAG"
     git push
-    gh release create "$TAG" "$JAR" --title "$TAG" --notes "released by mms-release"
+    gh release create "$TAG" "$JAR" --target "$(git rev-parse HEAD)" --title "$TAG" --notes "released by mms-release"
 )
 echo "Released $NAME $TAG"
 
