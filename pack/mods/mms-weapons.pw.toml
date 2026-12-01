@@ -9,7 +9,7 @@ hash = "787b6c82502bba25a443e972917287b5274d6f36eb4fb20d5c3268becbe8b3fc"
 
 [update]
 [update.github]
-branch = "main"
+branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-weapons"
 tag = "v1.2.1"

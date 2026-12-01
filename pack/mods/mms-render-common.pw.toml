@@ -9,7 +9,7 @@ hash = "64ddb11b2e6cd87977814a1e0b436a0e757ea30612640da424540dd0b525ebe5"
 
 [update]
 [update.github]
-branch = "main"
+branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-render-common"
 tag = "v0.1.6"

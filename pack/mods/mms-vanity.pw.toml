@@ -9,7 +9,7 @@ hash = "528329f11e6bf6e1f92d499d041c17f76ef01583b43dbddf0d4c23a14ea6f846"
 
 [update]
 [update.github]
-branch = "main"
+branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-vanity"
 tag = "v0.2.0"

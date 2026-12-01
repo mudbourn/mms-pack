@@ -9,7 +9,7 @@ hash = "a6d5a08e7de3828e856cab3980d5969d5ef7230bff3fdfc72250a5eeace57c9d"
 
 [update]
 [update.github]
-branch = "main"
+branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-settings"
 tag = "v0.1.8"

@@ -9,7 +9,7 @@ hash = "198cfb8c3a6c33f6615728c2632c90d58d4ddf7d05df6ef84924b08b3918a5c1"
 
 [update]
 [update.github]
-branch = "main"
+branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-combat"
 tag = "v0.5.4"

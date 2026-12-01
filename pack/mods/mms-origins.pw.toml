@@ -9,7 +9,7 @@ hash = "1d240a34d0ec08d0baeefd2f5fbf1cc3779659af04acd687e5824f3662ab520b"
 
 [update]
 [update.github]
-branch = "main"
+branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-origins"
 tag = "v2.0.2"

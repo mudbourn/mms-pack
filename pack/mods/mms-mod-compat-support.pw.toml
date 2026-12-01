@@ -9,7 +9,7 @@ hash = "428c95d40856a0c9ba7ba3407a68aa0cdab0e8affe66f9f1dc4ab79b4de60201"
 
 [update]
 [update.github]
-branch = "main"
+branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-mod-compat-support"
 tag = "v2.1.2"

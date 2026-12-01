@@ -5338,7 +5338,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-jobs.pw.toml"
-hash = "897f7d100e46e2d232b3cdd21e89637048bdee4e73aca60404ea56c50ab4d81e"
+hash = "ab097ea6c19d85a6c682ca7f376feb743d02ea887607e8530b4418ba3df01bbd"
 metafile = true
 
 [[files]]
