@@ -2930,7 +2930,7 @@ hash = "2c709735136b2ab04898bace47ec64d53cbeb7da2bd4599d0b7ede4f9d469545"
 
 [[files]]
 file = "config/cristellib/mms_dungeons/structure_toggle_config.json5"
-hash = "adcbee62431d1a2e7c3553d62c30fcda566471bd4edda1dab5ccfd851960e531"
+hash = "58abc79aa22a97152472a008f437510803151cec0add655afcfdf9ee313f026b"
 
 [[files]]
 file = "config/cristellib/mms_origins/structure_toggle_config.json5"
@@ -5323,7 +5323,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "650e04a76feddb232b65d109dd91a6f5f2123f210784163a4e421a8605d38f94"
+hash = "af344fcf5a21365088decbdef0b815aef3a3e119af97108e906f480a111e1fd9"
 metafile = true
 
 [[files]]
@@ -5363,7 +5363,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-restrict.pw.toml"
-hash = "6761141f6972e20caea37061f8449ed2c0b7d20c3289cc48ccffafcad53a6e43"
+hash = "cbcf7e5f8cd898be4f5839b1f23f9d5a6be9803fbb5e68b09feeff3f9f4f1b35"
 metafile = true
 
 [[files]]
@@ -5373,7 +5373,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-tweaks.pw.toml"
-hash = "a20f2fa9cbd1dcd736b5bd39dd644617b8006b4b81d117a4562cf015554c93b0"
+hash = "5d38b07bfc7588238d877ef291221ac31636e43ee5c87e3718eb7818608f12a4"
 metafile = true
 
 [[files]]
