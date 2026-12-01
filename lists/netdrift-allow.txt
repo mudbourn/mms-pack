@@ -26,19 +26,10 @@ FriendlyByteBuf: adventure-platform-fabric, badpackets, carpet, creativecore, es
 # Reviewed 2026-11-30.
 NbtAccounter: modernfix, ohthetreesyoullgrow, packetfixer
 
-# Krypton swaps in a faster zlib and VarInt codec that write the vanilla byte
-# format, and packetfixer only raises size limits on the same classes. Krypton
-# ran beside packetfixer on MMSLive01 from 2026-11-27 with no decode errors.
-# Reviewed 2026-11-30.
-CompressionDecoder: krypton, packetfixer
-CompressionEncoder: krypton, packetfixer
-Varint21: krypton, packetfixer
-
 # A server-only mod whose network mixins still write vanilla-format packets.
 # Format: server-only: <mod id>, <mod id>, ...
 #
 # essential_commands rewrites the tab-list name in the player info packet with
 # vanilla's writeUtf, so clients without it read the same layout. Reviewed
-# 2026-11-30. Krypton's codecs write the vanilla zlib and VarInt format, so
-# clients without it read the same bytes. Reviewed 2026-11-30.
-server-only: essential_commands, krypton
+# 2026-11-30.
+server-only: essential_commands
