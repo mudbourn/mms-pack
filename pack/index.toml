@@ -5338,7 +5338,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-jobs.pw.toml"
-hash = "f5c2c704f707f2e4a0c0107965afae3dcce45fb1c3b9a8462223af39fcc2c5fe"
+hash = "897f7d100e46e2d232b3cdd21e89637048bdee4e73aca60404ea56c50ab4d81e"
 metafile = true
 
 [[files]]
@@ -5348,12 +5348,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "142b16cc74db8025485c6d48b73ce7d207f9aec3ec2ad570724da77a88bced86"
+hash = "bba04ef4ca655ed334a264b56e2a8684dcdb5508e407e6c83bf5d8fc4f57daf7"
 metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "fc897a1fa1b1f2035ac084c8bb3b24c8d2bc0c9fda3ba9793f8d38cfd09360ba"
+hash = "8c664a4f4b123f219e732e6d70fad370dea224da0a6049e71fc0107b9467892e"
 metafile = true
 
 [[files]]
