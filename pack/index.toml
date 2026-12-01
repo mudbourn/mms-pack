@@ -3605,6 +3605,21 @@ file = "config/mms_metro.json"
 hash = "db4f938e2bcc3d2de04f4744ea050230239e612ca5833049c49e86b276b6a4af"
 
 [[files]]
+file = "config/mms_render_common/sources/fangs-n-claws.pw.toml"
+hash = "9cb53c3d24d72945d0faf17c0f8a28cf621b249529f7001114fa713bebc08d19"
+metafile = true
+
+[[files]]
+file = "config/mms_render_common/sources/knight-quest.pw.toml"
+hash = "6306aa77eec212cf979c7a645188e57d9d5ba4c024df507d619b5a867facd8a3"
+metafile = true
+
+[[files]]
+file = "config/mms_render_common/sources/luminous-monsters.pw.toml"
+hash = "8fafd6496ed9864809dcb72c319e05b4d9ffbaf0564fbeab9399d9186bb4b114"
+metafile = true
+
+[[files]]
 file = "config/mms_tweaks/commands.json"
 hash = "1116ca19eca1837c523b3c537b494e54deffcb3fa29c78d1b73b8c866a20722e"
 
@@ -5179,11 +5194,6 @@ metafile = true
 [[files]]
 file = "mods/knot.pw.toml"
 hash = "926ebbe4c053fdd03ed7e350e59a1048db30c0bb65c140aae83a2a93e90dff81"
-metafile = true
-
-[[files]]
-file = "mods/krypton.pw.toml"
-hash = "4d8432eed6984a86acf6c9f056755b3f9082eb8fcb5b3f37e96498e7871e40c9"
 metafile = true
 
 [[files]]

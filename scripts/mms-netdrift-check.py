@@ -174,6 +174,8 @@ def main():
     overlap = defaultdict(list)   # choke marker -> [mod ids]
     high, note = [], []
 
+    allowed = allowed_overlaps()
+    one_sided = []
     for name in sorted(os.listdir(server_mods)):
         if not name.endswith('.jar'):
             continue
@@ -203,13 +205,15 @@ def main():
                 (name, mod_id, 'on server, not in pack'
                  + (' — patches packet framing' if framing else ''))
             )
+        elif side == 'server' and framing and mod_id in allowed.get('server-only', set()):
+            # Reviewed in netdrift-allow.txt: its packets stay in vanilla format.
+            one_sided.append((name, mod_id))
         elif side == 'server' and framing:
             # Listed, but the pack deliberately withholds it from clients.
             high.append((name, mod_id, 'pack side="server" but patches packet framing'))
         elif side == 'client':
             note.append((name, mod_id, 'pack side="client" but installed on server'))
 
-    allowed = allowed_overlaps()
     contested, accepted = {}, {}
     for k, v in overlap.items():
         mods = set(v)
@@ -221,6 +225,8 @@ def main():
         print(f"OVERLAP  {choke}  patched by: {', '.join(sorted(mods))}")
     for choke, mods in sorted(accepted.items()):
         print(f"ALLOWED  {choke}  patched by: {', '.join(sorted(mods))}  (netdrift-allow.txt)")
+    for name, mod_id in one_sided:
+        print(f"ALLOWED  {name}  [{mod_id}]  server-only (netdrift-allow.txt)")
     for name, mod_id, why in high:
         print(f"HIGH     {name}  [{mod_id}]  {why}")
     for name, mod_id, why in note:

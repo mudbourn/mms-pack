@@ -1,0 +1,13 @@
+name = "Knight Quest (render source)"
+filename = "knightquest-fabric-1.21.1-1.9.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/VEOQ4Jz4/versions/GCWqCaRJ/knightquest-fabric-1.21.1-1.9.4.jar"
+hash-format = "sha1"
+hash = "995b24840a4f5c0ed3d7e2a4abd099bbca52f2ba"
+
+[update]
+[update.modrinth]
+mod-id = "VEOQ4Jz4"
+version = "GCWqCaRJ"

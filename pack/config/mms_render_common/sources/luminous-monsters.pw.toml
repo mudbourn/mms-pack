@@ -1,0 +1,13 @@
+name = "Luminous Monsters (render source)"
+filename = "Luminous Monsters V1.3.1 - NeoForge 1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TzC3nDsQ/versions/eRQ6VuD1/Luminous%20Monsters%20V1.3.1%20-%20NeoForge%201.21.1.jar"
+hash-format = "sha1"
+hash = "9ca7084ccee2ac875da37815fb10cd94359659ff"
+
+[update]
+[update.modrinth]
+mod-id = "TzC3nDsQ"
+version = "eRQ6VuD1"
