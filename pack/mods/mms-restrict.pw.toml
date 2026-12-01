@@ -1,15 +1,15 @@
 name = "mms-restrict"
-filename = "mms-restrict-0.1.2.jar"
+filename = "mms-restrict-0.1.3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-restrict/releases/download/v0.1.2/mms-restrict-0.1.2.jar"
+url = "https://github.com/mudbourn/mms-restrict/releases/download/v0.1.3/mms-restrict-0.1.3.jar"
 hash-format = "sha256"
-hash = "225be4ae30323be37feebffc8db26b286259cf6ae5ab98fb15385c369f651c28"
+hash = "3ea09017cf5fe824df652d2e844ae12a9756621147fd54ba78484e5baf8f2fb3"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-restrict"
-tag = "v0.1.2"
+tag = "v0.1.3"
