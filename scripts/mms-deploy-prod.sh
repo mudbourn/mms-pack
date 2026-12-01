@@ -246,7 +246,10 @@ for toml in pack/mods/*.pw.toml; do
             echo "  [dry-run] would packwiz update $base to v$latest"
         else
             for attempt in 1 2 3 4 5; do
-                (cd pack && packwiz $PWYES update "$base")
+                if ! (cd pack && packwiz $PWYES update "$base"); then
+                    echo "!! packwiz update $base failed (output above); not retrying." >&2
+                    break
+                fi
                 grep -q "^tag = \"v$latest\"" "$toml" && break
                 echo "   (release not visible yet, retrying in 5s...)"
                 sleep 5
@@ -304,7 +307,10 @@ for toml in pack/mods/*.pw.toml; do
     # be missing from the list for a few seconds, so retry until the toml
     # actually points at the new tag
     for attempt in 1 2 3 4 5; do
-        (cd pack && packwiz $PWYES update "${${toml:t}%.pw.toml}")
+        if ! (cd pack && packwiz $PWYES update "${${toml:t}%.pw.toml}"); then
+            echo "!! packwiz update ${${toml:t}%.pw.toml} failed (output above); not retrying." >&2
+            break
+        fi
         grep -q "^tag = \"v$ver\"" "$toml" && break
         echo "   (release not visible yet, retrying in 5s...)"
         sleep 5

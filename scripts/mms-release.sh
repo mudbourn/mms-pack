@@ -284,7 +284,10 @@ elif [[ $UPDATE_PACK -eq 1 ]]; then
     # The releases API is eventually consistent: a just-created release can be
     # missing from the list for a few seconds, so retry until the toml moves.
     for attempt in 1 2 3 4 5; do
-        (cd pack && packwiz update "$slug") || true
+        if ! (cd pack && packwiz update "$slug"); then
+            echo "!! packwiz update $slug failed (output above); not retrying." >&2
+            break
+        fi
         grep -q "^tag = \"$TAG\"" "$TOML" && break
         echo "   (release not visible yet, retrying in 5s...)"
         sleep 5

@@ -367,9 +367,17 @@ def pin_releases(manifest, todo, released) -> bool:
         want = f'tag = "v{r["target"]}"'
         # The releases API is eventually consistent: a release cut seconds ago
         # can be missing from the list, so retry until the metafile moves.
+        failed = False
         for attempt in range(5):
-            subprocess.run(["packwiz", "-y", "update", slug], cwd=PACK_DIR / "pack",
-                           stdin=subprocess.DEVNULL, capture_output=True)
+            run = subprocess.run(["packwiz", "-y", "update", slug], cwd=PACK_DIR / "pack",
+                                 stdin=subprocess.DEVNULL, capture_output=True, text=True)
+            if run.returncode != 0:
+                # A failed update is not a release that is still propagating.
+                print(f"!! {r['name']}: packwiz update failed:", file=sys.stderr, flush=True)
+                for line in (run.stdout + run.stderr).splitlines():
+                    print(f"   {line}", file=sys.stderr, flush=True)
+                failed = True
+                break
             if want in toml.read_text():
                 break
             print(f"   ({r['name']}: release not visible yet, retrying in 5s...)",
@@ -377,6 +385,8 @@ def pin_releases(manifest, todo, released) -> bool:
             time.sleep(5)
         if want in toml.read_text():
             print(f"pack: {slug} -> v{r['target']}", flush=True)
+        elif failed:
+            ok = False
         else:
             ok = False
             print(f"!! {r['name']}: pack still behind v{r['target']} — re-run "
