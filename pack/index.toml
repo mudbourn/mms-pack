@@ -3554,7 +3554,7 @@ hash = "62e27d531ebb30645777bbd7804645b6c27255c6959df1a9458b9f80364282a1"
 
 [[files]]
 file = "config/mms-restrict.json"
-hash = "9707ba195faf7fa2fe78c1f3dcaad99594ccc60af92c387f21194ac7f3ed41ef"
+hash = "982ed96831757209ca9a2aaaa7ed685371df26fabf25ec4d8a368cbd530f2429"
 
 [[files]]
 file = "config/mms_arsenal.json"
@@ -5323,7 +5323,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "d3f61ba825a77694f063b9324c459125ce6e7be8f8a37f3664f724cd7039a2ee"
+hash = "650e04a76feddb232b65d109dd91a6f5f2123f210784163a4e421a8605d38f94"
 metafile = true
 
 [[files]]
@@ -5343,12 +5343,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "26022f17c712152b637a0ce6d26ad3630690d90223de4f6033fd55f6a82b12e7"
+hash = "a5a724a70c0bb00ea52be92c114cddbbab8877dcc0d08a892f01f551f176f512"
 metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "2149160114b7f02f03ce7a1e6cae28be835f30371d9542dd8b17fd30eba5fe31"
+hash = "2231d45bd291d96431095c2abb335b852041e69bc11be1fad757419304bf7ee9"
 metafile = true
 
 [[files]]
@@ -5363,7 +5363,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-restrict.pw.toml"
-hash = "9da339626554618f649790a81367fbcaadf23d9317e1c638c47dd7abbc6cd80f"
+hash = "6761141f6972e20caea37061f8449ed2c0b7d20c3289cc48ccffafcad53a6e43"
 metafile = true
 
 [[files]]
