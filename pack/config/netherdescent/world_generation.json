@@ -11,7 +11,7 @@
   },
   "regionWeight": {
     "comment": "Only used when using with Terrablender",
-    "value": 10
+    "value": 3
   },
   "blue_fortress": true
 }

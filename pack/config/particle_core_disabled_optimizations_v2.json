@@ -13,6 +13,6 @@
     "RENDER_DISTANCE": "[Impact: Variable] Disables mixins that control max particle render distance (ParticleManagerRenderDistanceMixin, ParticleAccessor, ParticleRendererRenderDistanceMixin)"
   },
   "disableOptimizations": [
-    "NONE"
+    "ASYNC"
   ]
 }
