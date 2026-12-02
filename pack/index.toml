@@ -3797,7 +3797,7 @@ hash = "6137f93f9f920342eb0653070d040a06c1a5bca8250ee092486c067b93512f24"
 
 [[files]]
 file = "config/netherdescent/world_generation.json"
-hash = "a442313e452c2d9a4f57c37c464f4f857fb788a14b8e60eca8fa1fef55e11161"
+hash = "dbbc9882447ea1aaa0b93f8702d3bea26bd9e532f82600b5e626479d102ed716"
 
 [[files]]
 file = "config/nocreativedrift.json"
@@ -3861,7 +3861,7 @@ hash = "e87de67558194fa113a4f57f33f9a279181d40efa79fd7f45b0d1a00800ba86f"
 
 [[files]]
 file = "config/particle_core_disabled_optimizations_v2.json"
-hash = "3d731115173b34dd0fe9de6f52fa14dc271c848495a52f66c0016e24150f59d6"
+hash = "4ea7267065ca40c7056577af321a26a98b75309349f3608207079a73dd6f2c3a"
 
 [[files]]
 file = "config/particlerain/config.json"
@@ -5323,7 +5323,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "5e4241fe74b39cf2ca36b91afcd3d38742bd1055802a440e0c40475a56ff01dc"
+hash = "c15f6bb0cabadf7bed7e4251866544e891b494bb570277598c9ebd4c37a33205"
 metafile = true
 
 [[files]]
@@ -5353,7 +5353,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-perf.pw.toml"
-hash = "217cd9839f2b70e936fa7b8baf412f4b596160bdc674d2b6b23e7725bb643f43"
+hash = "451eb88960bee8e1f1d76fc75cfec4fae5b5a4a5817c069a3f43d77eca4c1d3a"
 metafile = true
 
 [[files]]
