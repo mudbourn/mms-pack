@@ -24,7 +24,7 @@
   "skipCommunityRules": true,
   "hideAnnouncementChannel": true,
   "hideMenuPaperdoll": false,
-  "disableAutoUpdate": false,
+  "disableAutoUpdate": true,
   "httpCosmeticSync": true,
   "httpCosmeticSyncBaseUrl": "https://cosmetics.leclowndu93150.dev"
 }

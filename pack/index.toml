@@ -3098,7 +3098,7 @@ hash = "d199f024861d54e9571a47a95bf59b15a824cd22837e05b50e8a50b3b67d29fe"
 
 [[files]]
 file = "config/essentialpatcher.json"
-hash = "c4dc1f8962d5cc1d8b77df01765c4ad16098baad17f4eb6b2230b9741308a831"
+hash = "3d273e165baf03a0861d4981e7a959c7f9816ee5670fef897e30eb0fa996d3b6"
 
 [[files]]
 file = "config/expanded_armor_enchanting.json5"
