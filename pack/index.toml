@@ -3229,7 +3229,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "b5532661fceb2e568a55b087383dd1fddd12a5bcafd055302f07123d21395cef"
+hash = "56278561924419d291a9c939623b181461d0f3ac25961bc204ac2c3c7984cb7e"
 metafile = true
 
 [[files]]
@@ -3254,7 +3254,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "c1137102a48e1236c18b43383fd1bdc8211cd24f9d4126aee5a154c05f12c6b6"
+hash = "d3b0363a59e08588acc4d1852c8a866161977e5ca48d04b71126665651c50d5b"
 metafile = true
 
 [[files]]
@@ -3264,7 +3264,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-render-common.pw.toml"
-hash = "14f20c0bee99a5a651e408fed3069f586aa2f8efe0b6f0ef9bfee0ae72131747"
+hash = "18600512052b231df0a202a423279f48919001edfdfefbe4b664143846b4face"
 metafile = true
 
 [[files]]
@@ -3289,7 +3289,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-vanity.pw.toml"
-hash = "9ab7257d7c617ae4c2b74b4c020fcce82a099157c960a0a23c8109bdfb1c56d8"
+hash = "8647154068e7f8612c9f284c1095ae1dbf1649ef43ab6d1c81ff09a01b43be8d"
 metafile = true
 
 [[files]]
