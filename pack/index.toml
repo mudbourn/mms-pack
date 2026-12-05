@@ -3211,7 +3211,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "37a05d5c677267e89236577f098cbe8c2cfaebd76962363a8ad88aa83531517e"
+hash = "59555613e34350c3e9d5d1f4380ab2751f43cb6764f21957f81cf51abde2d66f"
 metafile = true
 
 [[files]]
@@ -3246,7 +3246,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-uproot.pw.toml"
-hash = "dd9ba1b5e2e0036708b9bbac5958010ad5355d563f9c000a6647b22bebe2b813"
+hash = "cc5296f9e531e397f06cfd960f52e34211897d528783a0a3cd525193489ddf2a"
 metafile = true
 
 [[files]]
