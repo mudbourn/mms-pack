@@ -3211,7 +3211,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "03bb011d8293e45e5b47e98438def57ed6bee4fefd00079a3fd874100bace589"
+hash = "37a05d5c677267e89236577f098cbe8c2cfaebd76962363a8ad88aa83531517e"
 metafile = true
 
 [[files]]
