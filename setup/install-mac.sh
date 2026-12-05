@@ -18,6 +18,24 @@ fail() {
     exit 1
 }
 
+download() {
+    local total
+    total="$(curl -fsSLI "$1" | tr -d '\r' | awk 'tolower($1) == "content-length:" { size = $2 } END { print size + 0 }')"
+    curl -fsSL "$1" -o "$2" &
+    local job=$!
+    local filled=0
+    while kill -0 "$job" 2>/dev/null; do
+        if [ "$total" -gt 0 ] && [ -f "$2" ]; then
+            filled=$(( $(stat -f %z "$2") * 20 / total ))
+            [ "$filled" -le 20 ] || filled=20
+            printf '\r[%-20s] %3d%%' "$(printf '%*s' "$filled" '' | tr ' ' '#')" $(( filled * 5 ))
+        fi
+        sleep 0.2
+    done
+    wait "$job" || fail "could not download $1"
+    printf '\r[####################] 100%%\n'
+}
+
 # Config #
     CFG="$WORK/setup.json"
     if ! curl -fsSL "$SETUP_URL" -o "$CFG"; then
@@ -81,7 +99,7 @@ fail() {
     JAVA_LINK="$(plutil -extract 0.binary.package.link raw -o - "$WORK/java.json")"
     if [ "$(cat "$STATE/java" 2>/dev/null)" != "$JAVA_RELEASE" ] || [ ! -d "$LAUNCHER/java" ]; then
         say "Installing Java $JAVA_RELEASE"
-        curl -fL --progress-bar "$JAVA_LINK" -o "$WORK/java.tar.gz"
+        download "$JAVA_LINK" "$WORK/java.tar.gz"
         rm -rf "$LAUNCHER/java"
         mkdir -p "$LAUNCHER/java"
         tar -xzf "$WORK/java.tar.gz" -C "$LAUNCHER/java"
@@ -109,7 +127,7 @@ fail() {
     [ -n "$PRISM_LINK" ] || fail "no Prism download matches $PRISM_PATTERN"
     if [ "$(cat "$STATE/prism" 2>/dev/null)" != "$PRISM_TAG" ] || [ ! -d "$LAUNCHER/prism" ]; then
         say "Installing Prism Launcher $PRISM_TAG"
-        curl -fL --progress-bar "$PRISM_LINK" -o "$WORK/prism.zip"
+        download "$PRISM_LINK" "$WORK/prism.zip"
         rm -rf "$LAUNCHER/prism"
         mkdir -p "$LAUNCHER/prism"
         ditto -x -k "$WORK/prism.zip" "$LAUNCHER/prism"
