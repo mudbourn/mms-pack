@@ -110,14 +110,13 @@ try {
         if (-not $PrismMode -and $ExistingExe) {
             Write-Host ""
             Write-Host "Prism Launcher is already installed: $ExistingExe"
-            Write-Host "MMS Live will be added there as a new instance, next to your other instances."
-            Write-Host "To keep it separate, type p for its own copy of Prism in the $($Cfg.folderName) folder."
+            Write-Host "Answer n to get a separate portable Prism Launcher in the $($Cfg.folderName) folder instead."
             try {
-                $Answer = Read-Host 'Press Enter to use your Prism, or type p for a separate copy'
+                $Answer = Read-Host 'Add MMS Live to your existing Prism Launcher? (y/n)'
             } catch {
                 $Answer = ''
             }
-            $PrismMode = if ($Answer -match '^[pP]') { 'portable' } else { 'existing' }
+            $PrismMode = if ($Answer -match '^[nN]') { 'portable' } else { 'existing' }
         }
         if ($PrismMode -eq 'existing' -and -not $ExistingExe) {
             $PrismMode = 'portable'

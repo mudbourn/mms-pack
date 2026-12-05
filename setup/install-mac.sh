@@ -117,13 +117,12 @@ download() {
     fi
     if [ -z "$PRISM_MODE" ] && [ -n "$EXISTING_APP" ]; then
         printf '\nPrism Launcher is already installed on this Mac:\n  %s\n' "$EXISTING_APP"
-        printf 'The %s instance will be added to it, next to your other instances.\n' "$INSTANCE_NAME"
-        printf 'Press Enter to do that, or type p and press Enter to get a separate portable\n'
-        printf 'Prism Launcher inside the %s folder instead. ' "$FOLDER_NAME"
+        printf 'Answer n to get a separate portable Prism Launcher in the %s folder instead.\n' "$FOLDER_NAME"
+        printf 'Add the %s instance to your existing Prism Launcher? (y/n) ' "$INSTANCE_NAME"
         ANSWER=""
         { read -r ANSWER < /dev/tty; } 2>/dev/null || true
         case "$ANSWER" in
-            [pP]*)
+            [nN]*)
                 PRISM_MODE=portable
                 ;;
             *)
