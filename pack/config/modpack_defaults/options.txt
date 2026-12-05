@@ -19,7 +19,7 @@ guiScale:3
 joinedFirstServer:true
 onboardAccessibility:true
 operatorItemsTab:true
-resourcePacks:["vanilla","file/FreshAnimations_v1.10.4.zip","file/FA+Spiders-v2.2.zip","file/FA+Emissive-v1.6.zip","file/FA+Details-v2.2.1.zip","file/FA+Creepers-v2.1.zip","file/FA+All_Extensions-v1.8.1.zip","controlify:legacy_console","file/Mod Menu Helper.zip","file/Chat Reporting Helper.zip","continuity:glass_pane_culling_fix","file/FA+Objects-v2.1.2.zip","file/Better-Leaves-9.5.zip","file/Freshly Modded 3.0.3.zip","file/Semos Animations Lib 2.0.3.zip","file/Fresh Patch - Variants and Ventures.zip","file/DetailedAnimationsV0.19.zip","file/aerialhell-trident-3d","chloride:solid_chests","chloride:solid_beds","file/bountifulfish-anchor-3d","file/bountifulfish-tuna-3d","file/toheee1234\u0027s Better Combat Animations.zip"]
+resourcePacks:["vanilla","file/FreshAnimations_v1.10.4.zip","file/FA+Spiders-v2.2.zip","file/FA+Emissive-v1.6.zip","file/FA+Details-v2.2.1.zip","file/FA+Creepers-v2.1.zip","file/FA+All_Extensions-v1.8.1.zip","controlify:legacy_console","file/Mod Menu Helper.zip","file/Chat Reporting Helper.zip","continuity:glass_pane_culling_fix","file/FA+Objects-v2.1.2.zip","file/Better-Leaves-9.5.zip","file/Freshly Modded 3.0.3.zip","file/Semos Animations Lib 2.0.3.zip","file/Fresh Patch - Variants and Ventures.zip","file/DetailedAnimationsV0.19.zip","chloride:solid_chests","chloride:solid_beds","file/toheee1234\u0027s Better Combat Animations.zip"]
 incompatibleResourcePacks:[]
 skipMultiplayerWarning:true
 telemetryOptInExtra:false

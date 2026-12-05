@@ -3777,7 +3777,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "bd9276ea8d321c1c781160efd288c5619c7b91a0dd80c675c3866aea28a6b940"
+hash = "64a7ca40ac7b4dbbced99762261715bf7238bb28530b924d6f3a9458989eed97"
 
 [[files]]
 file = "config/moreculling.toml"
