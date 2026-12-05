@@ -31,6 +31,16 @@
     "maxMb": 6144
   },
   "jvmArgs": "-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=37 -XX:G1NewSizePercent=23 -XX:G1MaxNewSizePercent=50 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=20 -XX:G1RSetUpdatingPauseTimePercent=0 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:G1SATBBufferEnqueueingThresholdPercent=30 -XX:G1ConcMarkStepDurationMillis=5 -XX:+UseStringDeduplication -XX:+PerfDisableSharedMem -XX:+DisableExplicitGC -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=heapdumps -Dlog4j.configurationFile=config/log4j2.xml",
+  "icons": {
+    "play": {
+      "mac": "https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/icons/play.icns",
+      "windows": "https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/icons/play.ico"
+    },
+    "open": {
+      "mac": "https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/icons/launcher.icns",
+      "windows": "https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/icons/launcher.ico"
+    }
+  },
   "links": [
     {
       "name": "Game Folder",
@@ -43,6 +53,10 @@
     {
       "name": "Logs",
       "path": "logs"
+    },
+    {
+      "name": "Config",
+      "path": "config"
     },
     {
       "name": "Crash Reports",

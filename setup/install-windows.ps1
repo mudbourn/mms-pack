@@ -289,8 +289,29 @@ try {
             '@echo off',
             "start `"`" `"$PrismArg`" --dir `"$DataArg`" --show `"$($Cfg.instance.id)`""
         )
+        # .cmd files can't carry an icon, so each gets a .lnk with one and is hidden.
+        # The icon is cosmetic: a failed download leaves the default icon.
+        $IconDir = Join-Path $Root 'launcher\icons'
+        New-Item -ItemType Directory -Force -Path $IconDir | Out-Null
+        $Shell = New-Object -ComObject WScript.Shell
+        foreach ($Entry in @(@{ Cmd = $Play; Key = 'play' }, @{ Cmd = (Join-Path $Root 'Open Launcher.cmd'); Key = 'open' })) {
+            $Lnk = $Shell.CreateShortcut(($Entry.Cmd -replace '\.cmd$', '.lnk'))
+            $Lnk.TargetPath = $Entry.Cmd
+            $Lnk.WorkingDirectory = $Root
+            $Lnk.WindowStyle = 7
+            $IconUrl = $Cfg.icons.($Entry.Key).windows
+            if ($IconUrl) {
+                $IconPath = Join-Path $IconDir "$($Entry.Key).ico"
+                try {
+                    Get-File $IconUrl $IconPath
+                    $Lnk.IconLocation = "$IconPath,0"
+                } catch {}
+            }
+            $Lnk.Save()
+            (Get-Item -Force $Entry.Cmd).Attributes += 'Hidden'
+        }
+
         if ($Root -ne (Join-Path $Desktop $Cfg.folderName)) {
-            $Shell = New-Object -ComObject WScript.Shell
             $Shortcut = $Shell.CreateShortcut((Join-Path $Desktop "$($Cfg.folderName).lnk"))
             $Shortcut.TargetPath = $Root
             $Shortcut.Save()

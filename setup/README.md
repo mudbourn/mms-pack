@@ -76,7 +76,7 @@ Open the **MMS Live** folder on your Desktop and double-click
 
 - **Open Launcher** opens Prism Launcher without starting the game.
 - **Game Folder** opens the whole game folder (config, saves, shaders).
-- **Screenshots**, **Logs**, **Crash Reports**, **Resource Packs** and
+- **Screenshots**, **Logs**, **Config**, **Crash Reports**, **Resource Packs** and
   **Mods** open those game folders.
 
 On a Mac, the first start may ask whether Prism Launcher can access your

@@ -1430,7 +1430,7 @@ hash = "682a46ed63e3265a9dd957de41b9e0242173d827201a278c24f8c718f5be7120"
 
 [[files]]
 file = "config/last-world-panorama.json"
-hash = "c8fff37ad782f9e7763fee7988aa4ed4c1d5f8d936be6fc85c6d4994e28b7d1d"
+hash = "813ab1d59ab71b55e9f31af2097e676fc6ee8badbb9996602cdfbfa990c22aa7"
 
 [[files]]
 file = "config/last-world-panorama/screenshots/panorama_0.png"
@@ -1683,7 +1683,7 @@ hash = "8c087fc57b7e00d95cb8323ebc11f1971b79094fa642eaa46f3dd8eb14b1a26d"
 
 [[files]]
 file = "config/moreculling.toml"
-hash = "faedd53059b2179adf6bf0d3f1fdfa0a4ef83e52f8540f8a84d2836dc9cb2968"
+hash = "374027c448a23afd7f3246ecf9723b71cf00bfb5359a658d5843405fc366afb5"
 
 [[files]]
 file = "config/mutantmonsters-common.toml"

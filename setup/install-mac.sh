@@ -306,6 +306,8 @@ EOF
     <string>$1</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
 </dict>
 </plist>
 EOF
@@ -314,12 +316,19 @@ EOF
 open -n -a "$PRISM_APP" --args --dir "$DATA" $3
 EOF
         chmod +x "$APP/Contents/MacOS/run"
+        # The icon is cosmetic: a failed download leaves the default app icon.
+        ICON_URL="$(cfg "icons.$2.mac" 2>/dev/null || true)"
+        if [ -n "$ICON_URL" ]; then
+            mkdir -p "$APP/Contents/Resources"
+            curl -fsSL "$ICON_URL" -o "$APP/Contents/Resources/AppIcon.icns" || true
+        fi
         xattr -dr com.apple.quarantine "$APP" 2>/dev/null || true
     }
 
     rm -f "$ROOT/Play $INSTANCE_NAME.command" "$ROOT/Open Launcher.command"
     make_app "Play $INSTANCE_NAME" play "--launch \"$INSTANCE_ID\" --server \"$SERVER\""
     make_app "Open Launcher" open "--show \"$INSTANCE_ID\""
+    touch "$ROOT/Play $INSTANCE_NAME.app" "$ROOT/Open Launcher.app"
 # END Shortcuts #
 
 say "Done. Shortcuts are in: $ROOT"
