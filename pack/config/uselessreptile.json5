@@ -29,13 +29,14 @@
 	magmamuncherMaxGroupSize: 1,
 	// BEHAVIOUR 
 	// Possible values for griefing: ALL, TAMED, DISABLED
+	wyvernGriefing: "ALL",
 	moleclawGriefing: "ALL",
+	riverPikehornGriefing: "ALL",
 	lightningChaserGriefing: "ALL",
 	magmamuncherGriefing: "ALL",
 	blockDropChance: 100,
 	// allows dragon to teleport to owner whenever it tries to follow
 	allowDragonTeleport: true,
-	dragonMadness: false,
 	// Defines for how long fire resistance from Magmamuncher consuming fuel item will last.
 	//  Setting value to 0 will disable this feature
 	magmamuncherFireResistanceTimeMultiplier: 0.09375

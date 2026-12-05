@@ -1,0 +1,8 @@
+{
+  "StacksizeOverride": [
+    {
+      "namespaceID": "undergroundworlds:quicksand_bucket",
+      "value": 16
+    }
+  ]
+}

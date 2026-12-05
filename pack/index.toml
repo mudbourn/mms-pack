@@ -41,8 +41,12 @@ file = "config/PaginatedAdvancements.json5"
 hash = "151c2f7d5c2ca2836a98093f0328ad32970ed71610f2b450707b3b2fdd1c3c6b"
 
 [[files]]
+file = "config/Stackable-late.json"
+hash = "58dcbd1eff4b9acc0b2e1a1a39861ad6187fcbc81093897b88836c7c6696332b"
+
+[[files]]
 file = "config/Stackable.json"
-hash = "a8137b57f41f485781156c2907165ee4a8031280ab52b47e4597cebec4d4f34d"
+hash = "2fc1626486df461b55034b7f6a928ace9b31edaeaa59510e2acbe1f9a8f55adc"
 
 [[files]]
 file = "config/accdelight.json"
@@ -2195,11 +2199,11 @@ hash = "63803ffa1d740a5dd597c1f6a304a6dbab7784c7f7fc5fe8eb8da1016cf4c986"
 
 [[files]]
 file = "config/uselessreptile.json5"
-hash = "ad408a63437e1d1db28d226094a963e94ccd78034de1c49a2fb3fbd23fa03a76"
+hash = "85b0bbf3cdde1939faa9a4fd5423bb030cc5aba4a6106f9b49ed3339d6c737a0"
 
 [[files]]
 file = "config/uselessreptile_client.json5"
-hash = "2de1709abaa5b543cecf2b0d04721349abaf7741fc082513f6afbd58a2ccc454"
+hash = "219da3ca0e8a29c2cf1edbb600e8d006213552cc3d9ded8f1fc6c6b9c38f7c48"
 
 [[files]]
 file = "config/uselessreptile_mob_attributes.json5"
