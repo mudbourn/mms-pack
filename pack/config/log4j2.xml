@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  MMS Live client log config. The setup scripts point the JVM at this file with
+  -Dlog4j.configurationFile=config/log4j2.xml (see setup/setup.json jvmArgs).
+
+  Each DENY filter drops a warning we can't fix from our own mods. Anything we
+  can fix gets fixed instead of filtered.
+-->
+<Configuration status="WARN" packages="com.mojang.util">
+  <Appenders>
+    <Console name="SysOut" target="SYSTEM_OUT">
+      <PatternLayout pattern="[%d{HH:mm:ss}] [%t/%level]: %msg{nolookups}%n"/>
+    </Console>
+    <RollingRandomAccessFile name="File" fileName="logs/latest.log" filePattern="logs/%d{yyyy-MM-dd}-%i.log.gz">
+      <PatternLayout pattern="[%d{HH:mm:ss}] [%t/%level]: %msg{nolookups}%n"/>
+      <Policies>
+        <TimeBasedTriggeringPolicy/>
+        <OnStartupTriggeringPolicy/>
+      </Policies>
+      <DefaultRolloverStrategy max="1000"/>
+    </RollingRandomAccessFile>
+  </Appenders>
+  <Loggers>
+    <Root level="info">
+      <filters>
+        <MarkerFilter marker="NETWORK_PACKETS" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <!-- Loader: other mods' version strings and mod json -->
+        <RegexFilter regex=".*uses the version .* which isn't compatible with Loader's extended semantic version format.*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex=".*contains invalid entries in its mod json.*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex="Warnings were found!" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <!-- Mixins aimed at code that isn't installed (Iris, OptiFine, Essential internals) -->
+        <RegexFilter regex=".*@Mixin target .* was not found.*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex=".*Dead hook: .* matched nothing.*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex=".*Shift\.BY=.* exceeds the maximum allowed value.*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <!-- Other mods' own bugs -->
+        <RegexFilter regex="Missing model for variant: 'Block\{uselessreptile:dragon_placeholder\}.*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex="\[BetterClouds\] No level when getWorldSeed was called\?" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex="Incompatible mod detected, disabling HUD delta tracker\." onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex="Consider reporting to Gnetum developer\." onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex="Ambiguity between arguments \[mapsyncer, .*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex="Failed to parse for id controlify:controller/default_bind/.*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <RegexFilter regex="Failed to load Controlify addon from mod: .*" onMatch="DENY" onMismatch="NEUTRAL"/>
+        <!-- The player's own hardware -->
+        <RegexFilter regex="\[voicechat\] Failed to open microphone .*, falling back to default microphone" onMatch="DENY" onMismatch="NEUTRAL"/>
+      </filters>
+      <AppenderRef ref="SysOut"/>
+      <AppenderRef ref="File"/>
+    </Root>
+  </Loggers>
+</Configuration>

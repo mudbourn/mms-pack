@@ -42,7 +42,6 @@ waypoint:Remotus:R:-1134:16:-1216:5:false:0:METRO:true:0:0:false
 waypoint:Strandway:S:1193:64:-5102:15:false:0:METRO:true:0:1:false
 waypoint:Castle Valley:C:-2290:98:2265:11:false:0:METRO:true:0:0:false
 waypoint:Bessarion:B:-1330:70:957:11:false:0:METRO:true:0:0:false
-waypoint:Kupid's Vantage Point:K:1505:226:-4208:2:false:0:MMS:false:0:1:false
 waypoint:Koga's Isle:K:3170:71:-3522:2:false:0:MMS:false:0:1:false
 waypoint:Xell's Isle:X:-3006:74:1871:2:false:0:MMS:false:0:1:false
 waypoint:Nate's Isle:N:1777:90:-721:2:false:0:MMS:true:0:0:false

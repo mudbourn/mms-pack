@@ -1429,6 +1429,36 @@ file = "config/last-world-panorama.json"
 hash = "c8fff37ad782f9e7763fee7988aa4ed4c1d5f8d936be6fc85c6d4994e28b7d1d"
 
 [[files]]
+file = "config/last-world-panorama/screenshots/panorama_0.png"
+hash = "cdde90469805e7d8fc4f5912279897cf4175a3ff8eba888c28ee36cc8da11409"
+preserve = true
+
+[[files]]
+file = "config/last-world-panorama/screenshots/panorama_1.png"
+hash = "dcfb8dd4a998e159793936223a3fb82d4b37da876273114bfc7eb6c8a0a1d8db"
+preserve = true
+
+[[files]]
+file = "config/last-world-panorama/screenshots/panorama_2.png"
+hash = "60c7e1a94a97d3467ccfb0abb75d9a50a001c891e2ce4cce88464009d35d1afc"
+preserve = true
+
+[[files]]
+file = "config/last-world-panorama/screenshots/panorama_3.png"
+hash = "52572de520d7ba2cddf10c7c3bff17f4d4a8e4626c59446fe4138d221b949846"
+preserve = true
+
+[[files]]
+file = "config/last-world-panorama/screenshots/panorama_4.png"
+hash = "3d1ad27001001d58572632d99c39ec6e3876aeeb1933c204fdd387e1c8d3fa4d"
+preserve = true
+
+[[files]]
+file = "config/last-world-panorama/screenshots/panorama_5.png"
+hash = "c31c335dd74728948d5f8e9207d5d0eb0b41c172214ae1a064be47cde64cc040"
+preserve = true
+
+[[files]]
 file = "config/lazy-ai.json"
 hash = "fdc3300b3491ea7787107f4038e169a408427a41d02c0d87a4610cde73a829de"
 
@@ -1463,6 +1493,10 @@ hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 [[files]]
 file = "config/locator-border.json"
 hash = "bbe29db82792ac50c289c0c36387cae817470caeacb30a5836caca2c428c7ad6"
+
+[[files]]
+file = "config/log4j2.xml"
+hash = "ce41469dcc19e09bb7ad4f3e9a9733611ea312212579a39b14c283167f09b970"
 
 [[files]]
 file = "config/malilib.json"
@@ -3859,7 +3893,7 @@ preserve = true
 
 [[files]]
 file = "xaero/minimap/Multiplayer_mc.mudbourn.info/dim%0/mw$-29775643_2.txt"
-hash = "feaac89ca168526b9eb054bcfc3e4368a305e015ba05524c13173491a407f6a2"
+hash = "f07f6beda9db7f9c697a96b7130c61f4f76d0e10c8f71fe155a7bb1c09a3c3b6"
 preserve = true
 
 [[files]]
