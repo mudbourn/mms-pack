@@ -13,7 +13,7 @@
 #
 # Line formats:
 #   mod <slug>          remove mods/<slug>.pw.toml
-#   pack <folder>       remove resourcepacks/<folder> and drop it from the
+#   pack <name>         remove resourcepacks/<name>.zip and drop it from the
 #                       resourcePacks line in both options files
 #   option <key>:<val>  set an options.txt value (both options files)
 #   copy <file> <dest>  overwrite <dest> with octane/<file>
@@ -61,6 +61,8 @@ pack Semos Animations Lib 2.0.3
 # Dynamic lights stay, but only for held and worn lights at the slowest rate.
 copy lambdynlights.toml config/lambdynlights.toml
 copy lambdynlights.toml config/modpack_defaults/config/lambdynlights.toml
+# No MCEF browser download (a few hundred MB); cinema screens stay blank.
+copy mcef.properties config/mcef/mcef.properties
 
 # ── lighter defaults ──
 # options.txt is preserve=true, so these only reach new installs; existing

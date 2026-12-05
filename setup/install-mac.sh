@@ -248,9 +248,7 @@ EOF
 EOF
         cat > "$APP/Contents/MacOS/run" <<EOF
 #!/bin/bash
-ROOT="\$(cd "\$(dirname "\$0")/../../.." && pwd)"
-PRISM="\$(find "\$ROOT/launcher/prism" -maxdepth 2 -name '*.app' -type d | head -n 1)"
-open -n -a "\$PRISM" --args --dir "\$ROOT/launcher/data" $3
+open -n -a "$PRISM_APP" --args --dir "$DATA" $3
 EOF
         chmod +x "$APP/Contents/MacOS/run"
         xattr -dr com.apple.quarantine "$APP" 2>/dev/null || true
@@ -263,5 +261,8 @@ EOF
 
 say "Done. Everything lives in: $ROOT"
 say "Launching $INSTANCE_NAME. Sign in with your Microsoft account if Prism asks."
+printf '\n\033[1mIf macOS asks whether Prism Launcher may access files or your Desktop folder, click Allow.\033[0m\n'
+printf 'Without it the game cannot start. If you clicked Don'"'"'t Allow, turn Prism Launcher on in\n'
+printf 'System Settings > Privacy & Security > Files and Folders, then open Play %s again.\n' "$INSTANCE_NAME"
 open "$ROOT/Play $INSTANCE_NAME.app"
 printf '\nDone! You can close this window.\n'

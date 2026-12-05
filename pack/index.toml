@@ -3530,7 +3530,7 @@ hash = "c3b9a08bfa0b981e2e6cdca99b940411053e1f17c1edfbeb49b06223b95e6959"
 
 [[files]]
 file = "config/mcef/mcef.properties"
-hash = "1d658b69892dcff02a4db64f04a30ee5ec17dcae0be9924d246a5031df1493be"
+hash = "65df601b4aedefd63ab5e21034fa926acbbdd24df12abb9dd99033e78fd601c4"
 
 [[files]]
 file = "config/metro_config.json"
@@ -4495,6 +4495,10 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 [[files]]
 file = "config/zfastnoise.mixin.toml"
 hash = "257954dc9fea51fe2161cd92a95f41e65f418106f7bd525003bd9a2bd60a3d00"
+
+[[files]]
+file = "essential/essential-loader.properties"
+hash = "3729a68c22ce1e7858444d1fa52cdc0300fdacf86417774e8b94b6eb93fa4294"
 
 [[files]]
 file = "mods/accurate-block-placement-reborn.pw.toml"
