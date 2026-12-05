@@ -1,0 +1,17 @@
+# Paths under the server folder that restic skips. Each line is relative to the
+# server folder. These are downloaded again, rebuilt, or junk, so a restore
+# leaves them as they are on disk.
+mods
+mods-disabled
+mods-removed
+libraries
+versions
+cache
+server_map_cache
+logs
+crash-reports
+debug
+.mixin.out
+*.jar
+hs_err_pid*.log
+replay_pid*.log

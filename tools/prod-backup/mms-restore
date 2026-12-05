@@ -1,0 +1,53 @@
+#!/bin/bash
+# Restore the MMS Live server folder from a restic snapshot.
+#
+#   mms-restore list            list snapshots
+#   mms-restore <snapshot-id>   stop the instance, restore, start it again
+#   mms-restore latest          same, with the newest snapshot
+#
+# Before overwriting anything it takes one more snapshot tagged pre-restore,
+# so a restore can itself be undone. Excluded paths (mods, libraries, logs...)
+# are left as they are on disk.
+set -euo pipefail
+
+set -a
+. /etc/mms-backup.env
+set +a
+
+SHARE=/usr/local/share/mms-backup
+SNAP="${1:-}"
+
+if [ -z "$SNAP" ] || [ "$SNAP" = list ]; then
+    restic snapshots --tag mms-live --host mms-live
+    exit 0
+fi
+
+STAGE="/var/tmp/mms-restore"
+rm -rf "$STAGE"
+mkdir -p "$STAGE"
+
+echo "==> Restoring $SNAP into $STAGE"
+restic restore "$SNAP" --target "$STAGE" --host mms-live --tag mms-live
+[ -d "$STAGE$MC_DIR" ] || { echo "!! snapshot has no $MC_DIR" >&2; exit 1; }
+
+echo "==> Stopping $AMP_INSTANCE"
+sudo -u amp ampinstmgr stop "$AMP_INSTANCE"
+
+echo "==> Snapshot of the current state (tag pre-restore)"
+EXCLUDES="$(mktemp)"
+trap 'rm -f "$EXCLUDES"' EXIT
+grep -v -E '^\s*(#|$)' "$SHARE/excludes.txt" | sed "s|^|$MC_DIR/|" > "$EXCLUDES"
+restic backup "$MC_DIR" --exclude-file "$EXCLUDES" --tag mms-live --tag pre-restore --host mms-live
+
+echo "==> Replacing $MC_DIR"
+RSYNC_EXCLUDES=()
+while read -r p; do
+    RSYNC_EXCLUDES+=(--exclude "/$p")
+done < <(grep -v -E '^\s*(#|$)' "$SHARE/excludes.txt")
+rsync -a --delete "${RSYNC_EXCLUDES[@]}" "$STAGE$MC_DIR/" "$MC_DIR/"
+chown -R amp:amp "$MC_DIR"
+rm -rf "$STAGE"
+
+echo "==> Starting $AMP_INSTANCE"
+sudo -u amp ampinstmgr start "$AMP_INSTANCE"
+echo "Restored $SNAP."

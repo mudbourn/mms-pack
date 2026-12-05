@@ -1,0 +1,57 @@
+#!/bin/bash
+# Snapshot the MMS Live server folder into restic. Run by mms-backup.timer.
+#
+# While the server runs, saving is paused around the snapshot (save-off,
+# save-all flush ... save-on) so no region file is caught half-written.
+# A stopped server is backed up as it is.
+set -euo pipefail
+
+set -a
+. /etc/mms-backup.env
+set +a
+
+SHARE=/usr/local/share/mms-backup
+EXCLUDES="$(mktemp)"
+grep -v -E '^\s*(#|$)' "$SHARE/excludes.txt" | sed "s|^|$MC_DIR/|" > "$EXCLUDES"
+
+PAUSED=0
+resume() {
+    if [ "$PAUSED" = 1 ]; then
+        mms-rcon save-on >/dev/null || echo "!! save-on failed: run save-on in the AMP console" >&2
+    fi
+    rm -f "$EXCLUDES"
+}
+trap resume EXIT
+
+if mms-rcon save-off >/dev/null 2>&1; then
+    PAUSED=1
+    mms-rcon save-all flush >/dev/null
+    # save-all flush returns once the chunk writes are queued; give the IO thread a moment.
+    sleep 5
+else
+    echo "RCON did not answer: server stopped, backing up as is"
+fi
+
+restic backup "$MC_DIR" \
+    --exclude-file "$EXCLUDES" \
+    --exclude-caches \
+    --tag mms-live \
+    --host mms-live \
+    --compression auto
+
+mms-rcon save-on >/dev/null 2>&1 && PAUSED=0 || true
+
+restic forget --tag mms-live --host mms-live \
+    --keep-hourly "$KEEP_HOURLY" \
+    --keep-daily "$KEEP_DAILY" \
+    --keep-weekly "$KEEP_WEEKLY" \
+    --keep-monthly "$KEEP_MONTHLY"
+
+# Pruning rewrites pack files and is slow, so run it once a week.
+STAMP=/var/lib/mms-backup/last-prune
+mkdir -p "$(dirname "$STAMP")"
+if [ -z "$(find "$STAMP" -mtime -7 2>/dev/null)" ]; then
+    restic prune
+    restic check
+    touch "$STAMP"
+fi
