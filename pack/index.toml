@@ -3765,7 +3765,7 @@ hash = "6c02a3834146f91beeb4baa7a25abdfbbe7a9879ed53399465c17f7f61924801"
 
 [[files]]
 file = "config/modpack_defaults/config/sodium-options.json"
-hash = "37aaf52aa7545527c7ade71ac77ad2fcf6019995bf58b6ea1fe0f52949919d18"
+hash = "4c7049890538e52fe1c3dc52cf704ff65c6a21e686ca77fe8113becd8cf1ad49"
 
 [[files]]
 file = "config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json"
@@ -3777,7 +3777,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "64a7ca40ac7b4dbbced99762261715bf7238bb28530b924d6f3a9458989eed97"
+hash = "24268c326a9d62bb26d2aa880243baf3e5a36f12044a804a0fc7e92bbd7e66c0"
 
 [[files]]
 file = "config/moreculling.toml"
@@ -3901,7 +3901,7 @@ hash = "f656c27fb52113ec355455509b579614bcb4e21d260880ac0ab4c3aa4aaac01b"
 
 [[files]]
 file = "config/renderscale.json5"
-hash = "e7d975c09e6fc89ca56e97383359128e888891215c01828b9c47edfc893d7fc1"
+hash = "d342648cb4bb868b5b7c35be309df7178acea81209c91182b8f88e433bad6ded"
 
 [[files]]
 file = "config/resourcepackoverrides.json"

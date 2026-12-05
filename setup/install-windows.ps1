@@ -7,6 +7,7 @@ $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $SetupUrl = if ($env:MMS_SETUP_URL) { $env:MMS_SETUP_URL } else { 'https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/setup.json' }
+$Help = 'Report this in the MMS Discord: https://discord.com/channels/1289881721067671664/1289882325319942164 (you need access to this channel to see it).'
 $Work = Join-Path $env:TEMP ("mms-setup-" + [guid]::NewGuid())
 New-Item -ItemType Directory -Path $Work | Out-Null
 
@@ -43,7 +44,19 @@ try {
             $Cfg = Get-Content -Raw $Local | ConvertFrom-Json
         }
 
-        $Root = if ($env:MMS_INSTALL_DIR) { $env:MMS_INSTALL_DIR } else { Join-Path ([Environment]::GetFolderPath('Desktop')) $Cfg.folderName }
+        if ($Cfg.help) {
+            $Help = $Cfg.help
+        }
+
+        $Desktop = [Environment]::GetFolderPath('Desktop')
+        $OnOneDrive = ($env:OneDrive -and $Desktop.StartsWith($env:OneDrive)) -or $Desktop -like '*\OneDrive*'
+        $Root = if ($env:MMS_INSTALL_DIR) {
+            $env:MMS_INSTALL_DIR
+        } elseif ($OnOneDrive) {
+            Join-Path $env:LOCALAPPDATA $Cfg.folderName
+        } else {
+            Join-Path $Desktop $Cfg.folderName
+        }
         $Launcher = Join-Path $Root 'launcher'
         $Data = Join-Path $Launcher 'data'
         $InstanceDir = Join-Path $Data "instances\$($Cfg.instance.id)"
@@ -53,6 +66,16 @@ try {
 
         if (-not $Edition) {
             $Edition = Read-State 'edition'
+        }
+        if (-not $Edition) {
+            try {
+                $Answer = Read-Host "`nIs your computer older or slower? (y/n)"
+            } catch {
+                $Answer = ''
+            }
+            if ($Answer -match '^[yY]') {
+                $Edition = 'octane'
+            }
         }
         if (-not $Edition) {
             $Edition = $Cfg.defaultEdition
@@ -209,15 +232,23 @@ try {
             '@echo off',
             "start `"`" `"%~dp0$PrismRel`" --dir `"%~dp0launcher\data`" --show `"$($Cfg.instance.id)`""
         )
+        if ($Root -ne (Join-Path $Desktop $Cfg.folderName)) {
+            $Shell = New-Object -ComObject WScript.Shell
+            $Shortcut = $Shell.CreateShortcut((Join-Path $Desktop "$($Cfg.folderName).lnk"))
+            $Shortcut.TargetPath = $Root
+            $Shortcut.Save()
+        }
     # END Shortcuts #
 
     Say "Done. Everything lives in: $Root"
     Say "Launching $($Cfg.instance.name). Sign in with your Microsoft account if Prism asks."
     Start-Process -FilePath $Play -WorkingDirectory $Root
+    Write-Host ""
+    Write-Host 'Done! You can close this window.' -ForegroundColor Green
 } catch {
     Write-Host ""
     Write-Host "Setup failed: $($_.Exception.Message)" -ForegroundColor Red
-    exit 1
+    Write-Host $Help
 } finally {
     Remove-Item -Recurse -Force -ErrorAction SilentlyContinue $Work
 }

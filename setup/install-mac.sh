@@ -10,8 +10,11 @@ say() {
     printf '\n==> %s\n' "$*"
 }
 
+HELP="Report this in the MMS Discord: https://discord.com/channels/1289881721067671664/1289882325319942164 (you need access to this channel to see it)."
+
 fail() {
-    printf '\nSetup failed: %s\n' "$*" >&2
+    printf '\n\033[31mSetup failed: %s\033[0m\n' "$*" >&2
+    printf '%s\n' "$HELP" >&2
     exit 1
 }
 
@@ -26,6 +29,7 @@ fail() {
         plutil -extract "$1" raw -o - "$CFG"
     }
 
+    HELP="$(cfg help 2>/dev/null || printf '%s' "$HELP")"
     FOLDER_NAME="$(cfg folderName)"
     INSTANCE_ID="$(cfg instance.id)"
     INSTANCE_NAME="$(cfg instance.name)"
@@ -41,6 +45,16 @@ fail() {
     EDITION="${1:-${MMS_EDITION:-}}"
     if [ -z "$EDITION" ] && [ -f "$STATE/edition" ]; then
         EDITION="$(cat "$STATE/edition")"
+    fi
+    if [ -z "$EDITION" ]; then
+        ANSWER=""
+        printf '\nIs your computer older or slower? (y/n) '
+        { read -r ANSWER < /dev/tty; } 2>/dev/null || true
+        case "$ANSWER" in
+            [yY]*)
+                EDITION=octane
+                ;;
+        esac
     fi
     EDITION="${EDITION:-$(cfg defaultEdition)}"
     PACK_URL="$(cfg "editions.$EDITION" 2>/dev/null)" || fail "unknown edition '$EDITION'"
@@ -194,20 +208,42 @@ EOF
         i=$((i + 1))
     done
 
-    PRISM_REL="${PRISM_APP#"$ROOT/"}"
-    cat > "$ROOT/Play $INSTANCE_NAME.command" <<EOF
-#!/bin/bash
-ROOT="\$(cd "\$(dirname "\$0")" && pwd)"
-open -n -a "\$ROOT/$PRISM_REL" --args --dir "\$ROOT/launcher/data" --launch "$INSTANCE_ID" --server "$SERVER"
+    make_app() {
+        APP="$ROOT/$1.app"
+        rm -rf "$APP"
+        mkdir -p "$APP/Contents/MacOS"
+        cat > "$APP/Contents/Info.plist" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>run</string>
+    <key>CFBundleIdentifier</key>
+    <string>info.mudbourn.mmslive.$2</string>
+    <key>CFBundleName</key>
+    <string>$1</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+</dict>
+</plist>
 EOF
-    cat > "$ROOT/Open Launcher.command" <<EOF
+        cat > "$APP/Contents/MacOS/run" <<EOF
 #!/bin/bash
-ROOT="\$(cd "\$(dirname "\$0")" && pwd)"
-open -n -a "\$ROOT/$PRISM_REL" --args --dir "\$ROOT/launcher/data" --show "$INSTANCE_ID"
+ROOT="\$(cd "\$(dirname "\$0")/../../.." && pwd)"
+PRISM="\$(find "\$ROOT/launcher/prism" -maxdepth 2 -name '*.app' -type d | head -n 1)"
+open -n -a "\$PRISM" --args --dir "\$ROOT/launcher/data" $3
 EOF
-    chmod +x "$ROOT/Play $INSTANCE_NAME.command" "$ROOT/Open Launcher.command"
+        chmod +x "$APP/Contents/MacOS/run"
+        xattr -dr com.apple.quarantine "$APP" 2>/dev/null || true
+    }
+
+    rm -f "$ROOT/Play $INSTANCE_NAME.command" "$ROOT/Open Launcher.command"
+    make_app "Play $INSTANCE_NAME" play "--launch \"$INSTANCE_ID\" --server \"$SERVER\""
+    make_app "Open Launcher" open "--show \"$INSTANCE_ID\""
 # END Shortcuts #
 
 say "Done. Everything lives in: $ROOT"
 say "Launching $INSTANCE_NAME. Sign in with your Microsoft account if Prism asks."
-"$ROOT/Play $INSTANCE_NAME.command"
+open "$ROOT/Play $INSTANCE_NAME.app"
+printf '\nDone! You can close this window.\n'

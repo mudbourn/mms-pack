@@ -31,10 +31,26 @@
   },
   "jvmArgs": "-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=37 -XX:G1NewSizePercent=23 -XX:G1MaxNewSizePercent=50 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=20 -XX:G1RSetUpdatingPauseTimePercent=0 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:G1SATBBufferEnqueueingThresholdPercent=30 -XX:G1ConcMarkStepDurationMillis=5 -XX:+UseStringDeduplication -XX:+PerfDisableSharedMem -XX:+DisableExplicitGC -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=heapdumps",
   "links": [
-    { "name": "Screenshots", "path": "screenshots" },
-    { "name": "Logs", "path": "logs" },
-    { "name": "Crash Reports", "path": "crash-reports" },
-    { "name": "Resource Packs", "path": "resourcepacks" },
-    { "name": "Mods", "path": "mods" }
-  ]
+    {
+      "name": "Screenshots",
+      "path": "screenshots"
+    },
+    {
+      "name": "Logs",
+      "path": "logs"
+    },
+    {
+      "name": "Crash Reports",
+      "path": "crash-reports"
+    },
+    {
+      "name": "Resource Packs",
+      "path": "resourcepacks"
+    },
+    {
+      "name": "Mods",
+      "path": "mods"
+    }
+  ],
+  "help": "Report this in the MMS Discord: https://discord.com/channels/1289881721067671664/1289882325319942164 (you need access to this channel to see it)."
 }
