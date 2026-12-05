@@ -21,14 +21,14 @@
 #
 # Aerial Hell, Mutant Monsters, Useless Reptile and Deadly Deadly Dungeon now
 # ship to prod like any other mod (side=both, so client and server agree and
-# logins work), and are neutered by server-side datapacks instead:
+# logins work), and are neutered by mms-restrict rules in config/mms-restrict.json:
 #
-#   mms-unstable-recipe-embargo    aerialhell, uselessreptile, mms_embargo
-#   mms-unstable-vanilla-embargo   aerialhell, mutantmonsters, uselessreptile
-#   mms-ddd-no-natural-gen         mr_deadly_deadlydungeon
+#   unstable-recipe-embargo    aerialhell, uselessreptile
+#   unstable-vanilla-embargo   aerialhell, mutantmonsters, uselessreptile
+#   ddd-no-natural-gen         mr_deadly_deadlydungeon
 #
 # The embargo is what holds them back, and it is revocable per-mod without ever
-# desyncing the registries. Loosen a datapack when a mod has earned it; see the
+# desyncing the registries. Loosen a rule when a mod has earned it; see the
 # quarantine notes in the State of Things report.
 #
 # ── when to add a line here ──

@@ -3,8 +3,6 @@
   "failed_reloads_per_session": 5,
   "default_packs": [
     "file/toheee1234's Better Combat Animations",
-    "file/DetailedAnimationsV0.19",
-    "file/Semos Animations Lib 2.0.3",
     "mms_combat:weapon_models",
     "file/jobsplus_renames",
     "file/Better-Leaves-9.5",
@@ -25,39 +23,10 @@
       "file/Chat Reporting Helper",
       "file/Better-Leaves-9.5",
       "file/jobsplus_renames",
-      "file/Semos Animations Lib 2.0.3",
-      "file/DetailedAnimationsV0.19",
       "file/toheee1234's Better Combat Animations"
     ],
     "$$mms": {
       "required": true
-    },
-    "file/FA+Spiders-v2.2": {
-      "hidden": true
-    },
-    "file/FA+Objects-v2.1.2": {
-      "hidden": true
-    },
-    "file/FA+Emissive-v1.6": {
-      "hidden": true
-    },
-    "file/FA+Details-v2.2.1": {
-      "hidden": true
-    },
-    "file/FA+Creepers-v2.1": {
-      "hidden": true
-    },
-    "file/FA+All_Extensions-v1.8.1": {
-      "hidden": true
-    },
-    "file/Fresh Patch - Variants and Ventures": {
-      "hidden": true
-    },
-    "file/Freshly Modded 3.0.3": {
-      "hidden": true
-    },
-    "file/FreshAnimations_v1.10.4": {
-      "hidden": true
     }
   }
 }

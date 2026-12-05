@@ -1641,7 +1641,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "24268c326a9d62bb26d2aa880243baf3e5a36f12044a804a0fc7e92bbd7e66c0"
+hash = "8c087fc57b7e00d95cb8323ebc11f1971b79094fa642eaa46f3dd8eb14b1a26d"
 
 [[files]]
 file = "config/moreculling.toml"
@@ -1769,7 +1769,7 @@ hash = "d342648cb4bb868b5b7c35be309df7178acea81209c91182b8f88e433bad6ded"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "fb9ae6e7d72cfb5d30b2993f86e4e63d76f1d131e1b9dff972572df9943ef1d8"
+hash = "4ff766706da9e457e4c71d6ed0c0f96c91ac292f3de4b12f9871b52b1760fe34"
 
 [[files]]
 file = "config/rightclickharvest.json5"
@@ -3820,7 +3820,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "afd389ca2443eea9a082fdcccfcc18b8cb04c3ff83abfde4f37a89c2a4a2aed3"
+hash = "3cbece5e28fc7974e9dec4d4b2a1d382bd8b675021ece23a29bcf5437fe9fd7b"
 preserve = true
 
 [[files]]
@@ -3832,52 +3832,8 @@ file = "resourcepacks/Chat Reporting Helper.zip"
 hash = "54b545b4a01208bedc5b435bd78430c80f2fee88d7bb826a1a341ef5e9c5795d"
 
 [[files]]
-file = "resourcepacks/DetailedAnimationsV0.19.zip"
-hash = "61c1da94a4ce15e8a571305bc887890a2e118bd1e2495867d0b4b229363da3f3"
-
-[[files]]
-file = "resourcepacks/FA+All_Extensions-v1.8.1.zip"
-hash = "dc97c8b0366adbcac2893d420d478e883b0e226e090dac69304f12671bcaf1e0"
-
-[[files]]
-file = "resourcepacks/FA+Creepers-v2.1.zip"
-hash = "0debd47b4d5d45914a596f3017bc3dab8fb6ad9bdaa2f874885a6f441fe61735"
-
-[[files]]
-file = "resourcepacks/FA+Details-v2.2.1.zip"
-hash = "1f436fdb261b794bac3de69df938f4c2091f0d89a2e9d84994bd635e74a5ed1d"
-
-[[files]]
-file = "resourcepacks/FA+Emissive-v1.6.zip"
-hash = "eb81e8231604a45143d634faccb91987ec89dacbaa8d826df270025b7a974ab2"
-
-[[files]]
-file = "resourcepacks/FA+Objects-v2.1.2.zip"
-hash = "0ee7115e052212b70d25cdeddb94f07f54a2993bc8654f4753ceaa7d571c2a9a"
-
-[[files]]
-file = "resourcepacks/FA+Spiders-v2.2.zip"
-hash = "826319686f8ec5a4ed46fbef70822a224ecba33511a9e2e8761d8b61c7b965e2"
-
-[[files]]
-file = "resourcepacks/Fresh Patch - Variants and Ventures.zip"
-hash = "b6281be7f962bc645f8f6a374a8a17005a5c4861e189d7b08ebee6bbcea232f9"
-
-[[files]]
-file = "resourcepacks/FreshAnimations_v1.10.4.zip"
-hash = "8172968dac6018e69082485e067df7ce8a3295e46b373bdf77d400d6d2c7a134"
-
-[[files]]
-file = "resourcepacks/Freshly Modded 3.0.3.zip"
-hash = "14293983ee082f4e85b989cf8c7c1925bda0025b957b85acb99a4978f17e34f2"
-
-[[files]]
 file = "resourcepacks/Mod Menu Helper.zip"
 hash = "bd1888ffeb0b6dc917a603b19722e41b4209efe323a0f2a7f35709c5e19df8f1"
-
-[[files]]
-file = "resourcepacks/Semos Animations Lib 2.0.3.zip"
-hash = "88ae2535c71c09564200b4cfa597d027e02ba7ce5fcac43bcf884c500bd41307"
 
 [[files]]
 file = "resourcepacks/SodiumTranslations.zip"

@@ -43,19 +43,8 @@ mod sound-physics-remastered
 mod bobby
 
 # ── resource packs ──
-pack FreshAnimations_v1.10.4
-pack FA+All_Extensions-v1.8.1
-pack FA+Creepers-v2.1
-pack FA+Details-v2.2.1
-pack FA+Emissive-v1.6
-pack FA+Objects-v2.1.2
-pack FA+Spiders-v2.2
-pack Freshly Modded 3.0.3
-pack Fresh Patch - Variants and Ventures
-pack DetailedAnimationsV0.19
 pack Better-Leaves-9.5
 pack toheee1234's Better Combat Animations
-pack Semos Animations Lib 2.0.3
 
 # ── lighter mod configs ──
 # Dynamic lights stay, but only for held and worn lights at the slowest rate.
