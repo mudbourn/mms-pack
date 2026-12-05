@@ -1617,7 +1617,7 @@ hash = "5881aa628ea5fadef4cc220a55c789a7e38f9a47ab45312916d198ec5b53d92c"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "f904150e797d17170bca32e37ffbd7e9ce0c4bec15fb5ef8dd495cf4d16ad3a3"
+hash = "6aaac55aa900d25e52212dd341d75a4e59163160d604bede095e61a8e007a469"
 
 [[files]]
 file = "config/modmenu.json"
