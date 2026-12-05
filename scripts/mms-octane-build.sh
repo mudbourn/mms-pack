@@ -57,7 +57,8 @@ while IFS= read -r raw; do
             if [ -f "pack/mods/$arg.pw.toml" ]; then rm "pack/mods/$arg.pw.toml"
             else echo "?? octane: mod '$arg' is not in main any more" >&2; missing=1; fi ;;
         pack)
-            if [ -e "pack/resourcepacks/$arg" ]; then rm -rf "pack/resourcepacks/$arg"
+            if [ -e "pack/resourcepacks/$arg.zip" ]; then rm "pack/resourcepacks/$arg.zip"
+            elif [ -e "pack/resourcepacks/$arg" ]; then rm -rf "pack/resourcepacks/$arg"
             else echo "?? octane: resource pack '$arg' is not in main any more" >&2; missing=1; fi
             packs+=("$arg") ;;
         copy)
@@ -85,7 +86,7 @@ done < "$LIST"
 for f in $OPTS; do
     [ -f "$f" ] && python3 - "$f" "${packs[@]}" <<'EOF'
 import json, sys
-path, cut = sys.argv[1], {"file/" + p for p in sys.argv[2:]}
+path, cut = sys.argv[1], {"file/" + p + ext for p in sys.argv[2:] for ext in ("", ".zip")}
 lines = open(path, encoding="utf-8").read().splitlines()
 for i, l in enumerate(lines):
     for key in ("resourcePacks:", "incompatibleResourcePacks:"):

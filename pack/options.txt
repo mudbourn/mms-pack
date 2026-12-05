@@ -66,7 +66,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["file/toheee1234\u0027s Better Combat Animations","file/DetailedAnimationsV0.19","file/Better-Leaves-9.5","continuity:glass_pane_culling_fix","controlify:legacy_console","vanilla"]
+resourcePacks:["file/toheee1234\u0027s Better Combat Animations.zip","file/DetailedAnimationsV0.19.zip","file/Better-Leaves-9.5.zip","continuity:glass_pane_culling_fix","controlify:legacy_console","vanilla"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us

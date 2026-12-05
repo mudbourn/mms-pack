@@ -1,0 +1,40 @@
+{
+  "folderName": "MMS Live",
+  "instance": {
+    "id": "mms-live",
+    "name": "MMS Live",
+    "minecraft": "26.3",
+    "intermediary": "26.3",
+    "fabricLoader": "0.20.1"
+  },
+  "defaultEdition": "standard",
+  "editions": {
+    "standard": "https://raw.githubusercontent.com/mudbourn/mms-pack/main/pack/pack.toml",
+    "octane": "https://raw.githubusercontent.com/mudbourn/mms-pack/octane/pack/pack.toml"
+  },
+  "server": "mc.mudbourn.info",
+  "java": {
+    "feature": 25,
+    "imageType": "jre",
+    "vendor": "eclipse"
+  },
+  "prism": {
+    "repo": "PrismLauncher/PrismLauncher",
+    "assetMac": "^PrismLauncher-macOS-[0-9.]+\\.zip$",
+    "assetWindowsX64": "^PrismLauncher-Windows-MSVC-Portable-[0-9.]+\\.zip$",
+    "assetWindowsArm64": "^PrismLauncher-Windows-MSVC-arm64-Portable-[0-9.]+\\.zip$"
+  },
+  "packwizBootstrapUrl": "https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar",
+  "memory": {
+    "minMb": 2048,
+    "maxMb": 4096
+  },
+  "jvmArgs": "-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=37 -XX:G1NewSizePercent=23 -XX:G1MaxNewSizePercent=50 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=20 -XX:G1RSetUpdatingPauseTimePercent=0 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:G1SATBBufferEnqueueingThresholdPercent=30 -XX:G1ConcMarkStepDurationMillis=5 -XX:+UseStringDeduplication -XX:+PerfDisableSharedMem -XX:+DisableExplicitGC -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=heapdumps",
+  "links": [
+    { "name": "Screenshots", "path": "screenshots" },
+    { "name": "Logs", "path": "logs" },
+    { "name": "Crash Reports", "path": "crash-reports" },
+    { "name": "Resource Packs", "path": "resourcepacks" },
+    { "name": "Mods", "path": "mods" }
+  ]
+}

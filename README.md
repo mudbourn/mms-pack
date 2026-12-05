@@ -10,6 +10,9 @@ To make that work you need a **packwiz-aware launcher**. We use **[Prism Launche
 (free, open-source). ATLauncher and the CurseForge/Modrinth apps do **not** auto-update packwiz packs.
 Please switch to Prism.
 
+**New players:** use the [one-step setup](setup/README.md). It installs Java, Prism Launcher and the pack for you.
+The manual steps below do the same thing by hand.
+
 ---
 
 ## One-time setup (~5 minutes)
