@@ -84,6 +84,12 @@ Desktop folder. Click **Allow**, or the game cannot start. If you clicked
 **Don't Allow**, turn Prism Launcher on in
 System Settings > Privacy & Security > Files and Folders.
 
+If Prism Launcher is already on your computer, the setup says so before it
+installs anything. Press **Enter** to add MMS Live to your Prism as a new
+instance, or type `p` to give MMS Live its own copy of Prism in the
+`MMS Live` folder. To change your answer later, run the setup again with
+`portable` or `existing` at the end, the same way as `octane` below.
+
 On Windows with OneDrive, the folder is stored outside OneDrive so it does
 not sync gigabytes of game files. The Desktop gets a shortcut to it instead.
 

@@ -1,6 +1,0 @@
-{
-  "parent": "basicweapons:item/handheld_big_pike",
-  "textures": {
-    "layer0": "basicweapons:item/shadoline_pike_held"
-  }
-}

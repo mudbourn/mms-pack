@@ -54,13 +54,21 @@ download() {
     SERVER="$(cfg server)"
     ROOT="${MMS_INSTALL_DIR:-$HOME/Desktop/$FOLDER_NAME}"
     LAUNCHER="$ROOT/launcher"
-    DATA="$LAUNCHER/data"
-    INSTANCE_DIR="$DATA/instances/$INSTANCE_ID"
-    GAME_DIR="$INSTANCE_DIR/minecraft"
     STATE="$LAUNCHER/state"
-    mkdir -p "$STATE" "$GAME_DIR"
+    mkdir -p "$STATE"
 
-    EDITION="${1:-${MMS_EDITION:-}}"
+    EDITION="${MMS_EDITION:-}"
+    PRISM_MODE="${MMS_PRISM:-}"
+    for ARG in "$@"; do
+        case "$ARG" in
+            portable|existing)
+                PRISM_MODE="$ARG"
+                ;;
+            *)
+                EDITION="$ARG"
+                ;;
+        esac
+    done
     if [ -z "$EDITION" ] && [ -f "$STATE/edition" ]; then
         EDITION="$(cat "$STATE/edition")"
     fi
@@ -91,6 +99,54 @@ download() {
     esac
 # END Config #
 
+# Prism Choice #
+    EXISTING_APP=""
+    for CANDIDATE in "/Applications/Prism Launcher.app" "$HOME/Applications/Prism Launcher.app"; do
+        if [ -d "$CANDIDATE" ]; then
+            EXISTING_APP="$CANDIDATE"
+            break
+        fi
+    done
+    if [ -z "$EXISTING_APP" ]; then
+        EXISTING_APP="$(mdfind "kMDItemCFBundleIdentifier == 'org.prismlauncher.PrismLauncher'" 2>/dev/null | grep -v "^$LAUNCHER/" | head -n 1 || true)"
+    fi
+    EXISTING_DATA="$HOME/Library/Application Support/PrismLauncher"
+
+    if [ -z "$PRISM_MODE" ] && [ -f "$STATE/mode" ]; then
+        PRISM_MODE="$(cat "$STATE/mode")"
+    fi
+    if [ -z "$PRISM_MODE" ] && [ -n "$EXISTING_APP" ]; then
+        printf '\nPrism Launcher is already installed on this Mac:\n  %s\n' "$EXISTING_APP"
+        printf 'The %s instance will be added to it, next to your other instances.\n' "$INSTANCE_NAME"
+        printf 'Press Enter to do that, or type p and press Enter to get a separate portable\n'
+        printf 'Prism Launcher inside the %s folder instead. ' "$FOLDER_NAME"
+        ANSWER=""
+        { read -r ANSWER < /dev/tty; } 2>/dev/null || true
+        case "$ANSWER" in
+            [pP]*)
+                PRISM_MODE=portable
+                ;;
+            *)
+                PRISM_MODE=existing
+                ;;
+        esac
+    fi
+    if [ "$PRISM_MODE" = existing ] && [ -z "$EXISTING_APP" ]; then
+        PRISM_MODE=portable
+    fi
+    PRISM_MODE="${PRISM_MODE:-portable}"
+    printf '%s' "$PRISM_MODE" > "$STATE/mode"
+
+    if [ "$PRISM_MODE" = existing ]; then
+        DATA="$EXISTING_DATA"
+    else
+        DATA="$LAUNCHER/data"
+    fi
+    INSTANCE_DIR="$DATA/instances/$INSTANCE_ID"
+    GAME_DIR="$INSTANCE_DIR/minecraft"
+    mkdir -p "$GAME_DIR"
+# END Prism Choice #
+
 # Java #
     say "Checking Java $(cfg java.feature) (Temurin)"
     JAVA_API="https://api.adoptium.net/v3/assets/latest/$(cfg java.feature)/hotspot?os=mac&architecture=$ARCH&image_type=$(cfg java.imageType)&vendor=$(cfg java.vendor)"
@@ -110,35 +166,39 @@ download() {
 # END Java #
 
 # Prism #
-    say "Checking Prism Launcher"
-    PRISM_REPO="$(cfg prism.repo)"
-    curl -fsSL "https://api.github.com/repos/$PRISM_REPO/releases/latest" -o "$WORK/prism.json" || fail "could not reach GitHub"
-    PRISM_TAG="$(plutil -extract tag_name raw -o - "$WORK/prism.json")"
-    PRISM_PATTERN="$(cfg prism.assetMac)"
-    PRISM_LINK=""
-    i=0
-    while NAME="$(plutil -extract "assets.$i.name" raw -o - "$WORK/prism.json" 2>/dev/null)"; do
-        if printf '%s' "$NAME" | grep -Eq "$PRISM_PATTERN"; then
-            PRISM_LINK="$(plutil -extract "assets.$i.browser_download_url" raw -o - "$WORK/prism.json")"
-            break
+    if [ "$PRISM_MODE" = existing ]; then
+        say "Using your Prism Launcher at $EXISTING_APP"
+        PRISM_APP="$EXISTING_APP"
+    else
+        say "Checking Prism Launcher"
+        PRISM_REPO="$(cfg prism.repo)"
+        curl -fsSL "https://api.github.com/repos/$PRISM_REPO/releases/latest" -o "$WORK/prism.json" || fail "could not reach GitHub"
+        PRISM_TAG="$(plutil -extract tag_name raw -o - "$WORK/prism.json")"
+        PRISM_PATTERN="$(cfg prism.assetMac)"
+        PRISM_LINK=""
+        i=0
+        while NAME="$(plutil -extract "assets.$i.name" raw -o - "$WORK/prism.json" 2>/dev/null)"; do
+            if printf '%s' "$NAME" | grep -Eq "$PRISM_PATTERN"; then
+                PRISM_LINK="$(plutil -extract "assets.$i.browser_download_url" raw -o - "$WORK/prism.json")"
+                break
+            fi
+            i=$((i + 1))
+        done
+        [ -n "$PRISM_LINK" ] || fail "no Prism download matches $PRISM_PATTERN"
+        if [ "$(cat "$STATE/prism" 2>/dev/null)" != "$PRISM_TAG" ] || [ ! -d "$LAUNCHER/prism" ]; then
+            say "Installing Prism Launcher $PRISM_TAG"
+            download "$PRISM_LINK" "$WORK/prism.zip"
+            rm -rf "$LAUNCHER/prism"
+            mkdir -p "$LAUNCHER/prism"
+            ditto -x -k "$WORK/prism.zip" "$LAUNCHER/prism"
+            xattr -dr com.apple.quarantine "$LAUNCHER/prism" 2>/dev/null || true
+            printf '%s' "$PRISM_TAG" > "$STATE/prism"
         fi
-        i=$((i + 1))
-    done
-    [ -n "$PRISM_LINK" ] || fail "no Prism download matches $PRISM_PATTERN"
-    if [ "$(cat "$STATE/prism" 2>/dev/null)" != "$PRISM_TAG" ] || [ ! -d "$LAUNCHER/prism" ]; then
-        say "Installing Prism Launcher $PRISM_TAG"
-        download "$PRISM_LINK" "$WORK/prism.zip"
-        rm -rf "$LAUNCHER/prism"
-        mkdir -p "$LAUNCHER/prism"
-        ditto -x -k "$WORK/prism.zip" "$LAUNCHER/prism"
-        xattr -dr com.apple.quarantine "$LAUNCHER/prism" 2>/dev/null || true
-        printf '%s' "$PRISM_TAG" > "$STATE/prism"
-    fi
-    PRISM_APP="$(find "$LAUNCHER/prism" -maxdepth 2 -name '*.app' -type d | head -n 1)"
-    [ -d "$PRISM_APP" ] || fail "Prism Launcher was not found after install"
+        PRISM_APP="$(find "$LAUNCHER/prism" -maxdepth 2 -name '*.app' -type d | head -n 1)"
+        [ -d "$PRISM_APP" ] || fail "Prism Launcher was not found after install"
 
-    if [ ! -f "$DATA/prismlauncher.cfg" ]; then
-        cat > "$DATA/prismlauncher.cfg" <<EOF
+        if [ ! -f "$DATA/prismlauncher.cfg" ]; then
+            cat > "$DATA/prismlauncher.cfg" <<EOF
 [General]
 Language=en_US
 IgnoreJavaWizard=true
@@ -146,6 +206,7 @@ AutomaticJavaDownload=false
 AutomaticJavaSwitch=false
 JavaPath=$JAVA_BIN
 EOF
+        fi
     fi
 # END Prism #
 
@@ -186,7 +247,7 @@ MaxMemAlloc=$(cfg memory.maxMb)
 OverrideJavaArgs=true
 JvmArgs="$(cfg jvmArgs)"
 OverrideCommands=true
-PreLaunchCommand=\\"\$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar $PACK_URL
+PreLaunchCommand=\\"\$INST_JAVA\\" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update $PACK_URL
 EOF
     INSTANCE_CFG="$INSTANCE_DIR/instance.cfg"
     [ -f "$INSTANCE_CFG" ] || printf '[General]\n' > "$INSTANCE_CFG"
@@ -213,6 +274,9 @@ EOF
     mv "$WORK/instance.cfg" "$INSTANCE_CFG"
 
     curl -fsSL "$(cfg packwizBootstrapUrl)" -o "$GAME_DIR/packwiz-installer-bootstrap.jar" || fail "could not download packwiz-installer-bootstrap"
+    # --bootstrap-no-update skips the GitHub check each launch, so the installer jar must be on disk.
+    INSTALLER_URL="$(cfg packwizInstallerUrl 2>/dev/null)" || INSTALLER_URL=https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar
+    curl -fsSL "$INSTALLER_URL" -o "$GAME_DIR/packwiz-installer.jar" || fail "could not download packwiz-installer"
 # END Instance #
 
 # Shortcuts #
@@ -259,7 +323,8 @@ EOF
     make_app "Open Launcher" open "--show \"$INSTANCE_ID\""
 # END Shortcuts #
 
-say "Done. Everything lives in: $ROOT"
+say "Done. Shortcuts are in: $ROOT"
+say "The $INSTANCE_NAME instance is in: $INSTANCE_DIR"
 say "Launching $INSTANCE_NAME. Sign in with your Microsoft account if Prism asks."
 printf '\n\033[1mIf macOS asks whether Prism Launcher may access files or your Desktop folder, click Allow.\033[0m\n'
 printf 'Without it the game cannot start. If you clicked Don'"'"'t Allow, turn Prism Launcher on in\n'

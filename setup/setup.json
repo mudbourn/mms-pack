@@ -25,9 +25,10 @@
     "assetWindowsArm64": "^PrismLauncher-Windows-MSVC-arm64-Portable-[0-9.]+\\.zip$"
   },
   "packwizBootstrapUrl": "https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar",
+  "packwizInstallerUrl": "https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar",
   "memory": {
     "minMb": 2048,
-    "maxMb": 4096
+    "maxMb": 6144
   },
   "jvmArgs": "-XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=37 -XX:G1NewSizePercent=23 -XX:G1MaxNewSizePercent=50 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=20 -XX:G1RSetUpdatingPauseTimePercent=0 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:G1SATBBufferEnqueueingThresholdPercent=30 -XX:G1ConcMarkStepDurationMillis=5 -XX:+UseStringDeduplication -XX:+PerfDisableSharedMem -XX:+DisableExplicitGC -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=heapdumps",
   "links": [

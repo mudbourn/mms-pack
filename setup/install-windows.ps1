@@ -1,5 +1,6 @@
 param(
-    [string]$Edition = $env:MMS_EDITION
+    [string]$Edition = $env:MMS_EDITION,
+    [string]$PrismMode = $env:MMS_PRISM
 )
 
 $ErrorActionPreference = 'Stop'
@@ -58,12 +59,13 @@ try {
             Join-Path $Desktop $Cfg.folderName
         }
         $Launcher = Join-Path $Root 'launcher'
-        $Data = Join-Path $Launcher 'data'
-        $InstanceDir = Join-Path $Data "instances\$($Cfg.instance.id)"
-        $GameDir = Join-Path $InstanceDir 'minecraft'
         $State = Join-Path $Launcher 'state'
-        New-Item -ItemType Directory -Force -Path $State, $GameDir | Out-Null
+        New-Item -ItemType Directory -Force -Path $State | Out-Null
 
+        if ($Edition -in @('portable', 'existing')) {
+            $PrismMode = $Edition
+            $Edition = $env:MMS_EDITION
+        }
         if (-not $Edition) {
             $Edition = Read-State 'edition'
         }
@@ -90,6 +92,47 @@ try {
         $IsArm = $CpuArch -eq 'ARM64'
     # END Config #
 
+    # Prism Choice #
+        $ExistingExe = @(
+            (Join-Path $env:LOCALAPPDATA 'Programs\PrismLauncher\prismlauncher.exe'),
+            (Join-Path $env:ProgramFiles 'PrismLauncher\prismlauncher.exe'),
+            (Join-Path $HOME 'scoop\apps\prismlauncher\current\prismlauncher.exe')
+        ) | Where-Object { Test-Path $_ } | Select-Object -First 1
+        $ExistingData = $null
+        if ($ExistingExe) {
+            $ExeDir = Split-Path $ExistingExe
+            $ExistingData = if (Test-Path (Join-Path $ExeDir 'portable.txt')) { $ExeDir } else { Join-Path $env:APPDATA 'PrismLauncher' }
+        }
+
+        if (-not $PrismMode) {
+            $PrismMode = Read-State 'mode'
+        }
+        if (-not $PrismMode -and $ExistingExe) {
+            Write-Host ""
+            Write-Host "Prism Launcher is already installed: $ExistingExe"
+            Write-Host "MMS Live will be added there as a new instance, next to your other instances."
+            Write-Host "To keep it separate, type p for its own copy of Prism in the $($Cfg.folderName) folder."
+            try {
+                $Answer = Read-Host 'Press Enter to use your Prism, or type p for a separate copy'
+            } catch {
+                $Answer = ''
+            }
+            $PrismMode = if ($Answer -match '^[pP]') { 'portable' } else { 'existing' }
+        }
+        if ($PrismMode -eq 'existing' -and -not $ExistingExe) {
+            $PrismMode = 'portable'
+        }
+        if ($PrismMode -ne 'existing') {
+            $PrismMode = 'portable'
+        }
+        Write-State 'mode' $PrismMode
+
+        $Data = if ($PrismMode -eq 'existing') { $ExistingData } else { Join-Path $Launcher 'data' }
+        $InstanceDir = Join-Path $Data "instances\$($Cfg.instance.id)"
+        $GameDir = Join-Path $InstanceDir 'minecraft'
+        New-Item -ItemType Directory -Force -Path $GameDir | Out-Null
+    # END Prism Choice #
+
     # Java #
         Say "Checking Java $($Cfg.java.feature) (Temurin)"
         $JavaArch = if ($IsArm) { 'aarch64' } else { 'x64' }
@@ -114,39 +157,45 @@ try {
     # END Java #
 
     # Prism #
-        Say 'Checking Prism Launcher'
-        $Release = Invoke-RestMethod -UseBasicParsing -Uri "https://api.github.com/repos/$($Cfg.prism.repo)/releases/latest"
-        $Pattern = if ($IsArm) { $Cfg.prism.assetWindowsArm64 } else { $Cfg.prism.assetWindowsX64 }
-        $PrismAsset = $Release.assets | Where-Object { $_.name -match $Pattern } | Select-Object -First 1
-        if (-not $PrismAsset) {
-            throw "no Prism download matches $Pattern"
-        }
-        $PrismHome = Join-Path $Launcher 'prism'
-        if ((Read-State 'prism') -ne $Release.tag_name -or -not (Test-Path $PrismHome)) {
-            Say "Installing Prism Launcher $($Release.tag_name)"
-            $Zip = Join-Path $Work 'prism.zip'
-            Get-File $PrismAsset.browser_download_url $Zip
-            if (Test-Path $PrismHome) {
-                Remove-Item -Recurse -Force $PrismHome
+        if ($PrismMode -eq 'existing') {
+            Say "Using your Prism Launcher at $ExistingExe"
+            $PrismPath = $ExistingExe
+        } else {
+            Say 'Checking Prism Launcher'
+            $Release = Invoke-RestMethod -UseBasicParsing -Uri "https://api.github.com/repos/$($Cfg.prism.repo)/releases/latest"
+            $Pattern = if ($IsArm) { $Cfg.prism.assetWindowsArm64 } else { $Cfg.prism.assetWindowsX64 }
+            $PrismAsset = $Release.assets | Where-Object { $_.name -match $Pattern } | Select-Object -First 1
+            if (-not $PrismAsset) {
+                throw "no Prism download matches $Pattern"
             }
-            Expand-Archive -Path $Zip -DestinationPath $PrismHome
-            Write-State 'prism' $Release.tag_name
-        }
-        $PrismExe = Get-ChildItem -Path $PrismHome -Recurse -Filter 'prismlauncher.exe' | Select-Object -First 1
-        if (-not $PrismExe) {
-            throw 'Prism Launcher was not found after install'
-        }
+            $PrismHome = Join-Path $Launcher 'prism'
+            if ((Read-State 'prism') -ne $Release.tag_name -or -not (Test-Path $PrismHome)) {
+                Say "Installing Prism Launcher $($Release.tag_name)"
+                $Zip = Join-Path $Work 'prism.zip'
+                Get-File $PrismAsset.browser_download_url $Zip
+                if (Test-Path $PrismHome) {
+                    Remove-Item -Recurse -Force $PrismHome
+                }
+                Expand-Archive -Path $Zip -DestinationPath $PrismHome
+                Write-State 'prism' $Release.tag_name
+            }
+            $PrismExe = Get-ChildItem -Path $PrismHome -Recurse -Filter 'prismlauncher.exe' | Select-Object -First 1
+            if (-not $PrismExe) {
+                throw 'Prism Launcher was not found after install'
+            }
 
-        $GlobalCfg = Join-Path $Data 'prismlauncher.cfg'
-        if (-not (Test-Path $GlobalCfg)) {
-            Set-Content -Path $GlobalCfg -Value @(
-                '[General]',
-                'Language=en_US',
-                'IgnoreJavaWizard=true',
-                'AutomaticJavaDownload=false',
-                'AutomaticJavaSwitch=false',
-                "JavaPath=$JavaPath"
-            )
+            $GlobalCfg = Join-Path $Data 'prismlauncher.cfg'
+            if (-not (Test-Path $GlobalCfg)) {
+                Set-Content -Path $GlobalCfg -Value @(
+                    '[General]',
+                    'Language=en_US',
+                    'IgnoreJavaWizard=true',
+                    'AutomaticJavaDownload=false',
+                    'AutomaticJavaSwitch=false',
+                    "JavaPath=$JavaPath"
+                )
+            }
+            $PrismPath = $PrismExe.FullName
         }
     # END Prism #
 
@@ -185,7 +234,7 @@ try {
             OverrideJavaArgs = 'true'
             JvmArgs = '"' + $Cfg.jvmArgs + '"'
             OverrideCommands = 'true'
-            PreLaunchCommand = '\"$INST_JAVA\" -jar packwiz-installer-bootstrap.jar ' + $PackUrl
+            PreLaunchCommand = '\"$INST_JAVA\" -jar packwiz-installer-bootstrap.jar --bootstrap-no-update ' + $PackUrl
         }
         $InstanceCfg = Join-Path $InstanceDir 'instance.cfg'
         $Existing = if (Test-Path $InstanceCfg) { Get-Content $InstanceCfg } else { @('[General]') }
@@ -205,6 +254,9 @@ try {
         Set-Content -Path $InstanceCfg -Value $Out
 
         Get-File $Cfg.packwizBootstrapUrl (Join-Path $GameDir 'packwiz-installer-bootstrap.jar')
+        # --bootstrap-no-update skips the GitHub check each launch, so the installer jar must be on disk.
+        $InstallerUrl = if ($Cfg.packwizInstallerUrl) { $Cfg.packwizInstallerUrl } else { 'https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar' }
+        Get-File $InstallerUrl (Join-Path $GameDir 'packwiz-installer.jar')
     # END Instance #
 
     # Shortcuts #
@@ -222,15 +274,21 @@ try {
             }
         }
 
-        $PrismRel = $PrismExe.FullName.Substring($Root.Length).TrimStart('\')
+        if ($PrismMode -eq 'existing') {
+            $PrismArg = $PrismPath
+            $DataArg = $Data
+        } else {
+            $PrismArg = '%~dp0' + $PrismPath.Substring($Root.Length).TrimStart('\')
+            $DataArg = '%~dp0launcher\data'
+        }
         $Play = Join-Path $Root "Play $($Cfg.instance.name).cmd"
         Set-Content -Path $Play -Value @(
             '@echo off',
-            "start `"`" `"%~dp0$PrismRel`" --dir `"%~dp0launcher\data`" --launch `"$($Cfg.instance.id)`" --server `"$($Cfg.server)`""
+            "start `"`" `"$PrismArg`" --dir `"$DataArg`" --launch `"$($Cfg.instance.id)`" --server `"$($Cfg.server)`""
         )
         Set-Content -Path (Join-Path $Root 'Open Launcher.cmd') -Value @(
             '@echo off',
-            "start `"`" `"%~dp0$PrismRel`" --dir `"%~dp0launcher\data`" --show `"$($Cfg.instance.id)`""
+            "start `"`" `"$PrismArg`" --dir `"$DataArg`" --show `"$($Cfg.instance.id)`""
         )
         if ($Root -ne (Join-Path $Desktop $Cfg.folderName)) {
             $Shell = New-Object -ComObject WScript.Shell
@@ -240,7 +298,8 @@ try {
         }
     # END Shortcuts #
 
-    Say "Done. Everything lives in: $Root"
+    Say "Done. Shortcuts are in: $Root"
+    Say "The game instance is in: $InstanceDir"
     Say "Launching $($Cfg.instance.name). Sign in with your Microsoft account if Prism asks."
     Start-Process -FilePath $Play -WorkingDirectory $Root
     Write-Host ""

@@ -60,7 +60,6 @@ pack Semos Animations Lib 2.0.3
 # ── lighter mod configs ──
 # Dynamic lights stay, but only for held and worn lights at the slowest rate.
 copy lambdynlights.toml config/lambdynlights.toml
-copy lambdynlights.toml config/modpack_defaults/config/lambdynlights.toml
 # No MCEF browser download (a few hundred MB); cinema screens stay blank.
 copy mcef.properties config/mcef/mcef.properties
 

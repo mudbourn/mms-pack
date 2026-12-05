@@ -1,6 +1,0 @@
-{
-  "parent": "basicweapons:basic_glaive",
-  "attributes": {
-    "pose": "mms_weapons:pose_glaive_hanging"
-  }
-}

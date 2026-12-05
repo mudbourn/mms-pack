@@ -129,3 +129,5 @@ info:^\[DimensionLeakFix\]
 info:^\[BetterClouds\] No tasks
 info:^Bobby light store:
 info:^Minimap updated server level id
+# Harmless: structure sets the structure config does not list (orpiment, kobolds, ddd).
+^Structure sets are missing from config: \[
