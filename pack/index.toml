@@ -738,7 +738,7 @@ hash = "0b152eed5a19d41e7bd2876dbe36996a7db2000cf5e7006caae9728daba7b5b0"
 
 [[files]]
 file = "config/combat_roll/server.json5"
-hash = "6c3ec2b2926b78c73dddf0cfedaf483efb7c3fe8a093f557e560ab280a0683f4"
+hash = "ec67328afcbf18ed0482d1d7475441edd4fbe877ef6f6672d8bc906b310dd050"
 
 [[files]]
 file = "config/combatamenities.json"
@@ -3224,12 +3224,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-combat.pw.toml"
-hash = "8926d303bff4dd44d65c02cfed3b91bc3b94b5b82a28972efeec616ccb4545ab"
+hash = "9b727e963e66f55d2ddd3cad85d5c13fad638644aa382ae2991e50406d1604c8"
 metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "3129d2814cbc985c60abe4586769ae4dd07426313250de9ee6e10ba61f1e2603"
+hash = "a8e533f2be8968fb3e30cdad62e3eb619ff8da593799c0a0848888d701d7ced5"
 metafile = true
 
 [[files]]
@@ -3254,7 +3254,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "d3b0363a59e08588acc4d1852c8a866161977e5ca48d04b71126665651c50d5b"
+hash = "4d0302b145a33c200fd3ce4755cebdfa223a900ca8dbc51a5db611c07bc89a5d"
 metafile = true
 
 [[files]]
@@ -3294,7 +3294,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "88cdfc51cb30a0307cb17820205f5b2afa431f1be4fabf06b77efa3cd8ce5ff2"
+hash = "8c489b75f313eeb50905aa226f204ae191eef52a7f105b50bc0e48f7dbce7873"
 metafile = true
 
 [[files]]
