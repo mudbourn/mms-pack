@@ -1,17 +1,17 @@
 version:4671
-biomeBlendRadius:2
+biomeBlendRadius:0
 cutoutLeaves:true
 entityDistanceScaling:1.0
-entityShadows:true
+entityShadows:false
 graphicsPreset:"custom"
 prioritizeChunkUpdates:0
 textureFiltering:0
-mipmapLevels:4
-particles:0
+mipmapLevels:0
+particles:2
 renderClouds:"fast"
 cloudRange:32
 renderDistance:8
-simulationDistance:8
+simulationDistance:6
 weatherRadius:10
 advancedItemTooltips:true
 darkMojangStudiosBackground:true
@@ -19,7 +19,7 @@ guiScale:3
 joinedFirstServer:true
 onboardAccessibility:true
 operatorItemsTab:true
-resourcePacks:["vanilla","controlify:legacy_console","file/Mod Menu Helper.zip","file/Chat Reporting Helper.zip","continuity:glass_pane_culling_fix","file/Better-Leaves-9.5.zip","chloride:solid_chests","chloride:solid_beds","file/toheee1234\u0027s Better Combat Animations.zip"]
+resourcePacks:["vanilla","controlify:legacy_console","file/Mod Menu Helper.zip","file/Chat Reporting Helper.zip","continuity:glass_pane_culling_fix","chloride:solid_chests","chloride:solid_beds"]
 incompatibleResourcePacks:[]
 skipMultiplayerWarning:true
 telemetryOptInExtra:false
