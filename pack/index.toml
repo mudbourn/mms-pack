@@ -3239,7 +3239,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-jobs.pw.toml"
-hash = "0c8978fc131a07d5934d7bb816f26ef7a1e4da5f24e5933b45bf39762d2019c0"
+hash = "6b13abf03bdbe828345d2362c506f469c219d529662591812318b32e87cbfe00"
 metafile = true
 
 [[files]]
@@ -3254,7 +3254,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "7af77c9d53e37016b325315c521e55cd5de1fc9bd52d3b3be9e63cba1ce2ba7d"
+hash = "5539fa40d6c3db02a60e813125fb4c9788e784c985ed5ef40e9cb6f0a433f53d"
 metafile = true
 
 [[files]]
@@ -3294,7 +3294,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "af73bfc94f588d28d7b3d80778b9ecfc7b89d4d7c625f434191a5aa229475d12"
+hash = "b502d24176282a3a4e4694050d634065da64f19c28b89e37107845511c541cc8"
 metafile = true
 
 [[files]]

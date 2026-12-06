@@ -1,15 +1,15 @@
 name = "mms-weapons"
-filename = "mms-weapons-1.2.5.jar"
+filename = "mms-weapons-1.2.6.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-weapons/releases/download/v1.2.5/mms-weapons-1.2.5.jar"
+url = "https://github.com/mudbourn/mms-weapons/releases/download/v1.2.6/mms-weapons-1.2.6.jar"
 hash-format = "sha256"
-hash = "f11de382b3744acff503bd194ff333385681357adc355f99f15cd3510c9a485c"
+hash = "f987c8027935bfb1c523eacbc0a0ce8af752397fa23e27aa684ee1e9c0f5af33"
 
 [update]
 [update.github]
 branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-weapons"
-tag = "v1.2.5"
+tag = "v1.2.6"
