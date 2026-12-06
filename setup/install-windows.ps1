@@ -110,7 +110,9 @@ try {
         if (-not $PrismMode -and $ExistingExe) {
             Write-Host ""
             Write-Host "Prism Launcher is already installed: $ExistingExe"
+            Write-Host "Answer y to keep your Microsoft sign-in: you will not have to log in again."
             Write-Host "Answer n to get a separate portable Prism Launcher in the $($Cfg.folderName) folder instead."
+            Write-Host "That copy has no accounts yet, so you will sign in to Microsoft again."
             try {
                 $Answer = Read-Host 'Add MMS Live to your existing Prism Launcher? (y/n)'
             } catch {

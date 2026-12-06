@@ -6,16 +6,55 @@ This repo is a [packwiz](https://packwiz.infra.link/) pack, which means once
 your launcher is pointed at it, **you get every update automatically just by launching the game**.
 No re-downloading, no re-importing, no reinstalling for a single config change.
 
-To make that work you need a **packwiz-aware launcher**. We use **[Prism Launcher](https://prismlauncher.org/)**
-(free, open-source). ATLauncher and the CurseForge/Modrinth apps do **not** auto-update packwiz packs.
-Please switch to Prism.
+## Pick how you want to set up
 
-**New players:** use the [one-step setup](setup/README.md). It installs Java, Prism Launcher and the pack for you.
-The manual steps below do the same thing by hand.
+There are two ways to get the same result. Both use
+**[Prism Launcher](https://prismlauncher.org/)** (free, open-source), because ATLauncher and the
+CurseForge/Modrinth apps do **not** auto-update packwiz packs.
+
+| | [Quick setup](#quick-setup-one-command) | [Manual setup](#manual-setup-do-it-yourself) |
+| --- | --- | --- |
+| **For** | Getting in fast without fiddling | Seeing and controlling every step |
+| **You do** | Paste one command, answer one question | Install Prism, create the instance, set it up by hand |
+| **Time** | About 5 minutes, mostly waiting | About 5 to 10 minutes of clicking |
+| **Installs** | Java, Prism Launcher, the pack, Desktop shortcuts | Whatever you choose |
 
 ---
 
-## One-time setup (~5 minutes)
+## Quick setup (one command)
+
+Paste one line into a terminal and wait. It installs Java and Prism Launcher, creates the
+`MMS Live` instance with the right memory and Java settings, adds an `MMS Live` folder to your
+Desktop and starts the game on the server. **Don't close the window until it says "Done!".**
+
+**Windows:** press the **Windows key**, type **PowerShell**, press **Enter**, then right-click
+in the window to paste this and press **Enter**:
+
+```powershell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/install-windows.ps1)))
+```
+
+**Mac:** press **Cmd+Space**, type **Terminal**, press **Enter**, then paste this with **Cmd+V**
+and press **Enter**:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/install-mac.sh | bash
+```
+
+It asks **"Is your computer older or slower? (y/n)"**. Answer `y` for the lighter Octane version.
+When the game first opens, sign in with your Microsoft account in Prism. After that, double-click
+**Play MMS Live** in the Desktop folder to play.
+
+Want to read the scripts before you run them? They are
+[`setup/install-windows.ps1`](setup/install-windows.ps1) and [`setup/install-mac.sh`](setup/install-mac.sh).
+The [setup guide](setup/README.md) has screenshots of every step, the Desktop folder's shortcuts,
+how to switch between Standard and Octane, and what to do if it fails.
+
+---
+
+## Manual setup (do it yourself)
+
+Every step by hand, so you can see and choose everything that goes on your PC.
 
 ### 1. Install Prism Launcher
 Download from **https://prismlauncher.org/download/** and sign in with your Microsoft account
@@ -25,7 +64,7 @@ Download from **https://prismlauncher.org/download/** and sign in with your Micr
 ### 2. Create the instance
 - Click **Add Instance**.
 - Name it `MMS Live`.
-- Choose **Minecraft 1.21.11**.
+- Choose **Minecraft 26.3**.
 - Click **Fabric** and select loader version **0.20.1**.
 - Create the instance. **Don't add any mods by hand yet**, the pack installs them for you.
 ![alt text](https://save.mudbourn.info/s/mgFTSBj6qxxxKJM/download "Graph")
@@ -40,7 +79,7 @@ Download from **https://prismlauncher.org/download/** and sign in with your Micr
 
 ### 4. Turn on auto-update
 - Right-click the instance -> **Edit** -> **Settings** -> **Custom commands**.
-- Tick **Ovweeide Global Settings**.
+- Tick **Override Global Settings**.
 - In the **Pre-launch command** box, paste **exactly one** of these:
 
   **Standard** (most PCs, full visuals):
@@ -58,13 +97,13 @@ Download from **https://prismlauncher.org/download/** and sign in with your Micr
 - Close.
 ![alt text](https://save.mudbourn.info/s/YDNAdrSyDrALRiz/download "Graph")
 
-## **ALL users:** 
-> right-click the instance -> **Edit** -> **Settings** -> **Java**. Tick **Memory** and set
+#### Memory and Java arguments
+> Right-click the instance -> **Edit** -> **Settings** -> **Java**. Tick **Memory** and set
 > **Minimum** and **Maximum** to a **comfortably low number**. 
 > I've tested with a maximum of both **4096** and **2048** on separate occasions and both work well.
 > Tick **Java Arguments** and paste:
 > ```
-> -XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=37 -XX:G1NewSizePercent=23 -XX:G1MaxNewSizePercent=50 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=20 -XX:G1RSetUpdatingPauseTimePercent=0 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:G1SATBBufferEnqueueingThresholdPercent=30 -XX:G1ConcMarkStepDurationMillis=5 -XX:+UseStringDeduplication -XX:+PerfDisableSharedMem -XX:+DisableExplicitGC -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=heapdumps
+> -XX:+UseG1GC -XX:+UnlockExperimentalVMOptions -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=37 -XX:G1NewSizePercent=23 -XX:G1MaxNewSizePercent=50 -XX:G1HeapRegionSize=16M -XX:G1ReservePercent=20 -XX:G1MixedGCCountTarget=3 -XX:InitiatingHeapOccupancyPercent=20 -XX:G1RSetUpdatingPauseTimePercent=0 -XX:SurvivorRatio=32 -XX:MaxTenuringThreshold=1 -XX:G1SATBBufferEnqueueingThresholdPercent=30 -XX:G1ConcMarkStepDurationMillis=5 -XX:+UseStringDeduplication -XX:+PerfDisableSharedMem -XX:+DisableExplicitGC -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=heapdumps -Dlog4j.configurationFile=config/log4j2.xml
 > ```
 >
 > **Adding shaders or Distant Horizons?** Neither ships with the pack, but both work with it.
@@ -86,22 +125,11 @@ then the game starts. First launch pulls the whole pack (a few minutes); after t
 
 ## Troubleshooting
 
-| Problem |
+For the quick setup, see [Something went wrong](setup/README.md#something-went-wrong) in the setup guide.
+For the manual setup:
 
-
-"Cannot find packwiz-installer-bootstrap.jar"
-
-Prelaunch window closes instantly / mods missing
-
-A mod update broke something
-
-
-
-| Fix |
-
-
-The jar must be inside `minecraft/`, not the instance root. Re-check step 3.
-
-Confirm the pre-launch box is the **exact** line above, quotes included.
-
-Tell an admin the mod + symptom; the pack is rolled forward centrally, then just relaunch.
+| Problem | Fix |
+| --- | --- |
+| "Cannot find packwiz-installer-bootstrap.jar" | The jar must be inside `minecraft/`, not the instance root. Re-check step 3. |
+| Prelaunch window closes instantly / mods missing | Confirm the pre-launch box is the **exact** line above, quotes included. |
+| A mod update broke something | Tell an admin the mod + symptom; the pack is rolled forward centrally, then just relaunch. |

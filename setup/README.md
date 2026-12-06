@@ -85,9 +85,10 @@ Desktop folder. Click **Allow**, or the game cannot start. If you clicked
 System Settings > Privacy & Security > Files and Folders.
 
 If Prism Launcher is already on your computer, the setup says so before it
-installs anything. Press **Enter** to add MMS Live to your Prism as a new
-instance, or type `p` to give MMS Live its own copy of Prism in the
-`MMS Live` folder. To change your answer later, run the setup again with
+installs anything. Type `y` to add MMS Live to your Prism as a new
+instance. You stay signed in, so you won't log in to Microsoft again. Type
+`n` to give MMS Live its own copy of Prism in the `MMS Live` folder, which
+asks you to sign in once. To change your answer later, run the setup again with
 `portable` or `existing` at the end, the same way as `octane` below.
 
 On Windows with OneDrive, the folder is stored outside OneDrive so it does

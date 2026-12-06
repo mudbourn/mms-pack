@@ -117,7 +117,9 @@ download() {
     fi
     if [ -z "$PRISM_MODE" ] && [ -n "$EXISTING_APP" ]; then
         printf '\nPrism Launcher is already installed on this Mac:\n  %s\n' "$EXISTING_APP"
+        printf 'Answer y to keep your Microsoft sign-in: you will not have to log in again.\n'
         printf 'Answer n to get a separate portable Prism Launcher in the %s folder instead.\n' "$FOLDER_NAME"
+        printf 'That copy has no accounts yet, so you will sign in to Microsoft again.\n'
         printf 'Add the %s instance to your existing Prism Launcher? (y/n) ' "$INSTANCE_NAME"
         ANSWER=""
         { read -r ANSWER < /dev/tty; } 2>/dev/null || true
