@@ -405,6 +405,8 @@ if [ -d "$SERVER_MODS" ]; then
     # --prune (mms-deploy --p) applies here only; the Testing sync above never
     # prunes, for the quarantine reason given below.
     python3 ./scripts/mms-server-sync.py "$SERVER_MODS" $DRYFLAG $PRUNEFLAG || PROD_RC=$?
+    echo "── config sync (Server Prod / MMSLive01) ──"
+    python3 ./scripts/mms-config-sync.py "$(dirname "$SERVER_MODS")" . $DRYFLAG || PROD_RC=$?
 fi
 
 echo "── server sync (Server Testing / MMSTesting01) ──"
