@@ -3229,7 +3229,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "57128c52896d92331f8278e15363dac43f2be6d1ac774b0a088ce97ae5662c6b"
+hash = "7bfd5048f168151ff2ed512493c60d19dfb784fb77c9db4edf0472ca1183ea24"
 metafile = true
 
 [[files]]
@@ -3279,7 +3279,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-tweaks.pw.toml"
-hash = "1c7950f5e3f225ab40bbaf00e656793da848ce79750d51f00f155605c8b19df9"
+hash = "baf7c0e5720bb9d274743e69a7e0bfe963e26a133bb8b45cd2b536d376f5e22a"
 metafile = true
 
 [[files]]
