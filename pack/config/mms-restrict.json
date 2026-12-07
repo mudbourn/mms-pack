@@ -386,6 +386,49 @@
                 "hide"
             ],
             "reason": "Fantasy Armor is vanity only, given by mms-vanity kits"
+        },
+        {
+            "name": "rusticdelight-seed-bags",
+            "match": [
+                "rusticdelight:bell_pepper_seeds_bag",
+                "rusticdelight:dark_bell_pepper_seeds_bag",
+                "rusticdelight:pale_bell_pepper_seeds_bag",
+                "rusticdelight:cotton_seeds_bag",
+                "rusticdelight:coffee_beans_bag",
+                "rusticdelight:roasted_coffee_beans_bag"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "Rustic Delight seed bag blocks are replaced by the compat seed bags",
+            "refunds": {
+                "rusticdelight:bell_pepper_seeds_bag": {
+                    "item": "rusticdelight:bell_pepper_seeds",
+                    "count": 9
+                },
+                "rusticdelight:dark_bell_pepper_seeds_bag": {
+                    "item": "rusticdelight:dark_bell_pepper_seeds",
+                    "count": 9
+                },
+                "rusticdelight:pale_bell_pepper_seeds_bag": {
+                    "item": "rusticdelight:pale_bell_pepper_seeds",
+                    "count": 9
+                },
+                "rusticdelight:cotton_seeds_bag": {
+                    "item": "rusticdelight:cotton_seeds",
+                    "count": 9
+                },
+                "rusticdelight:coffee_beans_bag": {
+                    "item": "rusticdelight:coffee_beans",
+                    "count": 9
+                },
+                "rusticdelight:roasted_coffee_beans_bag": {
+                    "item": "rusticdelight:roasted_coffee_beans",
+                    "count": 9
+                }
+            }
         }
     ]
 }
