@@ -20,7 +20,7 @@ FriendlyByteBuf: modernfix, owo, packetfixer
 # Since the 26.3 move nine pack mods touch the byte-buf class. All are
 # side="both". The newcomers add helper reads and writes or raise size limits;
 # none changes how an existing packet is laid out. Reviewed 2026-11-30.
-FriendlyByteBuf: adventure-platform-fabric, badpackets, carpet, creativecore, essential_commands, lithium, modernfix, owo, packetfixer
+FriendlyByteBuf: adventure-platform-fabric, badpackets, carpet, creativecore, lithium, modernfix, owo, packetfixer
 
 # All three only raise the NBT size limit; the bytes on the wire are unchanged.
 # Reviewed 2026-11-30.
@@ -28,8 +28,3 @@ NbtAccounter: modernfix, ohthetreesyoullgrow, packetfixer
 
 # A server-only mod whose network mixins still write vanilla-format packets.
 # Format: server-only: <mod id>, <mod id>, ...
-#
-# essential_commands rewrites the tab-list name in the player info packet with
-# vanilla's writeUtf, so clients without it read the same layout. Reviewed
-# 2026-11-30.
-server-only: essential_commands

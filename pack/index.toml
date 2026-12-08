@@ -1537,10 +1537,6 @@ file = "config/DistantHorizons.toml"
 hash = "d2c62a6a45cf3d964606a945b9f634a92cd634cba8f21ccdb2a4437492f21859"
 
 [[files]]
-file = "config/EssentialCommands.properties"
-hash = "76e53c3687faabe65e1d7f3d5671eaf657e8a13894841294bb2875c7bdcd69e7"
-
-[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -3033,10 +3029,6 @@ file = "config/debugify.json"
 hash = "0f225ab8423940db883938663ef73097674164e1f41aefc79b0179df0893d554"
 
 [[files]]
-file = "config/disablemod.json"
-hash = "44a611625b86d55c75b22a6fe3b4feef3dae6a6b085dbeb50a05ee3a53ac89f8"
-
-[[files]]
 file = "config/displaydelight.toml"
 hash = "1bf6a6d85b5d777682f275cfedaf5d78623b51f4e44f6d6a9f731eff95842b89"
 
@@ -3273,10 +3265,6 @@ file = "config/guardvillagers.json"
 hash = "ac52c006fd20536a658ec69a0aa52348973520e4df1da4d3fb0cdf44e31a0215"
 
 [[files]]
-file = "config/hwr.json5"
-hash = "2e11f1b6cad4e55219a666cc03ab58f9b3afd56f8ab39af5d6b7d32abde0f9b6"
-
-[[files]]
 file = "config/immediatelyfast.json"
 hash = "351554b5d847acfb0dcdd05a93b5b93f27035178bcbde4d5193b4dc5a5a2f11b"
 
@@ -3323,10 +3311,6 @@ hash = "043b5aadf7537636bc062d62563d9d4b1d9bd9d266d4bf8fecba8c29269a40aa"
 [[files]]
 file = "config/iteminteractions-server.toml"
 hash = "f1742e6542a9d7c4397fba8cbc6cc73cebb08ed3bef25ccf8ec2be887cd941df"
-
-[[files]]
-file = "config/itemrestrictions/item-restrictions-common.yaml"
-hash = "1b8cb9fd27c25e2027e974d7ca04159cfb9619e858a8985ec55abc78fabf95a6"
 
 [[files]]
 file = "config/ixeris.toml"
@@ -4887,11 +4871,6 @@ hash = "40494e28c2b51a69cf9e12a8bb714a6094c781c5b4663e4acc01fc67e7e1c872"
 metafile = true
 
 [[files]]
-file = "mods/disable-items.pw.toml"
-hash = "a5d39f2607a1949bac5fd4c20a61c90c4d32d58797eb167197fbc1e1a3e874e7"
-metafile = true
-
-[[files]]
 file = "mods/disconnect-packet-fix.pw.toml"
 hash = "f1a1e375f2201e41dc4e9b88c5c2a6136fcf0177412b860f63bf4750f70decef"
 metafile = true
@@ -4949,11 +4928,6 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "de2e449e1257069f5b9570c66c52e30767b498c5722971a9f75a057794114d03"
-metafile = true
-
-[[files]]
-file = "mods/essential-commands.pw.toml"
-hash = "4e014b9ce702025777a0e980d3936c2933b1489e5df4379020e5fc71b364387f"
 metafile = true
 
 [[files]]
@@ -5117,11 +5091,6 @@ hash = "b5327c626db4817df8be112937731aa03216dce69cce5240ff4ea16caebd4fdb"
 metafile = true
 
 [[files]]
-file = "mods/helpful-commands.pw.toml"
-hash = "7101e33f3eaca62360fb29370788f5de691e76625eff50e180daa5ad7b8c200c"
-metafile = true
-
-[[files]]
 file = "mods/hurl.pw.toml"
 hash = "ccf977be3b4603ae7cf4afab5f618fb3244847f2dabb715ce08962fc3757b842"
 metafile = true
@@ -5147,18 +5116,8 @@ hash = "6523682529b36bb50b933badac32378f66fe7d1582e71c006377d43f8daec486"
 metafile = true
 
 [[files]]
-file = "mods/invview.pw.toml"
-hash = "172b4657f13d1cbd46918bc7d9bcaa2fb10fd093c218b0e7c99c0ce9b0bd4ef3"
-metafile = true
-
-[[files]]
 file = "mods/it-takes-a-pillage-continuation.pw.toml"
 hash = "d2650bba71337c95fbbfd485e173b9be75f6728b421165a093f76c4431288105"
-metafile = true
-
-[[files]]
-file = "mods/item-restrictions.pw.toml"
-hash = "83da859add06f37f3df5d56c31689a33e9e66c931f1a7eddded278042f9b290a"
 metafile = true
 
 [[files]]
@@ -5898,11 +5857,6 @@ metafile = true
 [[files]]
 file = "mods/waddles.pw.toml"
 hash = "f0eb610bd3f6d8d119e7870e930a59a246f28f83341bf79bd1c553c8fd60bf8e"
-metafile = true
-
-[[files]]
-file = "mods/water-resistance-potion.pw.toml"
-hash = "89499463c26b680f17d1458e15ba7c716203885a6035e96edf4ad48d8b8d434d"
 metafile = true
 
 [[files]]
