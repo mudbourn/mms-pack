@@ -3219,7 +3219,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-arsenal.pw.toml"
-hash = "0ae686cbf77b5093ac8304a8d48dcdd8fceea81cef09ad15e326f1fe6e11c2ef"
+hash = "e31eefd79933bc8f8e8db8abac59b9e695c0440808cf4cccec7c86b6052d31fe"
 metafile = true
 
 [[files]]
@@ -3249,7 +3249,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "57bfd0ee98329f169dd94ddd6d7725f05e37d6b166e9d2a28502211c3bbb783e"
+hash = "ebb670aff1cda9b084d5c48f93bfe46017637d2263e930d5daac22cc5182899b"
 metafile = true
 
 [[files]]
@@ -3264,7 +3264,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-render-common.pw.toml"
-hash = "18600512052b231df0a202a423279f48919001edfdfefbe4b664143846b4face"
+hash = "6c457c8ab7fb679377625a2d59be802726f25c1d451390698548aef0bdd627ce"
 metafile = true
 
 [[files]]
@@ -3284,7 +3284,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-uproot.pw.toml"
-hash = "cc5296f9e531e397f06cfd960f52e34211897d528783a0a3cd525193489ddf2a"
+hash = "6015a6bd9500f4685adda141c40c6f3caef12686b76712baba444bce3d160fb4"
 metafile = true
 
 [[files]]
