@@ -5156,6 +5156,11 @@ hash = "926ebbe4c053fdd03ed7e350e59a1048db30c0bb65c140aae83a2a93e90dff81"
 metafile = true
 
 [[files]]
+file = "mods/krypton.pw.toml"
+hash = "d2270d83f52a100881039af3773e996e130f443d16686b1813d24c7d05df26f2"
+metafile = true
+
+[[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "1bcd8fa2d0c2c3390361736420236c2a5331002ae36bb5cba5a062b8708b5ee9"
 metafile = true
