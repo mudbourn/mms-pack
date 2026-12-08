@@ -47,8 +47,7 @@ When the game first opens, sign in with your Microsoft account in Prism. After t
 
 Want to read the scripts before you run them? They are
 [`setup/install-windows.ps1`](setup/install-windows.ps1) and [`setup/install-mac.sh`](setup/install-mac.sh).
-The [setup guide](setup/README.md) has screenshots of every step, the Desktop folder's shortcuts,
-how to switch between Standard and Octane, and what to do if it fails.
+The [setup guide](setup/README.md) covers the Desktop folder's shortcuts, how to switch between Standard and Octane, and what to do if it fails.
 
 ---
 

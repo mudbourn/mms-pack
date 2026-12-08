@@ -12,8 +12,6 @@ anything first.
 1. Press the **Windows key**, type **PowerShell** and press **Enter**. A blue
    or black window opens.
 
-   ![PowerShell window](images/windows-1-powershell-open.png)
-
 2. Copy this line:
 
    ```powershell
@@ -23,23 +21,15 @@ anything first.
 3. **Right-click** inside the PowerShell window to paste it, then press
    **Enter**. Ctrl+V might not work there, but right-click does.
 
-   ![Line pasted into PowerShell](images/windows-2-pasted.png)
-
 4. It asks **"Is your computer older or slower? (y/n)"**. Type `y` and press
    Enter if your PC struggles with games. Otherwise type `n`.
 
-   ![The older or slower question](images/windows-3-question.png)
-
 5. Wait until you see **"Done! You can close this window."**
-
-   ![Finished setup in PowerShell](images/windows-4-done.png)
 
 ## Mac
 
 1. Press **Cmd+Space**, type **Terminal** and press **Enter**. A white or
    black window opens.
-
-   ![Terminal window](images/mac-1-terminal-open.png)
 
 2. Copy this line:
 
@@ -49,14 +39,10 @@ anything first.
 
 3. Click inside Terminal, press **Cmd+V** to paste, then press **Enter**.
 
-   ![Line pasted into Terminal](images/mac-2-pasted.png)
-
 4. It asks **"Is your computer older or slower? (y/n)"**. Type `y` and press
    Enter if your Mac struggles with games. Otherwise type `n`.
 
 5. Wait until you see **"Done! You can close this window."**
-
-   ![Finished setup in Terminal](images/mac-3-done.png)
 
 ## The first time the game opens
 
@@ -65,14 +51,10 @@ one you bought Minecraft with). You only do this once. The first start
 downloads the modpack, which takes a few minutes. Then the game joins the
 server by itself.
 
-![Microsoft sign-in in Prism Launcher](images/prism-sign-in.png)
-
 ## Playing after that
 
 Open the **MMS Live** folder on your Desktop and double-click
 **Play MMS Live**. It updates the modpack and joins the server every time.
-
-![The MMS Live folder](images/mms-live-folder.png)
 
 - **Open Launcher** opens Prism Launcher without starting the game.
 - **Game Folder** opens the whole game folder (config, saves, shaders).
