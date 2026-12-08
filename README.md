@@ -45,7 +45,7 @@ It asks **"Is your computer older or slower? (y/n)"**. Answer `y` for the lighte
 If Prism Launcher is already on your computer, it also asks whether to add MMS Live to it.
 
 When it finishes, Prism Launcher opens and either starts the game or asks you to sign in once.
-After that, **Play MMS Live** in the `MMS Live` folder on your Desktop starts the game and joins
+After that, the **Play MMS Live** shortcut in the `MMS Live` folder on your Desktop starts the game and joins
 the server.
 
 The [setup guide](setup/README.md) explains what the script installs and where, the Desktop
