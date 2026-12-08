@@ -42,20 +42,14 @@ curl -fsSL https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/instal
 ```
 
 It asks **"Is your computer older or slower? (y/n)"**. Answer `y` for the lighter Octane version.
+If Prism Launcher is already on your computer, it also asks whether to add MMS Live to it.
 
-The other question you may be asked shows up if you're an existing Prism Launcher user. The
-auto-setup can install the modpack into its own instance for you within your prism instance,
-allowing you to skip signing in and setting up a new prism launcher app on your device.
+When it finishes, Prism Launcher opens and either starts the game or asks you to sign in once.
+After that, **Play MMS Live** in the `MMS Live` folder on your Desktop starts the game and joins
+the server.
 
-When the script finishes, it should open Prism Launcher and either attempt to launch the game, or
-prompt you to sign in and set up your launcher install.
-
-There is a **Play MMS Live** shortcut in the Desktop folder to quick launch the game, skipping straight
-to joining the server.
-
-Want to read the scripts before you run them? They are
-[`setup/install-windows.ps1`](setup/install-windows.ps1) and [`setup/install-mac.sh`](setup/install-mac.sh).
-The [setup guide](setup/README.md) covers the Desktop folder's shortcuts, how to switch between Standard and Octane, and what to do if it fails.
+The [setup guide](setup/README.md) explains what the script installs and where, the Desktop
+shortcuts, switching between Standard and Octane, and what to do if it fails.
 
 ---
 

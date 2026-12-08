@@ -1,96 +1,107 @@
-# How to install MMS Live
+# MMS Live setup script
 
-You copy one line, paste it into a window, and press Enter. The setup does
-the rest: it installs everything the game needs, adds an `MMS Live` folder to
-your Desktop and starts the game on our server. You do not need to install
-anything first.
+Everything about the one-command setup: what it installs, where it puts
+things, the options it takes, and what to do when it fails. The install
+commands themselves are in the [main README](../README.md#quick-setup-one-command).
 
-**It takes about 5 minutes. Don't close the window until it says "Done!".**
+## What it does
 
-## Windows
+1. Asks **"Is your computer older or slower? (y/n)"**. `y` picks the lighter
+   Octane version, `n` the standard one. It remembers your answer, so it only
+   asks once.
+2. If Prism Launcher is already on your computer, asks whether to add MMS Live
+   to it (see [Existing Prism Launcher](#existing-prism-launcher)).
+3. Installs Java 25 (Eclipse Temurin) into the `MMS Live` folder. It does not
+   touch any Java already on your computer.
+4. Installs the latest Prism Launcher into the same folder, unless you chose
+   your existing one.
+5. Creates the `MMS Live` instance with 6 GB of memory, tuned Java settings and
+   the server already added.
+6. Adds packwiz, which downloads the modpack and keeps it updated every time
+   the game starts.
+7. Adds the Desktop shortcuts and starts the game.
 
-1. Press the **Windows key**, type **PowerShell** and press **Enter**. A blue
-   or black window opens.
+Running it again only downloads what changed. It keeps your worlds, settings
+and sign-in.
 
-2. Copy this line:
+## Where things go
 
-   ```powershell
-   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/install-windows.ps1)))
-   ```
+Everything lives in one `MMS Live` folder on your Desktop.
 
-3. **Right-click** inside the PowerShell window to paste it, then press
-   **Enter**. Ctrl+V might not work there, but right-click does.
+On Windows with OneDrive, the folder goes in `%LOCALAPPDATA%\MMS Live`
+instead, so OneDrive does not sync gigabytes of game files. The Desktop gets a
+shortcut to it.
 
-4. It asks **"Is your computer older or slower? (y/n)"**. Type `y` and press
-   Enter if your PC struggles with games. Otherwise type `n`.
+If you move the folder, run the setup again so the shortcuts point to the new
+place.
 
-5. Wait until you see **"Done! You can close this window."**
+## The MMS Live folder
 
-## Mac
-
-1. Press **Cmd+Space**, type **Terminal** and press **Enter**. A white or
-   black window opens.
-
-2. Copy this line:
-
-   ```bash
-   curl -fsSL https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/install-mac.sh | bash
-   ```
-
-3. Click inside Terminal, press **Cmd+V** to paste, then press **Enter**.
-
-4. It asks **"Is your computer older or slower? (y/n)"**. Type `y` and press
-   Enter if your Mac struggles with games. Otherwise type `n`.
-
-5. Wait until you see **"Done! You can close this window."**
-
-## The first time the game opens
-
-Prism Launcher opens and asks you to sign in with your Microsoft account (the
-one you bought Minecraft with). You only do this once. The first start
-downloads the modpack, which takes a few minutes. Then the game joins the
-server by itself.
-
-## Playing after that
-
-Open the **MMS Live** folder on your Desktop and double-click
-**Play MMS Live**. It updates the modpack and joins the server every time.
-
+- **Play MMS Live** updates the modpack and joins the server.
 - **Open Launcher** opens Prism Launcher without starting the game.
 - **Game Folder** opens the whole game folder (config, saves, shaders).
-- **Screenshots**, **Logs**, **Config**, **Crash Reports**, **Resource Packs** and
-  **Mods** open those game folders.
+- **Screenshots**, **Logs**, **Config**, **Crash Reports**, **Resource Packs**
+  and **Mods** open those game folders.
+
+## The first start
+
+Prism Launcher asks you to sign in with the Microsoft account you bought
+Minecraft with. You only do this once. The first start downloads the modpack,
+which takes a few minutes, then the game joins the server by itself.
 
 On a Mac, the first start may ask whether Prism Launcher can access your
 Desktop folder. Click **Allow**, or the game cannot start. If you clicked
 **Don't Allow**, turn Prism Launcher on in
 System Settings > Privacy & Security > Files and Folders.
 
-If Prism Launcher is already on your computer, the setup says so before it
-installs anything. Type `y` to add MMS Live to your Prism as a new
-instance. You stay signed in, so you won't log in to Microsoft again. Type
-`n` to give MMS Live its own copy of Prism in the `MMS Live` folder, which
-asks you to sign in once. To change your answer later, run the setup again with
-`portable` or `existing` at the end, the same way as `octane` below.
+## Existing Prism Launcher
 
-On Windows with OneDrive, the folder is stored outside OneDrive so it does
-not sync gigabytes of game files. The Desktop gets a shortcut to it instead.
+If Prism Launcher is already on your computer, the setup says so before it
+installs anything.
+
+- `y` adds MMS Live to your Prism as a new instance. You stay signed in.
+- `n` gives MMS Live its own copy of Prism in the `MMS Live` folder, which asks
+  you to sign in once.
+
+## Options
+
+Add an option to the end of the setup command to skip a question or change an
+earlier answer:
+
+| Option | What it does |
+| --- | --- |
+| `octane` | Switch to the lighter version |
+| `standard` | Switch to the normal version |
+| `existing` | Use your existing Prism Launcher |
+| `portable` | Use a separate Prism Launcher in the `MMS Live` folder |
+
+Windows:
+
+```powershell
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/install-windows.ps1))) octane
+```
+
+Mac:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/install-mac.sh | bash -s octane
+```
 
 ## Something went wrong
 
 If the setup shows a red error, report it in the
 [MMS Discord](https://discord.com/channels/1289881721067671664/1289882325319942164).
 You need access to that channel to post there.
-Running the setup again often fixes it. It keeps your worlds, settings
-and sign-in. Run it again too if you move the `MMS Live` folder.
 
-To switch between the normal and lighter (Octane) versions later, run the
-setup again with `octane` or `standard` at the end:
+Running the setup again often fixes it.
 
-```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/install-windows.ps1))) octane
-```
+## Files here
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/install-mac.sh | bash -s octane
-```
+- [`install-windows.ps1`](install-windows.ps1) and
+  [`install-mac.sh`](install-mac.sh): the setup scripts. Read them before you
+  run them if you like.
+- [`setup.json`](setup.json): the settings both scripts read, such as the
+  server address, memory, Java version and pack links. The scripts download it
+  on every run, so a change here reaches players the next time they run the
+  setup.
+- [`icons/`](icons): the shortcut icons.
