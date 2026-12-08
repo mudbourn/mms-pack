@@ -46,7 +46,7 @@ hash = "58dcbd1eff4b9acc0b2e1a1a39861ad6187fcbc81093897b88836c7c6696332b"
 
 [[files]]
 file = "config/Stackable.json"
-hash = "2fc1626486df461b55034b7f6a928ace9b31edaeaa59510e2acbe1f9a8f55adc"
+hash = "b6343632036b286080ecae0dc864a739914016f39b3f175cdb690b0d4afbbddd"
 
 [[files]]
 file = "config/accdelight.json"
@@ -1955,7 +1955,7 @@ hash = "d291dbeada373e95b36386793bbaae0aeb11597ab610d66ca7f4abf223558caa"
 
 [[files]]
 file = "config/sodium-extra-options.json"
-hash = "abe830a1babbd01b0caa268c6cac793261092bbba04447d417e4b2bf61e28aec"
+hash = "78865bd89cbf269c794fcbbce27ff5e6ba44128d8341ae58ae2ed6b5d09a1916"
 preserve = true
 
 [[files]]
@@ -3858,7 +3858,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "3cbece5e28fc7974e9dec4d4b2a1d382bd8b675021ece23a29bcf5437fe9fd7b"
+hash = "c47ba1849c810b4e2120318fdeab54aa234abd61df45fd073e820f1fbb547a2c"
 preserve = true
 
 [[files]]

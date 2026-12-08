@@ -50,7 +50,7 @@ discrete_mouse_scroll:false
 invertXMouse:false
 invertYMouse:false
 realmsNotifications:true
-showSubtitles:true
+showSubtitles:false
 directionalAudio:false
 bobView:true
 toggleCrouch:false

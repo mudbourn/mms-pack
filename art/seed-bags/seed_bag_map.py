@@ -13,19 +13,24 @@ from PIL import Image, ImageDraw
 import make_seed_bags as m
 
 # Bags shipped by the base pack: item id -> (jar key, plant texture).
+# Its carrot, potato and onion bags are left out of the MMS pack: 9 of each craft a
+# Farmer's Delight crate, which makes no sense for bags. See DROPPED_BASE.
 BASE = {
     "minecraft:wheat_seeds": (None, "item/wheat"),
     "minecraft:beetroot_seeds": (None, "item/beetroot"),
     "minecraft:melon_seeds": (None, "item/melon_slice"),
     "minecraft:pumpkin_seeds": (None, "block/pumpkin_side"),
-    "minecraft:carrot": (None, "item/carrot"),
-    "minecraft:potato": (None, "item/potato"),
     "minecraft:nether_wart": (None, "item/nether_wart"),
     "farmersdelight:cabbage_seeds": ("FarmersDelight-*.jar", "item/cabbage"),
     "farmersdelight:tomato_seeds": ("FarmersDelight-*.jar", "item/tomato"),
-    "farmersdelight:onion": ("FarmersDelight-*.jar", "item/onion"),
     "farmersdelight:rice": ("FarmersDelight-*.jar", "item/rice_panicle"),
 }
+
+DROPPED_BASE = [
+    "assets/minecraft/textures/item/carrot.png",
+    "assets/minecraft/textures/item/potato.png",
+    "assets/farmersdelight/textures/item/onion.png",
+]
 
 # New bags whose label is not a shrunk sprite: item id -> (jar key, plant texture).
 SPECIAL_PLANTS = {

@@ -465,6 +465,134 @@
     {
       "namespaceID": "minecraft:armor_stand",
       "value": 99
+    },
+    {
+      "namespaceID": "minecraft:potion",
+      "value": 99
+    },
+    {
+      "namespaceID": "minecraft:splash_potion",
+      "value": 99
+    },
+    {
+      "namespaceID": "minecraft:lingering_potion",
+      "value": 99
+    },
+    {
+      "namespaceID": "minecraft:experience_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "minecraft:ominous_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "farmersdelight:milk_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "biomeswevegone:blue_glow_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "biomeswevegone:green_glow_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "biomeswevegone:red_glow_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "biomeswevegone:yellow_glow_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "alexscaves:hot_chocolate_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "alexscaves:purple_soda_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "alexscaves:radon_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "enderscape:drift_jelly_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "undergroundworlds:antidote_flask",
+      "value": 99
+    },
+    {
+      "namespaceID": "scorchful:water_skin",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:white_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:orange_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:magenta_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:light_blue_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:yellow_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:lime_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:pink_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:gray_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:light_gray_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:cyan_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:purple_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:blue_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:brown_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:green_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:red_beer_bottle",
+      "value": 99
+    },
+    {
+      "namespaceID": "bubblellaneous:black_beer_bottle",
+      "value": 99
     }
   ]
 }
