@@ -48,7 +48,7 @@ When it finishes, Prism Launcher opens and either starts the game or asks you to
 After that, the **Play MMS Live** shortcut in the `MMS Live` folder on your Desktop starts the game and joins
 the server.
 
-The [setup guide](setup/README.md) explains what the script installs and where, the Desktop
+The [setup info](setup/README.md) page explains what the script installs and where, the Desktop
 shortcuts, switching between Standard and Octane, and what to do if it fails.
 
 ---
