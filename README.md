@@ -21,7 +21,7 @@ CurseForge/Modrinth apps do **not** auto-update packwiz packs.
 
 ---
 
-## Quick setup (one command)
+## Quick setup
 
 Paste one line into a terminal and wait. It installs Java and Prism Launcher, creates the
 `MMS Live` instance with the right memory and Java settings, adds an `MMS Live` folder to your
@@ -53,7 +53,7 @@ shortcuts, switching between Standard and Octane, and what to do if it fails.
 
 ---
 
-## Manual setup (do it yourself)
+## Manual setup
 
 Every step by hand, so you can see and choose everything that goes on your PC.
 
