@@ -128,7 +128,7 @@ if [ "$DEV" = "1" ]; then
     echo "══ DRY RUN — no push, no release, no server writes ══"
 fi
 
-LIVE_CLIENT="$HOME/Library/Application Support/PrismLauncher/instances/MMS Live/minecraft"
+LIVE_CLIENT="$MMS_LIVE_CLIENT"
 DRYFLAG=""
 [ "$DEV" = "1" ] && DRYFLAG="--dry-run"
 # mms-deploy --y exports MMS_YES=1: packwiz then applies its update list
