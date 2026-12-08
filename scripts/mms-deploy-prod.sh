@@ -177,7 +177,9 @@ ship_start
 PW_RC=0
 # --q (MMS_QUICK=1): skip the third-party bump. The pin below repoints every
 # released MMS mod on its own, so a quick deploy still ships them.
-[ "$MMS_QUICK" = "1" ] || (cd pack && packwiz $PWYES update -a) || PW_RC=$?
+if [ "$MMS_QUICK" != "1" ]; then
+    (cd pack && packwiz $PWYES update -a 2>&1 | python3 ../scripts/mms-packwiz-quiet.py; exit ${pipestatus[1]}) || PW_RC=$?
+fi
 # A release in flight cannot be taken back, so wait for all of them before
 # acting on a packwiz failure.
 [ -n "$SHIP_PID" ] && echo "── waiting for mod releases ──"
