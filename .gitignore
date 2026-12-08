@@ -41,3 +41,6 @@ docs/
 
 # Machine-local script paths (see scripts/paths.env.example)
 scripts/paths.local.env
+
+# Local art pipeline: scripts and their outputs stay off GitHub
+art/
