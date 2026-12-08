@@ -14,8 +14,8 @@ CurseForge/Modrinth apps do **not** auto-update packwiz packs.
 
 | | [Quick setup](#quick-setup-one-command) | [Manual setup](#manual-setup-do-it-yourself) |
 | --- | --- | --- |
-| **For** | Getting in fast without fiddling | Seeing and controlling every step |
-| **You do** | Paste one command, answer two questions | Install Prism, create the instance, set it up by hand |
+| **Purpose** | Getting in fast without fiddling | Seeing and controlling every step |
+| **Steps** | Paste one command, answer two questions | Install Prism, create the instance, set it up by hand |
 | **Time** | About 5 minutes, mostly waiting | About 5 to 10 minutes of clicking |
 | **Installs** | Java, Prism Launcher, the pack, Desktop shortcuts | Whatever you choose |
 
