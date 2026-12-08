@@ -3254,7 +3254,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "f36a347b7bdc84ea12cb1ae448aada6dbb6b6b05b66229a507ca1b2e254ae900"
+hash = "b530b93cc83ab7409dda83964dad9c1ac9ea78b1b9f0b51ed9e1d03478f9d900"
 metafile = true
 
 [[files]]
@@ -3279,7 +3279,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-tweaks.pw.toml"
-hash = "58c6360cf5f24c131f7e277d4aabc6753f96d9bb07726efac8976fbdd3e97088"
+hash = "866b39cabf5d6436e64ed04eb150c22074529f2852501e978c412eb402492d2a"
 metafile = true
 
 [[files]]
@@ -3294,7 +3294,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "553f8479f7803d6151a6f0b4b5e420187390c5ef880c5d1746d80ab0d15a62ce"
+hash = "717b6e921147ade17bb55c99c31b47e574a1004ea4ade2b31761b21506ccfc93"
 metafile = true
 
 [[files]]
