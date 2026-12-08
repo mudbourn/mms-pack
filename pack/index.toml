@@ -762,7 +762,7 @@ hash = "a9f1058d68eb630eb4783d12da4a5dea5c2f5481fdf38280e33944b9593d2d9c"
 
 [[files]]
 file = "config/continuity.json"
-hash = "c989386e7459b2424cfdc22dd6502d34685f73d27fc611a297e1c08106a751d0"
+hash = "cdca3c1721c7e36f2444340661457660f7cc2be3cc57594f7439e2507066fae8"
 
 [[files]]
 file = "config/controlify.json"
