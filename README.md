@@ -55,8 +55,6 @@ shortcuts, switching between Standard and Octane, and what to do if it fails.
 
 ## Manual setup
 
-Every step by hand, so you can see and choose everything that goes on your PC.
-
 ### 1. Install Prism Launcher
 Download from **https://prismlauncher.org/download/** and sign in with your Microsoft account
 (Prism -> *Accounts* -> *Add Microsoft account*).
