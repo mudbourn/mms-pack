@@ -15,7 +15,7 @@ CurseForge/Modrinth apps do **not** auto-update packwiz packs.
 | | [Quick setup](#quick-setup-one-command) | [Manual setup](#manual-setup-do-it-yourself) |
 | --- | --- | --- |
 | **For** | Getting in fast without fiddling | Seeing and controlling every step |
-| **You do** | Paste one command, answer one question | Install Prism, create the instance, set it up by hand |
+| **You do** | Paste one command, answer two questions | Install Prism, create the instance, set it up by hand |
 | **Time** | About 5 minutes, mostly waiting | About 5 to 10 minutes of clicking |
 | **Installs** | Java, Prism Launcher, the pack, Desktop shortcuts | Whatever you choose |
 
@@ -42,8 +42,16 @@ curl -fsSL https://raw.githubusercontent.com/mudbourn/mms-pack/main/setup/instal
 ```
 
 It asks **"Is your computer older or slower? (y/n)"**. Answer `y` for the lighter Octane version.
-When the game first opens, sign in with your Microsoft account in Prism. After that, double-click
-**Play MMS Live** in the Desktop folder to play.
+
+The other question you may be asked shows up if you're an existing Prism Launcher user. The
+auto-setup can install the modpack into its own instance for you within your prism instance,
+allowing you to skip signing in and setting up a new prism launcher app on your device.
+
+When the script finishes, it should open Prism Launcher and either attempt to launch the game, or
+prompt you to sign in and set up your launcher install.
+
+There is a **Play MMS Live** shortcut in the Desktop folder to quick launch the game, skipping straight
+to joining the server.
 
 Want to read the scripts before you run them? They are
 [`setup/install-windows.ps1`](setup/install-windows.ps1) and [`setup/install-mac.sh`](setup/install-mac.sh).
