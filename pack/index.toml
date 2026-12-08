@@ -3244,7 +3244,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-metro.pw.toml"
-hash = "f3c15d8eb423e60aba5332c94ae75e75b976a173612d1a49915d2860617f809d"
+hash = "e19d7a98ceb4ae56b763a4417272b325ec37eb844deaf36c149cf5e353bb10a9"
 metafile = true
 
 [[files]]
@@ -3279,7 +3279,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-tweaks.pw.toml"
-hash = "ec31cfc21046b42a39f0da96a1628652cbc19a036ad28ed0746ed12af749b8bf"
+hash = "c069dad4a1527ff739132aca43278023b2265f09b4ae9e17333cb10337f1940e"
 metafile = true
 
 [[files]]
