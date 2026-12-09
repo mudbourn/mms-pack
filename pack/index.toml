@@ -3234,7 +3234,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "857d5d9cd736071c1fd00abc6092254c408e9198a5c0eee628fdb703f4326b93"
+hash = "abd86a766a4ef421ebeace698e04dc983ab4990c572b0e80da85a38dc1ca5963"
 metafile = true
 
 [[files]]
@@ -3249,7 +3249,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-metro.pw.toml"
-hash = "3b47b5234284de4e33dc1105547376814fb6a5eab01a4dcac770d22f4464bf6b"
+hash = "f27a3b678420c5552452cecf5f8a7fdf182e623859dbae5e466d9625660d5e51"
 metafile = true
 
 [[files]]
@@ -3274,7 +3274,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-restrict.pw.toml"
-hash = "8ea032b2e08d9d6562639073cf19f0cb1e17e2c4301abfcd0bcd8b6721a6e93a"
+hash = "dbb8392069f7b0414a50e8e25181e3745ffe80781c26d0ce70b3f9a37f74153c"
 metafile = true
 
 [[files]]
