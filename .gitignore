@@ -44,3 +44,7 @@ scripts/paths.local.env
 
 # Local art pipeline: scripts and their outputs stay off GitHub
 art/
+
+# Shared dev run folder for every MMS repo (each repo/run symlinks here), and the old per-repo runs
+/run/
+/run-old/
