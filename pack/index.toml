@@ -1422,7 +1422,7 @@ hash = "0abfd22f9ba67217f68b84a2ebadcbdfc9bc2a09e6308ca003fa59a4aeb1082a"
 
 [[files]]
 file = "config/lambdynlights.toml"
-hash = "cd417d8c4d16962bc512ac986f136acd44e3e1f64b889d2e3f81899813da9811"
+hash = "d0d0191f08b2c99ba10a1111777a41bba1e48a0503a26fd1a009fd8cc78b5101"
 
 [[files]]
 file = "config/languagereload.json"
@@ -1512,7 +1512,7 @@ hash = "c3b9a08bfa0b981e2e6cdca99b940411053e1f17c1edfbeb49b06223b95e6959"
 
 [[files]]
 file = "config/mcef/mcef.properties"
-hash = "65df601b4aedefd63ab5e21034fa926acbbdd24df12abb9dd99033e78fd601c4"
+hash = "1d658b69892dcff02a4db64f04a30ee5ec17dcae0be9924d246a5031df1493be"
 
 [[files]]
 file = "config/metro_config.json"
@@ -1679,7 +1679,7 @@ hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
 [[files]]
 file = "config/modpack_defaults/options.txt"
-hash = "8c087fc57b7e00d95cb8323ebc11f1971b79094fa642eaa46f3dd8eb14b1a26d"
+hash = "f672028095e219325c4474074c95ff4617310b8f41fc9ec3d69b12841beee89e"
 
 [[files]]
 file = "config/moreculling.toml"
@@ -2438,16 +2438,6 @@ hash = "8c46380211b9985f7ccf97ff22644b22d74a32d8f72b1f9137a508624ef76bb7"
 metafile = true
 
 [[files]]
-file = "mods/ambientsounds.pw.toml"
-hash = "220a55f27ae0b5dbcf111bc720ff9b0e3c1255b095dcc80ec77f25bc7bc0d07d"
-metafile = true
-
-[[files]]
-file = "mods/animatica-continuation.pw.toml"
-hash = "11b1d4f4052cd942015c8dcd10cca84ceef9567cae2ab376a6e0dd732dceff58"
-metafile = true
-
-[[files]]
 file = "mods/ante.pw.toml"
 hash = "578702da1ba25dfdca3268789021d668105986a63895e731d6ff26d6852488ef"
 metafile = true
@@ -2553,18 +2543,8 @@ hash = "f357dcfaffcac85170cd4862d41bd3d1abee493cf49737433bb91efb8579ce0a"
 metafile = true
 
 [[files]]
-file = "mods/bettergrassify.pw.toml"
-hash = "57791283291466d626b526aef786019522401efa5cea784a85c22e998463463c"
-metafile = true
-
-[[files]]
 file = "mods/biome-replacer.pw.toml"
 hash = "d7af76afc3676417f0d38113b109fe0b860c988c1075cf9abba9b9a68711cab5"
-metafile = true
-
-[[files]]
-file = "mods/bobby.pw.toml"
-hash = "7412c982b4fb5331fdceec4edc1d26746e4c62fbda5bad1f8789ed5e27d7adbb"
 metafile = true
 
 [[files]]
@@ -2623,11 +2603,6 @@ hash = "c63d433459a0757fccc916fc523050ab42cb2fe85990eefc9d8ed797376abdcb"
 metafile = true
 
 [[files]]
-file = "mods/chatanimation.pw.toml"
-hash = "25fb78b1df295ff5bd35dc4d9181cbfe3040f0298c7e898f2bc389395d887ccd"
-metafile = true
-
-[[files]]
 file = "mods/chatpatches.pw.toml"
 hash = "9f3567a35571cbfbc41dfd42ee986479dc0fd29c711b6897862fe557306c0c33"
 metafile = true
@@ -2640,11 +2615,6 @@ metafile = true
 [[files]]
 file = "mods/chunky.pw.toml"
 hash = "b6e76b7a0d0355c542e5a6fca02e4ef452f6d9c0610da3b02f8554177e3bec31"
-metafile = true
-
-[[files]]
-file = "mods/cinematic-respawn.pw.toml"
-hash = "b2ba1fcc5c89963d710ffecbc413853c19e5b809d2a5c26899e71fa902fec05d"
 metafile = true
 
 [[files]]
@@ -2708,11 +2678,6 @@ hash = "c449eb375297c97c25a6f66e977edecede737dd4736d0abf7d46fb91f35566d9"
 metafile = true
 
 [[files]]
-file = "mods/continuity.pw.toml"
-hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
-metafile = true
-
-[[files]]
 file = "mods/controlify.pw.toml"
 hash = "f886e4582262f730d0591eca04df9c540cd26f8ff5fc1e2a1f25851901bd533a"
 metafile = true
@@ -2730,11 +2695,6 @@ metafile = true
 [[files]]
 file = "mods/cosmetic-armor-updated.pw.toml"
 hash = "97208fa53903bc7d0625fc0007b0bc39785a0b5ff2e8c3b7226ae35dc2cba06a"
-metafile = true
-
-[[files]]
-file = "mods/cosy-critters.pw.toml"
-hash = "6022022510f058ea6ceeac84455b13f79b4a7f8625ec588543d2485d7c3f3571"
 metafile = true
 
 [[files]]
@@ -2925,11 +2885,6 @@ metafile = true
 [[files]]
 file = "mods/fabrishot.pw.toml"
 hash = "6946b7e2d2995fa6d5bd575222c4d2f37a616f1ae4c57ca563e3ce79bb4afcbf"
-metafile = true
-
-[[files]]
-file = "mods/fallingleaves.pw.toml"
-hash = "58d5cb5d3361d35f10eb65b5e2801cdbfbb0d8ec522982a6ae68f5d335ee9e06"
 metafile = true
 
 [[files]]
@@ -3453,16 +3408,6 @@ hash = "7e7bca2d85a6b699928440b5dc070da86126f8f548c90ef6f7c699bbc298ec52"
 metafile = true
 
 [[files]]
-file = "mods/particle-core.pw.toml"
-hash = "71caedb7cbca7125255b94204d502a5da3d026c19dc687d68a4475c189f3f434"
-metafile = true
-
-[[files]]
-file = "mods/particle-rain.pw.toml"
-hash = "430704e2f5fff3fce0d1c635090cd56542baeecb16b9768e412f041ff6908cf4"
-metafile = true
-
-[[files]]
 file = "mods/peekmod.pw.toml"
 hash = "2f5419395f9b4a659df1bbd84780a48ff3c07fa3a214efeb37be2a1f799138f8"
 metafile = true
@@ -3485,16 +3430,6 @@ metafile = true
 [[files]]
 file = "mods/polymorph_plus.pw.toml"
 hash = "1af1b9b4c593386e9401db16f13a6e2a5d7b52e3ea6e2f42805d3b70ae0b41cb"
-metafile = true
-
-[[files]]
-file = "mods/polytone.pw.toml"
-hash = "6a22aac749441175238ea75ad65263bbf9d261aef6e3a2083573811cf04239a6"
-metafile = true
-
-[[files]]
-file = "mods/presence-footsteps.pw.toml"
-hash = "6c89f76f99a7e240983e3be3b97ef65c2fb31f4774d81927483ba49babf049b2"
 metafile = true
 
 [[files]]
@@ -3623,11 +3558,6 @@ hash = "0d8747c1b1d14aa3136bd1e2999d859761683beba77c51aacfdac6730686b7ca"
 metafile = true
 
 [[files]]
-file = "mods/skyboxify.pw.toml"
-hash = "04aec5e7b30ada3267c9e928ed93502052e7d63123045ecd5517d8f066b5cf02"
-metafile = true
-
-[[files]]
 file = "mods/sleep-warp-updated.pw.toml"
 hash = "0cee952b0f0a3195f50633c7ec3b4197198dcc0a80cfd193dbe274d5f174b054"
 metafile = true
@@ -3655,16 +3585,6 @@ metafile = true
 [[files]]
 file = "mods/soul-fire-d.pw.toml"
 hash = "5430bbdcd97857d26db03718a0ddd9085c5a0b308c4d8d03b93c0e1001b8e524"
-metafile = true
-
-[[files]]
-file = "mods/sound-physics-remastered.pw.toml"
-hash = "33a5be3d606d0700200b1d3b891aeee5735c68b9312e87b8529b5ef79bd93d6f"
-metafile = true
-
-[[files]]
-file = "mods/sound.pw.toml"
-hash = "8d085d6b1eb2997751a07faf6e9f10d1da615a05f5813d1a82410ac2fd58f8ae"
 metafile = true
 
 [[files]]
@@ -3863,12 +3783,8 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "c47ba1849c810b4e2120318fdeab54aa234abd61df45fd073e820f1fbb547a2c"
+hash = "d0d3b0906de923019123248ad38dada7d7134b3762c2f0b04433666ba8b95257"
 preserve = true
-
-[[files]]
-file = "resourcepacks/Better-Leaves-9.5.zip"
-hash = "fa4e927cc602c814d774722c1461bcfde02b7abba3d6000e6aa4c2c7fc611144"
 
 [[files]]
 file = "resourcepacks/Chat Reporting Helper.zip"
@@ -3881,10 +3797,6 @@ hash = "bd1888ffeb0b6dc917a603b19722e41b4209efe323a0f2a7f35709c5e19df8f1"
 [[files]]
 file = "resourcepacks/SodiumTranslations.zip"
 hash = "fa5c23b93f734a7d95645070d946159201acf2f95840fc7983cba47c18922a18"
-
-[[files]]
-file = "resourcepacks/toheee1234's Better Combat Animations.zip"
-hash = "966e3b43f5c8bc168cbf293dca853085e9fa2d79c805c318dc7ca0834ccc126f"
 
 [[files]]
 file = "servers.dat"
