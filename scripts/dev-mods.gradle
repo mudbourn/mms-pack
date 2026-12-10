@@ -1,0 +1,136 @@
+import groovy.json.JsonSlurper
+import java.nio.file.Files
+import java.util.zip.ZipFile
+
+def devSiblingRoot = providers.gradleProperty("mmsSiblingRoot").getOrElse("..")
+def devInstance = file(providers.gradleProperty("mmsDevInstance").getOrElse("${devSiblingRoot}/../PrismLauncher/instances/mms-live/minecraft"))
+def devModDirs = [
+    "run/mods",
+    "run/alice/mods",
+    "run/bob/mods"
+]
+def ownModFile = file("src/main/resources/fabric.mod.json")
+
+def readModId = { File jar ->
+    if (!jar.isFile() || !jar.name.endsWith(".jar")) {
+        return null
+    }
+    try {
+        def zip = new ZipFile(jar)
+        try {
+            def entry = zip.getEntry("fabric.mod.json")
+            if (entry == null) {
+                return null
+            }
+            return new JsonSlurper().parse(zip.getInputStream(entry), "UTF-8").id
+        } finally {
+            zip.close()
+        }
+    } catch (Exception ignored) {
+        return null
+    }
+}
+
+tasks.register("clearDevMods") {
+    doLast {
+        devModDirs.each { dir ->
+            def folder = file(dir)
+            if (!folder.isDirectory()) {
+                return
+            }
+            folder.listFiles().each { entry ->
+                if (Files.isSymbolicLink(entry.toPath())) {
+                    Files.delete(entry.toPath())
+                }
+            }
+        }
+    }
+}
+
+tasks.register("syncDevMods") {
+    dependsOn "clearDevMods"
+    doLast {
+        def instanceMods = new File(devInstance, "mods")
+        if (!instanceMods.isDirectory()) {
+            throw new GradleException("Dev instance mods folder not found: ${instanceMods}")
+        }
+        def ownId = new JsonSlurper().parse(ownModFile, "UTF-8").id
+        def provided = [ownId, "essential-container", "essentialpatcher"] as Set
+        def instanceIds = [] as Set
+        instanceMods.listFiles().each { jar ->
+            def id = readModId(jar)
+            if (id != null) {
+                instanceIds << id
+            }
+        }
+        sourceSets.main.runtimeClasspath.files.each { entry ->
+            def id = readModId(entry)
+            if (id != null) {
+                provided << id
+            }
+        }
+        devModDirs.each { dir ->
+            def folder = file(dir)
+            if (dir != "run/mods" && !folder.isDirectory()) {
+                return
+            }
+            folder.mkdirs()
+            def present = [] as Set
+            folder.listFiles().each { entry ->
+                def id = readModId(entry)
+                def local = entry.name.endsWith("-local.jar")
+                if (id == ownId || (id != null && !local && (instanceIds.contains(id) || provided.contains(id)))) {
+                    Files.delete(entry.toPath())
+                } else if (id != null) {
+                    present << id
+                }
+            }
+            instanceMods.listFiles().findAll { it.name.endsWith(".jar") }.each { jar ->
+                def id = readModId(jar)
+                if (id != null && (provided.contains(id) || present.contains(id))) {
+                    return
+                }
+                def link = new File(folder, jar.name)
+                if (!link.exists()) {
+                    Files.createSymbolicLink(
+                        link.toPath(),
+                        jar.toPath()
+                    )
+                }
+            }
+        }
+        def instanceConfig = new File(devInstance, "config")
+        def runConfig = file("run/config")
+        if (instanceConfig.isDirectory()) {
+            project.fileTree(instanceConfig).visit { detail ->
+                def target = new File(runConfig, detail.relativePath.pathString)
+                if (detail.directory) {
+                    target.mkdirs()
+                } else {
+                    target.delete()
+                    target.parentFile.mkdirs()
+                    detail.copyTo(target)
+                }
+            }
+        }
+        def instanceOptions = new File(devInstance, "options.txt")
+        if (instanceOptions.isFile()) {
+            def runOptions = file("run/options.txt")
+            runOptions.parentFile.mkdirs()
+            runOptions.bytes = instanceOptions.bytes
+        }
+    }
+}
+
+tasks.matching { it.name == "syncRuntimeMods" || it.name.startsWith("refresh") }.configureEach {
+    dependsOn "clearDevMods"
+}
+
+tasks.named("syncDevMods").configure {
+    mustRunAfter tasks.matching { it.name == "syncRuntimeMods" || it.name.startsWith("refresh") }
+}
+
+tasks.withType(JavaExec).matching { it.name.startsWith("run") }.configureEach {
+    dependsOn "syncDevMods"
+    maxHeapSize = "6G"
+}
