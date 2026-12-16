@@ -1,15 +1,15 @@
 name = "mms-vanity"
-filename = "mms-vanity-0.2.4.jar"
+filename = "mms-vanity-0.2.5.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-vanity/releases/download/v0.2.4/mms-vanity-0.2.4.jar"
+url = "https://github.com/mudbourn/mms-vanity/releases/download/v0.2.5/mms-vanity-0.2.5.jar"
 hash-format = "sha256"
-hash = "53ed6441f0c591106b501d5c81653705047f5fd4a9f58564dcaca618d77682b0"
+hash = "99fcf4083a3b06c338b38c71476cec9cfb1fde75a652305dbfd0600fb9dc5777"
 
 [update]
 [update.github]
 branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-vanity"
-tag = "v0.2.4"
+tag = "v0.2.5"
