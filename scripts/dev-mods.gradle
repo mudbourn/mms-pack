@@ -101,12 +101,16 @@ tasks.register("syncDevMods") {
         }
         def instanceConfig = new File(devInstance, "config")
         def runConfig = file("run/config")
+        def ownConfig = { String path ->
+            def name = path.tokenize("/").first().replace("-", "_").replaceFirst(/\.[^.]*$/, "")
+            return name == ownId.replace("-", "_") || name.startsWith("${ownId.replace("-", "_")}_")
+        }
         if (instanceConfig.isDirectory()) {
             project.fileTree(instanceConfig).visit { detail ->
                 def target = new File(runConfig, detail.relativePath.pathString)
                 if (detail.directory) {
                     target.mkdirs()
-                } else {
+                } else if (!target.exists() || !ownConfig(detail.relativePath.pathString)) {
                     target.delete()
                     target.parentFile.mkdirs()
                     detail.copyTo(target)

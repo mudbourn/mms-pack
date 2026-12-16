@@ -11,6 +11,26 @@
       "value": 399
     },
     {
+      "namespaceID": "minecraft:minecart",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:chest_minecart",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:furnace_minecart",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:tnt_minecart",
+      "value": 16
+    },
+    {
+      "namespaceID": "minecraft:hopper_minecart",
+      "value": 16
+    },
+    {
       "namespaceID": "minecraft:powered_rail",
       "value": 199
     },
