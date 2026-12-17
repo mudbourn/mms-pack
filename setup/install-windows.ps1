@@ -134,6 +134,76 @@ try {
         New-Item -ItemType Directory -Force -Path $GameDir | Out-Null
     # END Prism Choice #
 
+    # Shortcuts #
+        $Play = Join-Path $Root "Play $($Cfg.instance.name).cmd"
+        function Set-Shortcuts {
+            foreach ($Link in $Cfg.links) {
+                $Target = Join-Path $GameDir $Link.path
+                $LinkPath = Join-Path $Root $Link.name
+                New-Item -ItemType Directory -Force -Path $Target | Out-Null
+                $Item = Get-Item -Force -ErrorAction SilentlyContinue $LinkPath
+                if ($Item -and $Item.LinkType) {
+                    $Item.Delete()
+                    $Item = $null
+                }
+                if (-not $Item) {
+                    New-Item -ItemType Junction -Path $LinkPath -Target $Target | Out-Null
+                }
+            }
+
+            if ($PrismMode -eq 'existing') {
+                $PrismArg = $PrismPath
+                $DataArg = $Data
+            } else {
+                $PrismArg = '%~dp0' + $PrismPath.Substring($Root.Length).TrimStart('\')
+                $DataArg = '%~dp0launcher\data'
+            }
+            # -Force because a rerun overwrites hidden files.
+            Set-Content -Force -Path $Play -Value @(
+                '@echo off',
+                "start `"`" `"$PrismArg`" --dir `"$DataArg`" --launch `"$($Cfg.instance.id)`" --server `"$($Cfg.server)`""
+            )
+            Set-Content -Force -Path (Join-Path $Root 'Open Launcher.cmd') -Value @(
+                '@echo off',
+                "start `"`" `"$PrismArg`" --dir `"$DataArg`" --show `"$($Cfg.instance.id)`""
+            )
+            # .cmd files can't carry an icon, so each gets a .lnk with one and is hidden.
+            # The icon is cosmetic: a failed download leaves the default icon.
+            $IconDir = Join-Path $Root 'launcher\icons'
+            New-Item -ItemType Directory -Force -Path $IconDir | Out-Null
+            $Shell = New-Object -ComObject WScript.Shell
+            foreach ($Entry in @(@{ Cmd = $Play; Key = 'play' }, @{ Cmd = (Join-Path $Root 'Open Launcher.cmd'); Key = 'open' })) {
+                $Lnk = $Shell.CreateShortcut(($Entry.Cmd -replace '\.cmd$', '.lnk'))
+                $Lnk.TargetPath = $Entry.Cmd
+                $Lnk.WorkingDirectory = $Root
+                $Lnk.WindowStyle = 7
+                $IconUrl = $Cfg.icons.($Entry.Key).windows
+                if ($IconUrl) {
+                    $IconPath = Join-Path $IconDir "$($Entry.Key).ico"
+                    try {
+                        Get-File $IconUrl $IconPath
+                        $Lnk.IconLocation = "$IconPath,0"
+                    } catch {}
+                }
+                $Lnk.Save()
+                $CmdFile = Get-Item -Force $Entry.Cmd
+                $CmdFile.Attributes = $CmdFile.Attributes -bor [IO.FileAttributes]::Hidden
+            }
+
+            if ($Root -ne (Join-Path $Desktop $Cfg.folderName)) {
+                $Shortcut = $Shell.CreateShortcut((Join-Path $Desktop "$($Cfg.folderName).lnk"))
+                $Shortcut.TargetPath = $Root
+                $Shortcut.Save()
+            }
+        }
+
+        # An existing Prism needs no download, so the folder is usable even if a later step stops.
+        if ($PrismMode -eq 'existing') {
+            $PrismPath = $ExistingExe
+            Set-Shortcuts
+        }
+    # END Shortcuts #
+
     # Java #
         Say "Checking Java $($Cfg.java.feature) (Temurin)"
         $JavaArch = if ($IsArm) { 'aarch64' } else { 'x64' }
@@ -160,7 +230,6 @@ try {
     # Prism #
         if ($PrismMode -eq 'existing') {
             Say "Using your Prism Launcher at $ExistingExe"
-            $PrismPath = $ExistingExe
         } else {
             Say 'Checking Prism Launcher'
             $Release = Invoke-RestMethod -UseBasicParsing -Uri "https://api.github.com/repos/$($Cfg.prism.repo)/releases/latest"
@@ -260,65 +329,9 @@ try {
         Get-File $InstallerUrl (Join-Path $GameDir 'packwiz-installer.jar')
     # END Instance #
 
-    # Shortcuts #
-        foreach ($Link in $Cfg.links) {
-            $Target = Join-Path $GameDir $Link.path
-            $LinkPath = Join-Path $Root $Link.name
-            New-Item -ItemType Directory -Force -Path $Target | Out-Null
-            $Item = Get-Item -Force -ErrorAction SilentlyContinue $LinkPath
-            if ($Item -and $Item.LinkType) {
-                $Item.Delete()
-                $Item = $null
-            }
-            if (-not $Item) {
-                New-Item -ItemType Junction -Path $LinkPath -Target $Target | Out-Null
-            }
-        }
-
-        if ($PrismMode -eq 'existing') {
-            $PrismArg = $PrismPath
-            $DataArg = $Data
-        } else {
-            $PrismArg = '%~dp0' + $PrismPath.Substring($Root.Length).TrimStart('\')
-            $DataArg = '%~dp0launcher\data'
-        }
-        $Play = Join-Path $Root "Play $($Cfg.instance.name).cmd"
-        Set-Content -Path $Play -Value @(
-            '@echo off',
-            "start `"`" `"$PrismArg`" --dir `"$DataArg`" --launch `"$($Cfg.instance.id)`" --server `"$($Cfg.server)`""
-        )
-        Set-Content -Path (Join-Path $Root 'Open Launcher.cmd') -Value @(
-            '@echo off',
-            "start `"`" `"$PrismArg`" --dir `"$DataArg`" --show `"$($Cfg.instance.id)`""
-        )
-        # .cmd files can't carry an icon, so each gets a .lnk with one and is hidden.
-        # The icon is cosmetic: a failed download leaves the default icon.
-        $IconDir = Join-Path $Root 'launcher\icons'
-        New-Item -ItemType Directory -Force -Path $IconDir | Out-Null
-        $Shell = New-Object -ComObject WScript.Shell
-        foreach ($Entry in @(@{ Cmd = $Play; Key = 'play' }, @{ Cmd = (Join-Path $Root 'Open Launcher.cmd'); Key = 'open' })) {
-            $Lnk = $Shell.CreateShortcut(($Entry.Cmd -replace '\.cmd$', '.lnk'))
-            $Lnk.TargetPath = $Entry.Cmd
-            $Lnk.WorkingDirectory = $Root
-            $Lnk.WindowStyle = 7
-            $IconUrl = $Cfg.icons.($Entry.Key).windows
-            if ($IconUrl) {
-                $IconPath = Join-Path $IconDir "$($Entry.Key).ico"
-                try {
-                    Get-File $IconUrl $IconPath
-                    $Lnk.IconLocation = "$IconPath,0"
-                } catch {}
-            }
-            $Lnk.Save()
-            (Get-Item -Force $Entry.Cmd).Attributes += 'Hidden'
-        }
-
-        if ($Root -ne (Join-Path $Desktop $Cfg.folderName)) {
-            $Shortcut = $Shell.CreateShortcut((Join-Path $Desktop "$($Cfg.folderName).lnk"))
-            $Shortcut.TargetPath = $Root
-            $Shortcut.Save()
-        }
-    # END Shortcuts #
+    if ($PrismMode -eq 'portable') {
+        Set-Shortcuts
+    }
 
     Say "Done. Shortcuts are in: $Root"
     Say "The game instance is in: $InstanceDir"

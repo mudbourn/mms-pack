@@ -148,6 +148,67 @@ download() {
     mkdir -p "$GAME_DIR"
 # END Prism Choice #
 
+# Shortcuts #
+    make_app() {
+        APP="$ROOT/$1.app"
+        rm -rf "$APP"
+        mkdir -p "$APP/Contents/MacOS"
+        cat > "$APP/Contents/Info.plist" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>run</string>
+    <key>CFBundleIdentifier</key>
+    <string>info.mudbourn.mmslive.$2</string>
+    <key>CFBundleName</key>
+    <string>$1</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+</dict>
+</plist>
+EOF
+        cat > "$APP/Contents/MacOS/run" <<EOF
+#!/bin/bash
+open -n -a "$PRISM_APP" --args --dir "$DATA" $3
+EOF
+        chmod +x "$APP/Contents/MacOS/run"
+        # The icon is cosmetic: a failed download leaves the default app icon.
+        ICON_URL="$(cfg "icons.$2.mac" 2>/dev/null || true)"
+        if [ -n "$ICON_URL" ]; then
+            mkdir -p "$APP/Contents/Resources"
+            curl -fsSL "$ICON_URL" -o "$APP/Contents/Resources/AppIcon.icns" || true
+        fi
+        xattr -dr com.apple.quarantine "$APP" 2>/dev/null || true
+    }
+
+    make_shortcuts() {
+        i=0
+        while LINK_NAME="$(cfg "links.$i.name" 2>/dev/null)"; do
+            LINK_TARGET="$GAME_DIR/$(cfg "links.$i.path")"
+            mkdir -p "$LINK_TARGET"
+            if [ -L "$ROOT/$LINK_NAME" ] || [ ! -e "$ROOT/$LINK_NAME" ]; then
+                ln -sfn "$LINK_TARGET" "$ROOT/$LINK_NAME"
+            fi
+            i=$((i + 1))
+        done
+
+        rm -f "$ROOT/Play $INSTANCE_NAME.command" "$ROOT/Open Launcher.command"
+        make_app "Play $INSTANCE_NAME" play "--launch \"$INSTANCE_ID\" --server \"$SERVER\""
+        make_app "Open Launcher" open "--show \"$INSTANCE_ID\""
+        touch "$ROOT/Play $INSTANCE_NAME.app" "$ROOT/Open Launcher.app"
+    }
+
+    # An existing Prism needs no download, so the folder is usable even if a later step stops.
+    if [ "$PRISM_MODE" = existing ]; then
+        PRISM_APP="$EXISTING_APP"
+        make_shortcuts
+    fi
+# END Shortcuts #
+
 # Java #
     say "Checking Java $(cfg java.feature) (Temurin)"
     JAVA_API="https://api.adoptium.net/v3/assets/latest/$(cfg java.feature)/hotspot?os=mac&architecture=$ARCH&image_type=$(cfg java.imageType)&vendor=$(cfg java.vendor)"
@@ -169,7 +230,6 @@ download() {
 # Prism #
     if [ "$PRISM_MODE" = existing ]; then
         say "Using your Prism Launcher at $EXISTING_APP"
-        PRISM_APP="$EXISTING_APP"
     else
         say "Checking Prism Launcher"
         PRISM_REPO="$(cfg prism.repo)"
@@ -280,58 +340,9 @@ EOF
     curl -fsSL "$INSTALLER_URL" -o "$GAME_DIR/packwiz-installer.jar" || fail "could not download packwiz-installer"
 # END Instance #
 
-# Shortcuts #
-    i=0
-    while LINK_NAME="$(cfg "links.$i.name" 2>/dev/null)"; do
-        LINK_TARGET="$GAME_DIR/$(cfg "links.$i.path")"
-        mkdir -p "$LINK_TARGET"
-        if [ -L "$ROOT/$LINK_NAME" ] || [ ! -e "$ROOT/$LINK_NAME" ]; then
-            ln -sfn "$LINK_TARGET" "$ROOT/$LINK_NAME"
-        fi
-        i=$((i + 1))
-    done
-
-    make_app() {
-        APP="$ROOT/$1.app"
-        rm -rf "$APP"
-        mkdir -p "$APP/Contents/MacOS"
-        cat > "$APP/Contents/Info.plist" <<EOF
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-    <key>CFBundleExecutable</key>
-    <string>run</string>
-    <key>CFBundleIdentifier</key>
-    <string>info.mudbourn.mmslive.$2</string>
-    <key>CFBundleName</key>
-    <string>$1</string>
-    <key>CFBundlePackageType</key>
-    <string>APPL</string>
-    <key>CFBundleIconFile</key>
-    <string>AppIcon</string>
-</dict>
-</plist>
-EOF
-        cat > "$APP/Contents/MacOS/run" <<EOF
-#!/bin/bash
-open -n -a "$PRISM_APP" --args --dir "$DATA" $3
-EOF
-        chmod +x "$APP/Contents/MacOS/run"
-        # The icon is cosmetic: a failed download leaves the default app icon.
-        ICON_URL="$(cfg "icons.$2.mac" 2>/dev/null || true)"
-        if [ -n "$ICON_URL" ]; then
-            mkdir -p "$APP/Contents/Resources"
-            curl -fsSL "$ICON_URL" -o "$APP/Contents/Resources/AppIcon.icns" || true
-        fi
-        xattr -dr com.apple.quarantine "$APP" 2>/dev/null || true
-    }
-
-    rm -f "$ROOT/Play $INSTANCE_NAME.command" "$ROOT/Open Launcher.command"
-    make_app "Play $INSTANCE_NAME" play "--launch \"$INSTANCE_ID\" --server \"$SERVER\""
-    make_app "Open Launcher" open "--show \"$INSTANCE_ID\""
-    touch "$ROOT/Play $INSTANCE_NAME.app" "$ROOT/Open Launcher.app"
-# END Shortcuts #
+if [ "$PRISM_MODE" != existing ]; then
+    make_shortcuts
+fi
 
 say "Done. Shortcuts are in: $ROOT"
 say "The $INSTANCE_NAME instance is in: $INSTANCE_DIR"
