@@ -3243,6 +3243,11 @@ hash = "26fe12a2b6ac1ac9fc0de6dd787749df09f2b5986efef23beacf59c197f75148"
 metafile = true
 
 [[files]]
+file = "mods/mms-gameplay.pw.toml"
+hash = "b29a923795e64ce82562516176caf2f2512406b1a2183f14a774ff434275cd2f"
+metafile = true
+
+[[files]]
 file = "mods/mms-jobs.pw.toml"
 hash = "d5017c1a50e0fb6607aac8e532f443c85f0b36da188376012b0cb7f2c0fc4594"
 metafile = true
@@ -3284,7 +3289,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-tweaks.pw.toml"
-hash = "6dde9e53187048c34f65c0b4901e8c80f2b32a88f9e9ab0c5f2ecb679eb6622c"
+hash = "64d0759433881226dfb91eede1f9f6ece8d77c04cfe217241acf2d8f723014d2"
 metafile = true
 
 [[files]]

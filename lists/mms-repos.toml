@@ -40,6 +40,7 @@ mms-arsenal                  = { role = "mod" }
 mms-dungeons                 = { role = "mod" }
 mms-perf                     = { role = "mod" }
 mms-restrict                 = { role = "mod" }
+mms-gameplay                 = { role = "mod" }
 mms-tweaks                   = { role = "mod" }
 mms-uproot                   = { role = "mod" }
 # absolutrevive-26.3 is not released on its own: mms-tweaks embeds its jar (libs/absolutrevive-*.jar).
