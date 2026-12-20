@@ -429,6 +429,60 @@
                     "count": 9
                 }
             }
+        },
+        {
+            "name": "nekoma-dye-colours",
+            "match": [
+                "nekomasfixed:amber_*",
+                "nekomasfixed:aqua_*",
+                "nekomasfixed:indigo_*",
+                "nekomasfixed:maroon_*"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "the four extra dye colours from Nekoma's Fixed need compat across every dyeable block in the pack"
+        },
+        {
+            "name": "friendsandfoes-replaced-mobs",
+            "match": [
+                "friendsandfoes:moobloom_spawn_egg",
+                "friendsandfoes:wildfire_spawn_egg",
+                "friendsandfoes:wildfire_crown",
+                "friendsandfoes:wildfire_crown_fragment",
+                "friendsandfoes:iceologer_spawn_egg"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "the Moobloom and Wildfire come from Nekoma's Fixed, and Frostiful's Frostologer covers the Iceologer"
+        },
+        {
+            "name": "vanilla-26.4-duplicates",
+            "match": [
+                "frostiful:packed_snow_bricks",
+                "frostiful:packed_snow_brick_slab",
+                "frostiful:packed_snow_brick_stairs",
+                "frostiful:packed_snow_brick_wall",
+                "frostiful:cut_packed_ice",
+                "frostiful:cut_packed_ice_slab",
+                "frostiful:cut_packed_ice_stairs",
+                "frostiful:cut_packed_ice_wall",
+                "frostiful:brittle_ice",
+                "undergroundworlds:ice_bricks",
+                "undergroundworlds:ice_brick_slab",
+                "undergroundworlds:ice_brick_stairs",
+                "undergroundworlds:ice_brick_wall"
+            ],
+            "layers": [
+                "obtain",
+                "hide"
+            ],
+            "reason": "Deep Freeze (26.4) adds snow bricks, packed ice bricks and brittle ice natively"
         }
     ]
 }

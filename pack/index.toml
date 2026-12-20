@@ -1146,7 +1146,7 @@ hash = "647ad92f7bdc5e0ccef37d6e7386b08f2a19715b77742202f2f9048fb14e0dec"
 
 [[files]]
 file = "config/friendsandfoes.json"
-hash = "67e7e8f8fe18603a4d3d0df3f3957df23f9ca8559370aab276d0bb220176a333"
+hash = "1c8b99513d39cee15bf4cf0c54ea1c705482f693e890ec47c3083b1b294c1daa"
 
 [[files]]
 file = "config/frostiful.json"
@@ -1528,7 +1528,7 @@ hash = "62e27d531ebb30645777bbd7804645b6c27255c6959df1a9458b9f80364282a1"
 
 [[files]]
 file = "config/mms-restrict.json"
-hash = "fda5d75ad1c02eb9c6c477243f9ae17798c0a312a3e7703de7396e069d8512ec"
+hash = "61b5adb92ab420a738378a6007796916c1233db873f81ac077cd1852b3dd2db9"
 
 [[files]]
 file = "config/mms_arsenal.json"
@@ -3207,6 +3207,21 @@ hash = "85d114ab8b4bcecfcceba65d4447c7c3f29a0628c24240362307567dd063f49c"
 metafile = true
 
 [[files]]
+file = "mods/naturalist-x-farmers-delight-compat.pw.toml"
+hash = "948e4d76d9f62ce2789accf2304089e4e4f3beacd51353f8ec08a73948c77b14"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "15e7405fb9ffa10e8b64234e41ab5031a0ea3c20625aeac25e23334c8f1307c0"
+metafile = true
+
+[[files]]
+file = "mods/nekomas-fixed.pw.toml"
+hash = "8305f5d184f1bc0e0733ee8331176c075c8d918ec13b16230156093eccbe5282"
+metafile = true
+
+[[files]]
 file = "mods/nemos-blooming-blossom.pw.toml"
 hash = "10bc0e9e3e1747bc61bcef4c4b651cea81f47cc7eae11c35df47b59357ee8fef"
 metafile = true
@@ -3608,11 +3623,6 @@ metafile = true
 [[files]]
 file = "mods/vmp-fabric.pw.toml"
 hash = "d9d97625ca8e65c474f373012b72c02dc6b8bce909d5acc91561bc4e3d0cb705"
-metafile = true
-
-[[files]]
-file = "mods/waddles.pw.toml"
-hash = "f0eb610bd3f6d8d119e7870e930a59a246f28f83341bf79bd1c553c8fd60bf8e"
 metafile = true
 
 [[files]]

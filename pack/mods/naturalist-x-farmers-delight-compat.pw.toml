@@ -1,0 +1,13 @@
+name = "Naturalist x Farmer's Delight Compat"
+filename = "naturalist-farmers-delight-compat-1.1.2-fabric-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "52758c527b286bebd9f7bc89bfeeb184a84e5008"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9427864
+project-id = 1750181

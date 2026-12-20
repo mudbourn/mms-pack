@@ -1,0 +1,13 @@
+name = "Nekoma's Fixed"
+filename = "nekomasfixed-0.5.5-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/M5tLRhSi/versions/65ecxyW2/nekomasfixed-0.5.5-26.3.jar"
+hash-format = "sha512"
+hash = "430a651e93e529b7405c2aa436a698d389c06b4e1564e43ebf4ef99acf80010d0c6665bbc57f9d485e824743e6bf1f0986d0e34c4bbbb171a469293f2f73ae82"
+
+[update]
+[update.modrinth]
+mod-id = "M5tLRhSi"
+version = "65ecxyW2"
