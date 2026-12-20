@@ -3254,7 +3254,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-metro.pw.toml"
-hash = "d6af7861b8fe701c44fb3ee6ac61341b972ffa8cbe6a7c842b1dd247ad5b6be9"
+hash = "35e37588fb9fc97d72caecd2644ced7dac70de566b622647db2d6e65094cda89"
 metafile = true
 
 [[files]]
