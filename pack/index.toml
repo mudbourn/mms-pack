@@ -3073,7 +3073,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-arsenal.pw.toml"
-hash = "3a734d288f8e1792c25e63002f010bcba128468ff46a021e05f9b35f98e7aa2a"
+hash = "dfa2d67940b5204c1c07ae97907df6b02afdf3b5bce983274e4b71c39be84be6"
 metafile = true
 
 [[files]]
@@ -3083,7 +3083,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "4b008c83a9834ff3f5466014868a44d6abd4dd4282befa01174742cf3d196a3b"
+hash = "4a5ba1917a850adf75cada195161d2fb40cc0da8895b175675aea27534200add"
 metafile = true
 
 [[files]]
@@ -3093,7 +3093,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "b29a923795e64ce82562516176caf2f2512406b1a2183f14a774ff434275cd2f"
+hash = "da3756807c3cdf8a6dc623bb0f04de59a4150d3d386d8f0281ffa24954b40119"
 metafile = true
 
 [[files]]
@@ -3103,7 +3103,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-metro.pw.toml"
-hash = "35e37588fb9fc97d72caecd2644ced7dac70de566b622647db2d6e65094cda89"
+hash = "9f14eaef23373f594f8384c80524f78e284f6d42db390c90fa8b258b54e08222"
 metafile = true
 
 [[files]]
@@ -3113,7 +3113,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "2290b67fab5668ccb081043bd9cd0cd4e7070418e728c8645e7f7409a3d5c1aa"
+hash = "92bd859d9ea7c525c88c8e37a1c165ec2242984a9a2bd5040c0624987bcfc24b"
 metafile = true
 
 [[files]]
@@ -3138,7 +3138,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-tweaks.pw.toml"
-hash = "64d0759433881226dfb91eede1f9f6ece8d77c04cfe217241acf2d8f723014d2"
+hash = "9e27b676f1441902c8cd56c9210f5a62df90ddaf53abe0e893a3b4097dcb8f4f"
 metafile = true
 
 [[files]]
@@ -3153,7 +3153,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "ffbc5aa30600a0c2427f0281b7cc79277c66de2d941255d2129b7b905471796b"
+hash = "16bbb4a5a6f4ad66b57e045cefdfa9c1d9ccefc69d0e2fcaa9dae878c6c4758b"
 metafile = true
 
 [[files]]

@@ -1,15 +1,15 @@
 name = "mms-dungeons"
-filename = "mms-dungeons-1.4.2.jar"
+filename = "mms-dungeons-1.4.3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-dungeons/releases/download/v1.4.2/mms-dungeons-1.4.2.jar"
+url = "https://github.com/mudbourn/mms-dungeons/releases/download/v1.4.3/mms-dungeons-1.4.3.jar"
 hash-format = "sha256"
-hash = "2f2381d5995ca76d1f298c2f193dca6276603f3cdf304bd43c45a44d5c0460a7"
+hash = "199a83235437a30738fb795efa3d3249aaaa8d505ec14911a6557e42b776af82"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-dungeons"
-tag = "v1.4.2"
+tag = "v1.4.3"
