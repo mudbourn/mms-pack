@@ -1,15 +1,15 @@
 name = "mms-jobs"
-filename = "mms-jobs-0.5.6.jar"
+filename = "mms-jobs-0.5.7.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-jobs/releases/download/v0.5.6/mms-jobs-0.5.6.jar"
+url = "https://github.com/mudbourn/mms-jobs/releases/download/v0.5.7/mms-jobs-0.5.7.jar"
 hash-format = "sha256"
-hash = "59fa2dc69b9aa3a74ffe4fca389116dadc373be8f0e36c3b194134eccfeb84d1"
+hash = "bfd8d481e5167f624b74497bd36096d376186d8701db11efbdaa0fb33b26a208"
 
 [update]
 [update.github]
 branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-jobs"
-tag = "v0.5.6"
+tag = "v0.5.7"

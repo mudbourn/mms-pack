@@ -3098,12 +3098,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "b939a3d9fa4483b756e859131a0c3080aab9946be57aa1055f9d00654abc7d3c"
+hash = "b7ccf44cf1f84181597a9c8a7ee8d22ace9326ee34585b24eb1c32454c05ded9"
 metafile = true
 
 [[files]]
 file = "mods/mms-jobs.pw.toml"
-hash = "f439e3c5be1714d969c84bf6dd60dfe4ec4377c2e74ee9bddc20c7506a6fba0b"
+hash = "b4b7470f0019b5bf2aba50228c33d365e934d050e8c060af1244f4b8c931b8b2"
 metafile = true
 
 [[files]]
