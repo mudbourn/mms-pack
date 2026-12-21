@@ -4,11 +4,14 @@ import java.util.zip.ZipFile
 
 def devSiblingRoot = providers.gradleProperty("mmsSiblingRoot").getOrElse("..")
 def devInstance = file(providers.gradleProperty("mmsDevInstance").getOrElse("${devSiblingRoot}/../PrismLauncher/instances/mms-live/minecraft"))
+def mainModDir = file("run/mods")
 def devModDirs = [
-    "run/mods",
-    "run/alice/mods",
-    "run/bob/mods"
+    mainModDir,
+    file("run/alice/mods"),
+    file("run/bob/mods")
 ]
+def runConfig = file("run/config")
+def runOptions = file("run/options.txt")
 def ownModFile = file("src/main/resources/fabric.mod.json")
 
 def readModId = { File jar ->
@@ -33,8 +36,7 @@ def readModId = { File jar ->
 
 tasks.register("clearDevMods") {
     doLast {
-        devModDirs.each { dir ->
-            def folder = file(dir)
+        devModDirs.each { folder ->
             if (!folder.isDirectory()) {
                 return
             }
@@ -49,6 +51,7 @@ tasks.register("clearDevMods") {
 
 tasks.register("syncDevMods") {
     dependsOn "clearDevMods"
+    def runtimeClasspath = sourceSets.main.runtimeClasspath
     doLast {
         def instanceMods = new File(devInstance, "mods")
         if (!instanceMods.isDirectory()) {
@@ -63,15 +66,14 @@ tasks.register("syncDevMods") {
                 instanceIds << id
             }
         }
-        sourceSets.main.runtimeClasspath.files.each { entry ->
+        runtimeClasspath.files.each { entry ->
             def id = readModId(entry)
             if (id != null) {
                 provided << id
             }
         }
-        devModDirs.each { dir ->
-            def folder = file(dir)
-            if (dir != "run/mods" && !folder.isDirectory()) {
+        devModDirs.each { folder ->
+            if (folder != mainModDir && !folder.isDirectory()) {
                 return
             }
             folder.mkdirs()
@@ -100,26 +102,28 @@ tasks.register("syncDevMods") {
             }
         }
         def instanceConfig = new File(devInstance, "config")
-        def runConfig = file("run/config")
         def ownConfig = { String path ->
             def name = path.tokenize("/").first().replace("-", "_").replaceFirst(/\.[^.]*$/, "")
             return name == ownId.replace("-", "_") || name.startsWith("${ownId.replace("-", "_")}_")
         }
         if (instanceConfig.isDirectory()) {
-            project.fileTree(instanceConfig).visit { detail ->
-                def target = new File(runConfig, detail.relativePath.pathString)
-                if (detail.directory) {
+            instanceConfig.eachFileRecurse { source ->
+                def path = instanceConfig.toPath().relativize(source.toPath()).toString()
+                def target = new File(runConfig, path)
+                if (source.isDirectory()) {
                     target.mkdirs()
-                } else if (!target.exists() || !ownConfig(detail.relativePath.pathString)) {
+                } else if (source.name != ".DS_Store" && (!target.exists() || !ownConfig(path))) {
                     target.delete()
                     target.parentFile.mkdirs()
-                    detail.copyTo(target)
+                    Files.copy(
+                        source.toPath(),
+                        target.toPath()
+                    )
                 }
             }
         }
         def instanceOptions = new File(devInstance, "options.txt")
         if (instanceOptions.isFile()) {
-            def runOptions = file("run/options.txt")
             runOptions.parentFile.mkdirs()
             runOptions.bytes = instanceOptions.bytes
         }
