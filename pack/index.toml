@@ -2502,6 +2502,11 @@ hash = "bbe623f04d073f08b483c4539c97c86e68a9e5e32899acf68b996c8d0aab77cd"
 metafile = true
 
 [[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "1902870887f8aa75b3b1880bc7295d10312265dac408d361aad6019f2cb56872"
+metafile = true
+
+[[files]]
 file = "mods/better-block-entities.pw.toml"
 hash = "5e7a8a550f9e143b502c46aaeb13c02ea4ab60195cf0afe4a3480730a6815ee7"
 metafile = true
