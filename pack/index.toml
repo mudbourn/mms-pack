@@ -1528,7 +1528,7 @@ hash = "62e27d531ebb30645777bbd7804645b6c27255c6959df1a9458b9f80364282a1"
 
 [[files]]
 file = "config/mms-restrict.json"
-hash = "0ca08724855f3e610e2c4c846105b4c6c03b4983285d01f2c18cbf2a35fafbc9"
+hash = "b3e7eb729effececc289809ce733c5b217bb76a44eb9d8d5b01d850c03d2f79c"
 
 [[files]]
 file = "config/mms_arsenal.json"
@@ -3098,7 +3098,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "b7ccf44cf1f84181597a9c8a7ee8d22ace9326ee34585b24eb1c32454c05ded9"
+hash = "8a00ce5cfb906d0919e138843135c53686c5362d25e254093aa206409a5d2857"
 metafile = true
 
 [[files]]
@@ -3108,7 +3108,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-metro.pw.toml"
-hash = "8a94cc67e73075b1be75e2973071f66c48f0015fbda0404fe0fda7613e5fcb4e"
+hash = "77a1dce483eaa8cd92d5ce46574d45614301c2ebc3efee055f2d19a7be714601"
 metafile = true
 
 [[files]]
@@ -3158,7 +3158,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "c495d37b97c1a37b5fbf319a11af703a997f8d1126debb5884633e20b43b69ca"
+hash = "4ddb1a39c8b04e3bfebd7bb3ca5a69545fcf4afdce155dfcf44539e0831555fc"
 metafile = true
 
 [[files]]
