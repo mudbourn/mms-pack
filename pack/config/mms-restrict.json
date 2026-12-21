@@ -446,6 +446,108 @@
             "reason": "the four extra dye colours from Nekoma's Fixed need compat across every dyeable block in the pack"
         },
         {
+            "name": "nekoma-wood-and-logs",
+            "match": [
+                "nekomasfixed:baobab_*",
+                "nekomasfixed:stripped_baobab_*",
+                "nekomasfixed:big_baobab_boat",
+                "nekomasfixed:huge_baobab_boat",
+                "nekomasfixed:hollow_*",
+                "nekomasfixed:stripped_hollow_*"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "Nekoma's Fixed adds a whole wood set and a hollow version of every log, which need compat across the pack"
+        },
+        {
+            "name": "nekoma-colour-sets",
+            "match": [
+                "nekomasfixed:*_bricks",
+                "nekomasfixed:*_brick_slab",
+                "nekomasfixed:*_brick_stairs",
+                "nekomasfixed:*_brick_wall",
+                "nekomasfixed:*_spotted_wool*",
+                "nekomasfixed:*_spotted_carpet",
+                "nekomasfixed:*_dyed_brush",
+                "nekomasfixed:*_froglight"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "block sets repeated in every dye colour need compat across the pack"
+        },
+        {
+            "name": "nekoma-stacked-cakes",
+            "match": [
+                "nekomasfixed:*_cake"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "the vanilla cake stays and the stackable ones go"
+        },
+        {
+            "name": "nekoma-duplicate-gear",
+            "match": [
+                "nekomasfixed:*_sickle",
+                "nekomasfixed:slingshot",
+                "nekomasfixed:turtle_chestplate",
+                "nekomasfixed:turtle_leggings",
+                "nekomasfixed:turtle_boots",
+                "nekomasfixed:target_dummy",
+                "nekomasfixed:rope"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "other mods in the pack already cover this gear"
+        },
+        {
+            "name": "nekoma-duplicate-mobs",
+            "match": [
+                "nekomasfixed:rime_spawn_egg",
+                "nekomasfixed:drenched_spawn_egg"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "Variants and Ventures already has the frozen zombie and the drowned skeleton"
+        },
+        {
+            "name": "nekoma-worldgen",
+            "match": [
+                "nekomasfixed:baobab",
+                "nekomasfixed:rime",
+                "nekomasfixed:drenched"
+            ],
+            "layers": [
+                "worldgen"
+            ],
+            "reason": "the baobab tree and the two duplicate mobs do not generate or spawn"
+        },
+        {
+            "name": "nekoma-leftover-recipes",
+            "recipes": [
+                "nekomasfixed:dye_*_cushion",
+                "nekomasfixed:*_from_hollow_log"
+            ],
+            "layers": [
+                "obtain"
+            ],
+            "reason": "these only exist to use up restricted items"
+        },
+        {
             "name": "friendsandfoes-replaced-mobs",
             "match": [
                 "friendsandfoes:moobloom_spawn_egg",
