@@ -3148,7 +3148,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-uproot.pw.toml"
-hash = "079553ec5fc4665dc840458cb1c9544cd4e5cb74446f91c7a2fc9e8cc54e53bd"
+hash = "debebf9f160960fa6e30e89bc41f0322766e025a9f9fe5cc1ece276c810022ad"
 metafile = true
 
 [[files]]
