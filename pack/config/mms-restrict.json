@@ -494,10 +494,28 @@
             "reason": "the vanilla cake stays and the stackable ones go"
         },
         {
+            "name": "slingshot-merged",
+            "match": [
+                "nekomasfixed:slingshot"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "use",
+                "sweep"
+            ],
+            "refunds": {
+                "nekomasfixed:slingshot": {
+                    "item": "expanded_weaponry:slingshot",
+                    "count": 1
+                }
+            },
+            "reason": "merged into the Expanded Weaponry slingshot"
+        },
+        {
             "name": "nekoma-duplicate-gear",
             "match": [
                 "nekomasfixed:*_sickle",
-                "nekomasfixed:slingshot",
                 "nekomasfixed:turtle_chestplate",
                 "nekomasfixed:turtle_leggings",
                 "nekomasfixed:turtle_boots",
