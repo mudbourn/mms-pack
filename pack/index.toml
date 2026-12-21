@@ -3093,7 +3093,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "8f9f9be98abc77f1308790b782329b29bb9f3c8ced5569c4f2ae02eb04675917"
+hash = "b939a3d9fa4483b756e859131a0c3080aab9946be57aa1055f9d00654abc7d3c"
 metafile = true
 
 [[files]]
@@ -3108,7 +3108,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "8061612d161de72565e116d0d862a2980145899cdf25636496b9bb86faef7d36"
+hash = "aad375d3b5d367875ada7b419fef14c66e1ab0c4220df33839c7e6a5fefb31a6"
 metafile = true
 
 [[files]]
@@ -3128,7 +3128,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-restrict.pw.toml"
-hash = "d9b420ef3f3b87eecd896d5f7a426cdcd086e38b0066f46b9f85a73decd4f5b5"
+hash = "7479cf98e52fb942f198d35c44c324c09c75c41c3dcd76f0e26e6d6c5ba5505a"
 metafile = true
 
 [[files]]
@@ -3143,7 +3143,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-uproot.pw.toml"
-hash = "cb111bfe9fd6e7970b50ead0ac57efea24d50326efa51373c539ed1806e2b737"
+hash = "079553ec5fc4665dc840458cb1c9544cd4e5cb74446f91c7a2fc9e8cc54e53bd"
 metafile = true
 
 [[files]]

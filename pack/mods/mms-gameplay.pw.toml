@@ -1,15 +1,15 @@
 name = "mms-gameplay"
-filename = "mms-gameplay-0.1.2.jar"
+filename = "mms-gameplay-0.1.3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-gameplay/releases/download/v0.1.2/mms-gameplay-0.1.2.jar"
+url = "https://github.com/mudbourn/mms-gameplay/releases/download/v0.1.3/mms-gameplay-0.1.3.jar"
 hash-format = "sha256"
-hash = "f03408e6941b0c2ddea31cb1971487f0ae985c4458af2abc52281d048f303534"
+hash = "f686d198989893215f2ea807c35c0f802294e1f1448fd9acdcc529f5b03f3814"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-gameplay"
-tag = "v0.1.2"
+tag = "v0.1.3"
