@@ -1,15 +1,15 @@
 name = "mms-combat"
-filename = "mms-combat-0.6.0.jar"
+filename = "mms-combat-0.6.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-combat/releases/download/v0.6.0/mms-combat-0.6.0.jar"
+url = "https://github.com/mudbourn/mms-combat/releases/download/v0.6.1/mms-combat-0.6.1.jar"
 hash-format = "sha256"
-hash = "9e33c58e977b8e32d462a4e6c36096a54411fea3f3990e307cb83c96f08e2b66"
+hash = "4532e51cb688fb3e0122ca5dd460a41123b96ccb031525e433e64ca46ef6632f"
 
 [update]
 [update.github]
 branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-combat"
-tag = "v0.6.0"
+tag = "v0.6.1"

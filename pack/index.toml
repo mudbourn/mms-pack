@@ -3078,17 +3078,17 @@ metafile = true
 
 [[files]]
 file = "mods/mms-arsenal.pw.toml"
-hash = "dfa2d67940b5204c1c07ae97907df6b02afdf3b5bce983274e4b71c39be84be6"
+hash = "fbceb561f9a1ae02efb88354d326f876aead8e0d1cc78d04af01820ae6948078"
 metafile = true
 
 [[files]]
 file = "mods/mms-combat.pw.toml"
-hash = "3369173f8dcede9bd1b85e5ca5a6ea0914200c70f031b3f0c65e8b94862f4727"
+hash = "de82e75e37bcbc0aa50cbf770a12824808ca31b0622b268265608ea51c59d83a"
 metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "4a5ba1917a850adf75cada195161d2fb40cc0da8895b175675aea27534200add"
+hash = "41922adad0103f8d9f0c044c733d7a770bc1ce9316bc5e8f429ed7003640ab9f"
 metafile = true
 
 [[files]]
@@ -3098,7 +3098,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "8a00ce5cfb906d0919e138843135c53686c5362d25e254093aa206409a5d2857"
+hash = "a9524e33928890e66cd521ff89c801b6a9f011863d76b7ddce19222d9c1f1f7f"
 metafile = true
 
 [[files]]
@@ -3118,7 +3118,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "b6b1660c740e4a8cff5051e5d23169ebd9fe245318893e6f52c29000085ff8f2"
+hash = "25c06a4355ee59022c546a94cf838a027d32d924a31126d472d354b31ba5645d"
 metafile = true
 
 [[files]]
@@ -3158,7 +3158,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "4ddb1a39c8b04e3bfebd7bb3ca5a69545fcf4afdce155dfcf44539e0831555fc"
+hash = "4727ddee8bf6091fef3ef2624ecc5b3f61fb47430a1c7d1b6b84000ccec4cbad"
 metafile = true
 
 [[files]]
