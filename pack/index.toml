@@ -1217,6 +1217,10 @@ file = "config/guardvillagers.json"
 hash = "ac52c006fd20536a658ec69a0aa52348973520e4df1da4d3fb0cdf44e31a0215"
 
 [[files]]
+file = "config/horseman-common.toml"
+hash = "35b2b2ddf5cec6ba188b86580c3bc42c3bf8d685f2fe78b6265a42917358734f"
+
+[[files]]
 file = "config/hwr.json5"
 hash = "2e11f1b6cad4e55219a666cc03ab58f9b3afd56f8ab39af5d6b7d32abde0f9b6"
 
@@ -2909,6 +2913,11 @@ metafile = true
 [[files]]
 file = "mods/guard-villagers-(fabricquilt).pw.toml"
 hash = "ed5c11155938cc32f74517ac00f5a0678e3004cdb03ee3ccb06bec4ad618796b"
+metafile = true
+
+[[files]]
+file = "mods/horseman.pw.toml"
+hash = "4d330bed4128661660029cd7ac7bd61cca75faa1bf9dedda9f8b23eb9f85568e"
 metafile = true
 
 [[files]]
