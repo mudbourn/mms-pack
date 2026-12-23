@@ -405,28 +405,28 @@
             "reason": "Rustic Delight seed bag blocks are replaced by the compat seed bags",
             "refunds": {
                 "rusticdelight:bell_pepper_seeds_bag": {
-                    "item": "rusticdelight:bell_pepper_seeds",
-                    "count": 9
+                    "item": "mms_compat:bell_pepper_seeds_bag",
+                    "count": 1
                 },
                 "rusticdelight:dark_bell_pepper_seeds_bag": {
-                    "item": "rusticdelight:dark_bell_pepper_seeds",
-                    "count": 9
+                    "item": "mms_compat:dark_bell_pepper_seeds_bag",
+                    "count": 1
                 },
                 "rusticdelight:pale_bell_pepper_seeds_bag": {
-                    "item": "rusticdelight:pale_bell_pepper_seeds",
-                    "count": 9
+                    "item": "mms_compat:pale_bell_pepper_seeds_bag",
+                    "count": 1
                 },
                 "rusticdelight:cotton_seeds_bag": {
-                    "item": "rusticdelight:cotton_seeds",
-                    "count": 9
+                    "item": "mms_compat:cotton_seeds_bag",
+                    "count": 1
                 },
                 "rusticdelight:coffee_beans_bag": {
-                    "item": "rusticdelight:coffee_beans",
-                    "count": 9
+                    "item": "mms_compat:coffee_beans_bag",
+                    "count": 1
                 },
                 "rusticdelight:roasted_coffee_beans_bag": {
-                    "item": "rusticdelight:roasted_coffee_beans",
-                    "count": 9
+                    "item": "mms_compat:roasted_coffee_beans_bag",
+                    "count": 1
                 }
             }
         },
