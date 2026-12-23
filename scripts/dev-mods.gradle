@@ -11,7 +11,11 @@ def devModDirs = [
     file("run/bob/mods")
 ]
 def runConfig = file("run/config")
-def runOptions = file("run/options.txt")
+def sharedEntries = [
+    "options.txt",
+    "resourcepacks",
+    "screenshots"
+]
 def ownModFile = file("src/main/resources/fabric.mod.json")
 
 def readModId = { File jar ->
@@ -36,12 +40,17 @@ def readModId = { File jar ->
 
 tasks.register("clearDevMods") {
     doLast {
+        def instanceMods = new File(devInstance, "mods").canonicalFile
         devModDirs.each { folder ->
             if (!folder.isDirectory()) {
                 return
             }
+            if (folder.canonicalFile == instanceMods) {
+                throw new GradleException("Dev mods folder is the instance mods folder: ${folder}")
+            }
             folder.listFiles().each { entry ->
-                if (Files.isSymbolicLink(entry.toPath())) {
+                def staleJar = entry.name.endsWith(".jar") && !entry.name.endsWith("-local.jar")
+                if (staleJar || Files.isSymbolicLink(entry.toPath())) {
                     Files.delete(entry.toPath())
                 }
             }
@@ -122,10 +131,16 @@ tasks.register("syncDevMods") {
                 }
             }
         }
-        def instanceOptions = new File(devInstance, "options.txt")
-        if (instanceOptions.isFile()) {
-            runOptions.parentFile.mkdirs()
-            runOptions.bytes = instanceOptions.bytes
+        sharedEntries.each { name ->
+            def source = new File(devInstance, name)
+            def target = file("run/${name}")
+            if (source.exists() && target.canonicalFile != source.canonicalFile) {
+                Files.deleteIfExists(target.toPath())
+                Files.createSymbolicLink(
+                    target.toPath(),
+                    source.toPath().toRealPath()
+                )
+            }
         }
     }
 }
