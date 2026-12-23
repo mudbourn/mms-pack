@@ -3097,7 +3097,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "fde203e28c816939119e60a8b2c2b92e3c9e7078aae75ed02dfc12c5f531146e"
+hash = "298c688f9751544f48a0cb7f6c684495799a5d879a4ef39aa86b814102388a89"
 metafile = true
 
 [[files]]
@@ -3107,7 +3107,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "f1f4ae059fc8b415aa9419908f73515c7a892db508f8140658ee5029ddb98a49"
+hash = "18743e946603908dc943a30b42627dd9f185af12ed70affd012052297d705be7"
 metafile = true
 
 [[files]]
