@@ -3122,7 +3122,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "1f942fbf0be5e4028cf53d57f958e8c63ac5dae9f9819bd019d421148cf3d321"
+hash = "11471c9e155bd767fc9c72b1ca7faec4fc5171c51d6cbbb47c3e95412cac50be"
 metafile = true
 
 [[files]]
@@ -3147,7 +3147,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-settings.pw.toml"
-hash = "74621eedc7ae25325520b027e27fb3b4aca521412c88323ac726c1f5ee3d38b3"
+hash = "e0fb59fdc892b1a0ddf7332d8ddeecbea64e3139790cba60686519bc73c282ab"
 metafile = true
 
 [[files]]
