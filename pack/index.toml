@@ -3107,7 +3107,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "22b164d83d9a98b8d8856885ee0989537c5b29226b150bbedbb4f948621b59eb"
+hash = "44ea2097e4168480fecd5681788e7076f6c29837134dbc949d95a48512da9ba9"
 metafile = true
 
 [[files]]
@@ -3122,7 +3122,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "d67a49c22cff4a241a820a70c4f48ceff83403c2e17429bfd8c731cd256f81d6"
+hash = "1f942fbf0be5e4028cf53d57f958e8c63ac5dae9f9819bd019d421148cf3d321"
 metafile = true
 
 [[files]]
@@ -3167,7 +3167,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "5203ac72f4fd727b99120b6c068a4298d1c794706906f2babf6c7995cc92dd6e"
+hash = "16e4c178b55efc7d0d113e9416d51697b3589d87c12712020be66fa2d1731ded"
 metafile = true
 
 [[files]]
