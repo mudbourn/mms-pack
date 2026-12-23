@@ -1528,7 +1528,7 @@ hash = "62e27d531ebb30645777bbd7804645b6c27255c6959df1a9458b9f80364282a1"
 
 [[files]]
 file = "config/mms-restrict.json"
-hash = "b3e7eb729effececc289809ce733c5b217bb76a44eb9d8d5b01d850c03d2f79c"
+hash = "3aa042c9939470214c7d087d473302732e0b6aa42007d559c536caccd1442112"
 
 [[files]]
 file = "config/mms_arsenal.json"
@@ -3088,7 +3088,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "84def8c82f6ce5e57226f67d01c53267e1a822a44f98dc91c6b76335fedb9b06"
+hash = "fde203e28c816939119e60a8b2c2b92e3c9e7078aae75ed02dfc12c5f531146e"
 metafile = true
 
 [[files]]
@@ -3098,7 +3098,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "485ae9c08d447c26bbd9404819575fa9b2868f3e98419420d3ffe32c66b78c75"
+hash = "22b164d83d9a98b8d8856885ee0989537c5b29226b150bbedbb4f948621b59eb"
 metafile = true
 
 [[files]]
@@ -3113,7 +3113,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "1fdcbb41393e2f575783be1ea209900b1ccf4867293b3c3d0f318f687ab22d3f"
+hash = "d67a49c22cff4a241a820a70c4f48ceff83403c2e17429bfd8c731cd256f81d6"
 metafile = true
 
 [[files]]
@@ -3128,12 +3128,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-render-common.pw.toml"
-hash = "f5f754db44f07ea888967c44a6cf6defd487cae9f5fbbb91bee596660d94720a"
+hash = "9ac15d4255babd251d8c247f79ab3ac30d196100a41d8c93017d01f4ed1dbf39"
 metafile = true
 
 [[files]]
 file = "mods/mms-restrict.pw.toml"
-hash = "91df7f2d57ca183ed546dec77b855eabc4dbfb9201966cf5cd7f5a761a073d24"
+hash = "496eb8efadf067a4104485312ecd0dcfb10dd3a0d81f75f4679f56e9151a7afa"
 metafile = true
 
 [[files]]
@@ -3143,7 +3143,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-tweaks.pw.toml"
-hash = "3898a6e2849f6dc9b8be5d9c3a498a4b076952b910c42f578805a03c72a0c08c"
+hash = "36d4855bd04cb263ca19c329b16134d3c38816574161b8eab4153b0334c5df68"
 metafile = true
 
 [[files]]
@@ -3158,7 +3158,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "4f2f130ba11a0c87cf44b080322056f95a8b669e9871b42c5a945788ddbf593c"
+hash = "5203ac72f4fd727b99120b6c068a4298d1c794706906f2babf6c7995cc92dd6e"
 metafile = true
 
 [[files]]
