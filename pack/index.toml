@@ -3107,7 +3107,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "ed4b915e9290cca84825f3471824d212d9034ec839e531720c22920a93d0832f"
+hash = "f1f4ae059fc8b415aa9419908f73515c7a892db508f8140658ee5029ddb98a49"
 metafile = true
 
 [[files]]
@@ -3142,7 +3142,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-restrict.pw.toml"
-hash = "496eb8efadf067a4104485312ecd0dcfb10dd3a0d81f75f4679f56e9151a7afa"
+hash = "b0e0ea8e074cafe5b29a5053511908d42031ea0239257b6c471e9296506b7cb5"
 metafile = true
 
 [[files]]
