@@ -3107,7 +3107,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "86b2aa8826246e96f26c75ae5ccbaa704644064d902028f79dfb2d0f12937a46"
+hash = "13abfe81d102cdeffb3d9f8852a00467267d73f12c1c259e2682439c02ab85f6"
 metafile = true
 
 [[files]]
