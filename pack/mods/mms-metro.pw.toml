@@ -1,15 +1,15 @@
 name = "mms-metro"
-filename = "mms-metro-0.8.1.jar"
+filename = "mms-metro-0.8.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-metro/releases/download/v0.8.1/mms-metro-0.8.1.jar"
+url = "https://github.com/mudbourn/mms-metro/releases/download/v0.8.2/mms-metro-0.8.2.jar"
 hash-format = "sha256"
-hash = "2a0a0bd76139a3498f40c7cceadb72ab9f5d70adf5ba0d0b1deb547cec5315c9"
+hash = "995321fa37e8c9a09375dc6bc003343e26a4f27cca1c5665557aeb75199dbe0f"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-metro"
-tag = "v0.8.1"
+tag = "v0.8.2"

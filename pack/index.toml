@@ -1532,7 +1532,7 @@ hash = "62e27d531ebb30645777bbd7804645b6c27255c6959df1a9458b9f80364282a1"
 
 [[files]]
 file = "config/mms-restrict.json"
-hash = "3aa042c9939470214c7d087d473302732e0b6aa42007d559c536caccd1442112"
+hash = "2f7323c254a2cb9d5edfa10b9422b4527cb1c444916219138b68b2f231c1dedc"
 
 [[files]]
 file = "config/mms_arsenal.json"
@@ -1715,7 +1715,7 @@ hash = "e604a3705ca2adf9499a412afefc61fb589448de43e4652db6232f94699e3950"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "9c6d7c922081b4e8d75af660540f7fcaf980025d3ba3092700a7df19e559edc2"
+hash = "5330f34f2d24da673e8d0a24a2fddf3b6633649daab6c7a676e49cd29695de1a"
 
 [[files]]
 file = "config/origins_server.json"
@@ -3097,12 +3097,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "298c688f9751544f48a0cb7f6c684495799a5d879a4ef39aa86b814102388a89"
+hash = "03696cad43f429dbca898068503e928af7f3d706d1f25de59602c7653f6f4a9c"
 metafile = true
 
 [[files]]
 file = "mods/mms-economy.pw.toml"
-hash = "26fe12a2b6ac1ac9fc0de6dd787749df09f2b5986efef23beacf59c197f75148"
+hash = "eb0325bbd50c5db1e75f3df8562af7871d192beb243d7d6366576bc6e41d2655"
 metafile = true
 
 [[files]]
@@ -3117,12 +3117,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-metro.pw.toml"
-hash = "77a1dce483eaa8cd92d5ce46574d45614301c2ebc3efee055f2d19a7be714601"
+hash = "e11b6ced972da80bdaa596487896088dc817c9d13020db3b72a5a7a4b66270e2"
 metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "5aaed58f0581622e33e0b89183a2df86ba41c3c7290965e1fbc698cfb882ffb5"
+hash = "9d26ebd74235870ada1a4b320d6b072b1b1d23170a3e77c03510d727253007c0"
 metafile = true
 
 [[files]]
@@ -3137,22 +3137,22 @@ metafile = true
 
 [[files]]
 file = "mods/mms-render-common.pw.toml"
-hash = "9ac15d4255babd251d8c247f79ab3ac30d196100a41d8c93017d01f4ed1dbf39"
+hash = "8d94b661cfe5f00972f84f1d5b1ec6c5a78b3b201d3283709fa3070ec5cab615"
 metafile = true
 
 [[files]]
 file = "mods/mms-restrict.pw.toml"
-hash = "b0e0ea8e074cafe5b29a5053511908d42031ea0239257b6c471e9296506b7cb5"
+hash = "aedbf1ef8a6f0947a6f6ffd2419d1378d806c1a1515c7386ab79dd67ae98da92"
 metafile = true
 
 [[files]]
 file = "mods/mms-settings.pw.toml"
-hash = "e0fb59fdc892b1a0ddf7332d8ddeecbea64e3139790cba60686519bc73c282ab"
+hash = "66d574437fed36b994b2ccd821bc9ffda5eabfb3d41c3c4fbea14924e5a0f92c"
 metafile = true
 
 [[files]]
 file = "mods/mms-tweaks.pw.toml"
-hash = "36d4855bd04cb263ca19c329b16134d3c38816574161b8eab4153b0334c5df68"
+hash = "74bbcfeed3b5a6f7f2b84f8e0f05d4b11029537883ee68bea645ef5da6ec022c"
 metafile = true
 
 [[files]]
