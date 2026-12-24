@@ -603,6 +603,40 @@
                 "hide"
             ],
             "reason": "Deep Freeze (26.4) adds snow bricks, packed ice bricks and brittle ice natively"
+        },
+        {
+            "name": "dungeonz-driven",
+            "match": [
+                "dungeonz:dungeon_compass",
+                "dungeonz:dungeon_portal",
+                "dungeonz:dungeon_spawner",
+                "dungeonz:dungeon_gate"
+            ],
+            "recipes": [
+                "dungeonz:dungeon_compass"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "use",
+                "sweep"
+            ],
+            "reason": "dungeons are started through guild portals only"
+        },
+        {
+            "name": "dungeonz-worldgen",
+            "match": [
+                "dungeonz:*"
+            ],
+            "layers": [
+                "worldgen"
+            ],
+            "dimensions": [
+                "minecraft:overworld",
+                "minecraft:the_nether",
+                "minecraft:the_end"
+            ],
+            "reason": "DungeonZ dungeons are reached through guild portals only"
         }
     ]
 }
