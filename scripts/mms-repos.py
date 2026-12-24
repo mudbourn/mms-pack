@@ -150,8 +150,9 @@ def pack_entry(manifest: dict, name: str) -> dict | None:
             bm = re.search(r'^branch = "([^"]*)"', text, re.MULTILINE)
             if bm:
                 branch = bm.group(1)
+            sm = re.search(r'^side = "([^"]*)"', text, re.MULTILINE)
             return {"file": path.name, "tag": tag, "disabled": disabled,
-                    "branch": branch}
+                    "branch": branch, "side": sm.group(1) if sm else None}
     return None
 
 

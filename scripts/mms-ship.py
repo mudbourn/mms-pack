@@ -238,9 +238,11 @@ def plan_repo(manifest, name, prodmap, named, bump_specs, default_bump):
     rel = R.norm(R.latest_release(manifest, name))
     pack_tag = R.norm(pe["tag"]) if pe else None
     disabled = bool(pe and pe["disabled"])
+    client_only = bool(pe and pe["side"] == "client")
 
     row = {"name": name, "role": meta.get("role", "mod"), "src": src,
-           "prod": prod_ver, "release": rel, "action": None, "target": None,
+           "prod": prod_ver or ("client" if client_only else None),
+           "release": rel, "action": None, "target": None,
            "bump": None, "note": ""}
 
     if not rd.is_dir():
@@ -282,7 +284,9 @@ def plan_repo(manifest, name, prodmap, named, bump_specs, default_bump):
     row["target"] = target
     need_release = rel is None or R._vgt(target, rel)
     need_pack = pack_tag is None or R._vgt(target, pack_tag)
-    need_prod = prod_ver is None or R._vgt(target, prod_ver)
+    # The server sync never copies a client-only mod, so its absence there is
+    # not drift.
+    need_prod = not client_only and (prod_ver is None or R._vgt(target, prod_ver))
 
     if need_release:
         row["action"] = "RELEASE"
