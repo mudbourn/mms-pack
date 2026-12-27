@@ -3097,17 +3097,17 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "03696cad43f429dbca898068503e928af7f3d706d1f25de59602c7653f6f4a9c"
+hash = "4bc99e67ee38e81e90f3ce21640838ad6c2131040fcb1930962ed468985a2342"
 metafile = true
 
 [[files]]
 file = "mods/mms-economy.pw.toml"
-hash = "eb0325bbd50c5db1e75f3df8562af7871d192beb243d7d6366576bc6e41d2655"
+hash = "4e8e36562fbd031a1e7cdefd39fb4edb8373cdd74e99b6aba5a5d153614337db"
 metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "13abfe81d102cdeffb3d9f8852a00467267d73f12c1c259e2682439c02ab85f6"
+hash = "9455b3d9488721daa2ff50cac24b1ae5b7c83da58378fa50ca1d81b095b77c23"
 metafile = true
 
 [[files]]
