@@ -677,14 +677,6 @@ file = "config/chat_heads.json5"
 hash = "8f2a8d508af5eb3ec544f868c1af41c889d7a3a45e4606eba742232c1db6b6c4"
 
 [[files]]
-file = "config/chatanimation.json"
-hash = "fa8eebf200c797ea7f62eb932f3eee7dfa50356daccd7a5dff8017827215e8d9"
-
-[[files]]
-file = "config/chatpatches.json"
-hash = "d8b7fd0f6296038d40a3f70812eec2afc9e498284f2475119e80f67fcd656d60"
-
-[[files]]
 file = "config/chefsdelight.json"
 hash = "0fb9a58234236a11de845b02ec9167c9ce42ba2182e221f6360ca018803d466d"
 
@@ -1078,7 +1070,7 @@ hash = "62a62ce1a575fe381a62f8e8006b48ed02a7bf073fb68ee4315c7b39e80ecae1"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "c10dbb052b60a40d8526b6b93a9654d20d60147b0595893fe7201fc4257453dd"
+hash = "175b86f9c275eec33d55f668da553052badcd291e61186ccd0ed2f02e261671e"
 
 [[files]]
 file = "config/fabrishot.properties"
@@ -2591,21 +2583,6 @@ hash = "e01305bb87545e030dd787d58db19f4d7fb2f7979675518529d0d4004e5f023b"
 metafile = true
 
 [[files]]
-file = "mods/chat-heads.pw.toml"
-hash = "c63d433459a0757fccc916fc523050ab42cb2fe85990eefc9d8ed797376abdcb"
-metafile = true
-
-[[files]]
-file = "mods/chatanimation.pw.toml"
-hash = "25fb78b1df295ff5bd35dc4d9181cbfe3040f0298c7e898f2bc389395d887ccd"
-metafile = true
-
-[[files]]
-file = "mods/chatpatches.pw.toml"
-hash = "9f3567a35571cbfbc41dfd42ee986479dc0fd29c711b6897862fe557306c0c33"
-metafile = true
-
-[[files]]
 file = "mods/chefs-delight.pw.toml"
 hash = "1bb957a305e820f6d6259c7c56759a2feba2ab4d6064f71427c4ea96d2b5f8d4"
 metafile = true
@@ -3253,11 +3230,6 @@ metafile = true
 [[files]]
 file = "mods/nether-descent.pw.toml"
 hash = "0c809092f602617bf5699e60c09dba9a19dfa3d90c6320cb78a1cc2ac509b536"
-metafile = true
-
-[[files]]
-file = "mods/no-chat-reports.pw.toml"
-hash = "5703b6163c4d57419252536c5b9d59d28baf71d33474dff381f05e8229952fe4"
 metafile = true
 
 [[files]]
