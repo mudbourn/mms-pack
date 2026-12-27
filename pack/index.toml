@@ -2771,6 +2771,11 @@ hash = "769d23f88efc89fa454620d53716fe19ee090421818daffed5ba21676e874af2"
 metafile = true
 
 [[files]]
+file = "mods/dungeonz.pw.toml"
+hash = "fdea4cfc2f0493335c5336bb7410d0029135630a5c002eee507373cbf2155bc3"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "84d6a2b87db74408c8fd2fd15792bad981ffbab43e1ee96b79aabded2604141c"
 metafile = true

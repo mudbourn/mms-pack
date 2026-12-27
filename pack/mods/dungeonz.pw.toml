@@ -1,0 +1,13 @@
+name = "DungeonZ"
+filename = "dungeonz-fabric-1.4.0+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/11jwniuC/versions/mfajJkYF/dungeonz-fabric-1.4.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "d691ae3c55c573aafdfa36d7b256760735f16c8b2e5efb1043ba54f7e9b805f2f974e4996f60c71958a511ac7febb55bead46eb9435d589be035a3c3c73da1cb"
+
+[update]
+[update.modrinth]
+mod-id = "11jwniuC"
+version = "mfajJkYF"
