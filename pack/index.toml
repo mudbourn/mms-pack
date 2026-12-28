@@ -1524,7 +1524,7 @@ hash = "62e27d531ebb30645777bbd7804645b6c27255c6959df1a9458b9f80364282a1"
 
 [[files]]
 file = "config/mms-restrict.json"
-hash = "2f7323c254a2cb9d5edfa10b9422b4527cb1c444916219138b68b2f231c1dedc"
+hash = "3f55c32de8193e1e157d2af835915af94388f0e966f0825949e63902edbe90c3"
 
 [[files]]
 file = "config/mms_arsenal.json"

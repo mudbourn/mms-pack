@@ -192,6 +192,12 @@
                 "paladins:golden_claymore",
                 "paladins:diamond_claymore",
                 "paladins:netherite_claymore",
+                "paladins:ruby_claymore",
+                "paladins:aeternium_claymore",
+                "paladins:aether_claymore",
+                "paladins:ruby_great_hammer",
+                "paladins:aeternium_great_hammer",
+                "paladins:aether_great_hammer",
                 "paladins:iron_mace",
                 "paladins:golden_mace",
                 "paladins:diamond_mace",
@@ -205,6 +211,23 @@
             "reason": "duplicates existing weapons"
         },
         {
+            "name": "absent-mod-staves",
+            "match": [
+                "paladins:ruby_holy_staff",
+                "paladins:aether_holy_staff",
+                "wizards:aether_wizard_staff",
+                "wizards:staff_crystal_arcane",
+                "wizards:staff_ruby_fire",
+                "wizards:staff_smaragdant_frost"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "staves made for mods that are not in the pack"
+        },
+        {
             "name": "shield-morningstar-tiers",
             "match": [
                 "weaponsexpanded:wooden_morningstar",
@@ -214,6 +237,12 @@
                 "weaponsexpanded:diamond_morningstar",
                 "paladins:golden_kite_shield",
                 "paladins:diamond_kite_shield",
+                "paladins:ruby_kite_shield",
+                "paladins:aeternium_kite_shield",
+                "paladins:aether_kite_shield",
+                "paladins:ruby_mace",
+                "paladins:aeternium_mace",
+                "paladins:aether_mace",
                 "mms_weapons:azurite_kite_shield",
                 "mms_weapons:lunatic_kite_shield",
                 "mms_weapons:magmatic_gel_kite_shield",

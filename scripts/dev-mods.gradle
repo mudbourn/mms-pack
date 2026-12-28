@@ -38,6 +38,17 @@ def readModId = { File jar ->
     }
 }
 
+def newestBuild = { File jar ->
+    def repo = jar.name.replaceFirst(/-\d.*$/, "")
+    def builds = file("${devSiblingRoot}/${repo}/build/libs").listFiles()
+    if (!repo.startsWith("mms-") || builds == null) {
+        return jar
+    }
+    def id = readModId(jar)
+    def newest = builds.findAll { !it.name.endsWith("-sources.jar") && readModId(it) == id }.max { it.lastModified() }
+    return newest != null && newest.lastModified() > jar.lastModified() ? newest.canonicalFile : jar
+}
+
 tasks.register("clearDevMods") {
     doLast {
         def instanceMods = new File(devInstance, "mods").canonicalFile
@@ -101,11 +112,12 @@ tasks.register("syncDevMods") {
                 if (id != null && (provided.contains(id) || present.contains(id))) {
                     return
                 }
-                def link = new File(folder, jar.name)
+                def source = newestBuild(jar)
+                def link = new File(folder, source.name)
                 if (!link.exists()) {
                     Files.createSymbolicLink(
                         link.toPath(),
-                        jar.toPath()
+                        source.toPath()
                     )
                 }
             }
@@ -155,5 +167,9 @@ tasks.named("syncDevMods").configure {
 
 tasks.withType(JavaExec).matching { it.name.startsWith("run") }.configureEach {
     dependsOn "syncDevMods"
+    javaLauncher = javaToolchains.launcherFor {
+        languageVersion = JavaLanguageVersion.of(25)
+        vendor = JvmVendorSpec.ADOPTIUM
+    }
     maxHeapSize = "6G"
 }
