@@ -1,15 +1,15 @@
 name = "mms-uproot"
-filename = "mms-uproot-1.1.0.jar"
+filename = "mms-uproot-1.1.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-uproot/releases/download/v1.1.0/mms-uproot-1.1.0.jar"
+url = "https://github.com/mudbourn/mms-uproot/releases/download/v1.1.1/mms-uproot-1.1.1.jar"
 hash-format = "sha256"
-hash = "552a4c65c22b261bffdb8b45a077380241a91d59764c80b348de607215713b74"
+hash = "d83089620b654394fd579a805c3fc67f1969cf212206efa9828b118271ee68fb"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-uproot"
-tag = "v1.1.0"
+tag = "v1.1.1"
