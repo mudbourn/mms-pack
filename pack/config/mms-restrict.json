@@ -211,6 +211,19 @@
             "reason": "duplicates existing weapons"
         },
         {
+            "name": "bard-rapiers",
+            "match": [
+                "bards_rpg:*_rapier",
+                "bards_rpg:unique_rapier_*"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "our own rapiers carry the bard role"
+        },
+        {
             "name": "absent-mod-staves",
             "match": [
                 "paladins:ruby_holy_staff",
