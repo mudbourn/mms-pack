@@ -1,15 +1,15 @@
 name = "mms-render-common"
-filename = "mms-render-common-0.2.6.jar"
+filename = "mms-render-common-0.2.7.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-render-common/releases/download/v0.2.6/mms-render-common-0.2.6.jar"
+url = "https://github.com/mudbourn/mms-render-common/releases/download/v0.2.7/mms-render-common-0.2.7.jar"
 hash-format = "sha256"
-hash = "0c1aa6290289e69de9f8823ee8e42e01a804cdbdaa573d3c87c5f2144518a19f"
+hash = "41de170d43d8efa3c278210da0d4e28eba6158cfa64d065c5284c7ed283e626a"
 
 [update]
 [update.github]
 branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-render-common"
-tag = "v0.2.6"
+tag = "v0.2.7"
