@@ -20,6 +20,11 @@
       "mms_origins:no_projectile_divergence": true,
       "mms_origins:less_bow_slowdown": true
     },
+    "mms_origins:mage": {
+      "enabled": true,
+      "mms_origins:more_spell_power": true,
+      "mms_origins:more_spell_haste": true
+    },
     "mms_origins:astraea_wings": {
       "enabled": true
     },

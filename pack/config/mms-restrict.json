@@ -211,9 +211,27 @@
             "reason": "duplicates existing weapons"
         },
         {
-            "name": "bard-rapiers",
+            "name": "weaponsexpanded-rapiers",
             "match": [
-                "bards_rpg:*_rapier",
+                "weaponsexpanded:*_rapier"
+            ],
+            "layers": [
+                "obtain",
+                "hide",
+                "sweep"
+            ],
+            "reason": "the Bard rapiers replace them"
+        },
+        {
+            "name": "extra-bard-rapiers",
+            "match": [
+                "bards_rpg:ruby_rapier",
+                "bards_rpg:aeternium_rapier",
+                "bards_rpg:aether_rapier",
+                "bards_rpg:elder_guardian_rapier",
+                "bards_rpg:ender_dragon_rapier",
+                "bards_rpg:glacial_rapier",
+                "bards_rpg:wither_rapier",
                 "bards_rpg:unique_rapier_*"
             ],
             "layers": [
@@ -221,7 +239,7 @@
                 "hide",
                 "sweep"
             ],
-            "reason": "our own rapiers carry the bard role"
+            "reason": "outside the bard's own rapier tiers"
         },
         {
             "name": "absent-mod-staves",
@@ -231,7 +249,11 @@
                 "wizards:aether_wizard_staff",
                 "wizards:staff_crystal_arcane",
                 "wizards:staff_ruby_fire",
-                "wizards:staff_smaragdant_frost"
+                "wizards:staff_smaragdant_frost",
+                "elemental_wizards_rpg:staff_ruby_terra",
+                "elemental_wizards_rpg:staff_crystal_aqua",
+                "elemental_wizards_rpg:staff_aeternium_wind",
+                "elemental_wizards_rpg:staff_aether"
             ],
             "layers": [
                 "obtain",
@@ -317,12 +339,16 @@
                 "paladins:*_from_smelting_*",
                 "paladins:*_from_blasting_*",
                 "wizards:*_from_smelting_*",
-                "wizards:*_from_blasting_*"
+                "wizards:*_from_blasting_*",
+                "elemental_wizards_rpg:*_from_smelting_*",
+                "elemental_wizards_rpg:*_from_blasting_*",
+                "bards_rpg:*_from_smelting_*",
+                "bards_rpg:*_from_blasting_*"
             ],
             "layers": [
                 "obtain"
             ],
-            "reason": "Paladins and Wizards gear does not smelt back into materials, like Aerial Hell gear"
+            "reason": "Paladins, Wizards, Elemental Wizards and Bard gear does not smelt back into materials, like Aerial Hell gear"
         },
         {
             "name": "ddd-no-natural-gen",

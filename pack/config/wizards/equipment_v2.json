@@ -5,7 +5,17 @@
       "attack_speed": -2.4,
       "attributes": [
         {
+          "attribute": "spell_power:arcane",
+          "value": 3.0,
+          "operation": "ADD_VALUE"
+        },
+        {
           "attribute": "spell_power:fire",
+          "value": 3.0,
+          "operation": "ADD_VALUE"
+        },
+        {
+          "attribute": "spell_power:frost",
           "value": 3.0,
           "operation": "ADD_VALUE"
         }
@@ -186,6 +196,21 @@
             "attribute": "spell_power:frost",
             "value": 0.2,
             "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:water",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:earth",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:air",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
           }
         ]
       },
@@ -204,6 +229,21 @@
           },
           {
             "attribute": "spell_power:frost",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:water",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:earth",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:air",
             "value": 0.2,
             "operation": "ADD_MULTIPLIED_BASE"
           }
@@ -226,6 +266,21 @@
             "attribute": "spell_power:frost",
             "value": 0.2,
             "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:water",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:earth",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:air",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
           }
         ]
       },
@@ -244,6 +299,21 @@
           },
           {
             "attribute": "spell_power:frost",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:water",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:earth",
+            "value": 0.2,
+            "operation": "ADD_MULTIPLIED_BASE"
+          },
+          {
+            "attribute": "spell_power:air",
             "value": 0.2,
             "operation": "ADD_MULTIPLIED_BASE"
           }
