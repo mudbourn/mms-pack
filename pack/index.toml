@@ -3079,7 +3079,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "8fb1e2159c7b2cd48f5e3dc34479f826af8518f603173bd8b64a02aa6a014fc2"
+hash = "fd442cea7697464334db1ca3e52a50991fa1897d20f2f4e4f50ad42ed100ffde"
 metafile = true
 
 [[files]]
@@ -3104,7 +3104,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "399eccf2ff348bdae35ceaf584e2b4f8226da60e85705bed60c4732697aefc57"
+hash = "6b0d54dc5ead2c68b964d362547b362a8920a4b6065579990dab778eb0600e08"
 metafile = true
 
 [[files]]
@@ -3149,7 +3149,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "8360c291e2b979e5e1dd1462108efcd6822f22b47880f552365f79115f7fb06c"
+hash = "bf4adadac422a1191a37b32ada2364a421ae528f0d8545727d3949e784c6c357"
 metafile = true
 
 [[files]]
