@@ -1,11 +1,11 @@
 version:5023
 ao:true
-biomeBlendRadius:7
+biomeBlendRadius:0
 chunkSectionFadeInTime:0.0
 cutoutLeaves:true
 enableVsync:false
 entityDistanceScaling:1.25
-entityShadows:true
+entityShadows:false
 forceUnicodeFont:false
 japaneseGlyphVariants:false
 fov:0.375
@@ -27,13 +27,13 @@ textureFiltering:2
 maxFps:90
 improvedTransparency:false
 inactivityFpsLimit:"afk"
-mipmapLevels:4
+mipmapLevels:0
 narrator:0
-particles:1
+particles:2
 reducedDebugInfo:false
 renderClouds:"true"
 cloudRange:128
-renderDistance:12
+renderDistance:8
 simulationDistance:6
 screenEffectScale:1.0
 soundDevice:""
@@ -66,7 +66,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["file/toheee1234\u0027s Better Combat Animations.zip","file/Better-Leaves-9.5.zip","continuity:glass_pane_culling_fix","controlify:legacy_console","vanilla"]
+resourcePacks:["continuity:glass_pane_culling_fix","controlify:legacy_console","vanilla"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -108,7 +108,7 @@ saveChatDrafts:true
 panoramaScrollSpeed:1.0
 telemetryOptInExtra:false
 onboardAccessibility:false
-menuBackgroundBlurriness:5
+menuBackgroundBlurriness:0
 startedCleanly:true
 musicToast:"pause_and_toast"
 musicFrequency:"FREQUENT"

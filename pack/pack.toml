@@ -1,4 +1,4 @@
-name = "MMS Live"
+name = "MMS Live Octane"
 author = "eli3"
 version = "3.1.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fbe7b28f111f8828f323977dae1d4cc4e07edd304c5d5f83d8c34d9961cffb8a"
+hash = "899eea674bd659545861eb9bf6d09815fbc3d9f816a4cf4a400106c066d02d28"
 
 [versions]
 fabric = "0.20.1"
