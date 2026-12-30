@@ -1,15 +1,15 @@
 name = "mms-origins"
-filename = "mms-origins-2.2.2.jar"
+filename = "mms-origins-2.2.3.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-origins/releases/download/v2.2.2/mms-origins-2.2.2.jar"
+url = "https://github.com/mudbourn/mms-origins/releases/download/v2.2.3/mms-origins-2.2.3.jar"
 hash-format = "sha256"
-hash = "a75c8b1a359a59e84f716ba7e4133c78856d061e412ea298ab81f766f9d3c5b3"
+hash = "bd3230af2e02368a86b8d6b7be7b6b22ea7836e2f09b7e211250de8f139c0cc9"
 
 [update]
 [update.github]
 branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-origins"
-tag = "v2.2.2"
+tag = "v2.2.3"

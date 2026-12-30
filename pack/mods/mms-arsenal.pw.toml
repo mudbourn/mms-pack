@@ -1,15 +1,15 @@
 name = "mms-arsenal"
-filename = "mms-arsenal-0.4.4.jar"
+filename = "mms-arsenal-0.4.5.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mudbourn/mms-arsenal/releases/download/v0.4.4/mms-arsenal-0.4.4.jar"
+url = "https://github.com/mudbourn/mms-arsenal/releases/download/v0.4.5/mms-arsenal-0.4.5.jar"
 hash-format = "sha256"
-hash = "1bdabe8509b12e8d0e11adb21ee533e9516c14a20ed8fbf332d17785267bda3b"
+hash = "0712c750977bb7a6e7c1150eb07fc5251f81c03bf8ca09224dcf69595619f6fc"
 
 [update]
 [update.github]
 branch = "port/26.3"
 regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
 slug = "mudbourn/mms-arsenal"
-tag = "v0.4.4"
+tag = "v0.4.5"

@@ -997,6 +997,10 @@ file = "config/eastersdelight.json"
 hash = "8b4f52db359a91c325e11995ca04bfe229b4d3e39797a29dad6dbb98488c2fb7"
 
 [[files]]
+file = "config/elemental_wizards_rpg/equipment_v1.json"
+hash = "ab569ecb308552bba590413d127e618c9835e0521c6959d559e0074ec0805d7a"
+
+[[files]]
 file = "config/emf_compat.json"
 hash = "6cf273cc8acf37b68944b938c66b5dea4be72efb77d1ec8a1269ea4a3a3cf5f0"
 
@@ -1524,7 +1528,7 @@ hash = "62e27d531ebb30645777bbd7804645b6c27255c6959df1a9458b9f80364282a1"
 
 [[files]]
 file = "config/mms-restrict.json"
-hash = "d511ca32dff2cb72176952014cc945dbdb2c3648ea242ca2a1534711dfc0206d"
+hash = "faae55b353e21b05662d0ddb740760915573f685fe1aea855e06bc98f2493102"
 
 [[files]]
 file = "config/mms_arsenal.json"
@@ -1711,7 +1715,7 @@ hash = "5330f34f2d24da673e8d0a24a2fddf3b6633649daab6c7a676e49cd29695de1a"
 
 [[files]]
 file = "config/origins_server.json"
-hash = "8294d1d6747302aaf5cb5a6f4bc137b9afdc732c8145568c8af182803823f026"
+hash = "405351aa7d98771cc1c4fcfff4b5b5cd38323932a539d7810341b45f4fea3a43"
 
 [[files]]
 file = "config/packetfixer.properties"
@@ -2283,7 +2287,7 @@ hash = "f7f87baeb823a0896dea5cf9d36ab40daa1459e309f3c3956e5b38551e2250e4"
 
 [[files]]
 file = "config/wizards/equipment_v2.json"
-hash = "ecca3e91dd3eba89a4e02f29bfd9f4cef13a1bb3761e2a09e3c4756c3ded3139"
+hash = "08861af1d6752a7f2dee3beaf9641cf25d21edac2cce8cf5ea89b93b222bcfda"
 
 [[files]]
 file = "config/wizards/summoned_entities.json"
@@ -3069,17 +3073,17 @@ metafile = true
 
 [[files]]
 file = "mods/mms-arsenal.pw.toml"
-hash = "7c6759f66221754d14622b8eb60bdc449b7e91c1bbd8eb648ea79d20446e803e"
+hash = "55b895fb95a6d35082150b5c788abb2c6132342908f7c9bb3c476db65d659d4d"
 metafile = true
 
 [[files]]
 file = "mods/mms-combat.pw.toml"
-hash = "93447135ad7938b765b8399f86662c8de07555d66eb6ff1a2db41137be2b3ef9"
+hash = "173a4a6f4f535fce19b6f5a5b437080dfb3a0fbcbabe687b51577a5e1efd676d"
 metafile = true
 
 [[files]]
 file = "mods/mms-dungeons.pw.toml"
-hash = "fd442cea7697464334db1ca3e52a50991fa1897d20f2f4e4f50ad42ed100ffde"
+hash = "35d9d732bbed4095e32371a628f951f876d524567dadc97943c15928b6678162"
 metafile = true
 
 [[files]]
@@ -3089,12 +3093,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-gameplay.pw.toml"
-hash = "cb0dfc49dc20df91e6cfcc90498ddcece35ba03895967a57602dcd4eef440a0b"
+hash = "8b1470e0b4bece7c823d75bfdd249801b921b4516362f0ab755473a955437685"
 metafile = true
 
 [[files]]
 file = "mods/mms-jobs.pw.toml"
-hash = "b4b7470f0019b5bf2aba50228c33d365e934d050e8c060af1244f4b8c931b8b2"
+hash = "ccb70210d3b63cd474e3f85f5ea573eae0b8071dd10caef4108a2aa16422c120"
 metafile = true
 
 [[files]]
@@ -3104,12 +3108,12 @@ metafile = true
 
 [[files]]
 file = "mods/mms-mod-compat-support.pw.toml"
-hash = "6b0d54dc5ead2c68b964d362547b362a8920a4b6065579990dab778eb0600e08"
+hash = "6e1971a74fb169d6ecfc30ddfc47e0b0e9bb0d15e96f029ebba1c69f538ccd71"
 metafile = true
 
 [[files]]
 file = "mods/mms-origins.pw.toml"
-hash = "22c2719a4e3da3ddcec6ced9778696e7c2596384ddff4e05d3e66a312f5bfa5a"
+hash = "70c723123e7d46ca271d4fcad0b28123052dbe68c5f8e370f3183eac0c5fb1c4"
 metafile = true
 
 [[files]]
@@ -3139,7 +3143,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-uproot.pw.toml"
-hash = "2bbf72f2fc9f64217fefc88f8fa28c94fb902e9620f076c9e38c55cb4e6eeac9"
+hash = "cf13d0efe3d0055730d3117c0486699c19386625cd5b3c490fbb96c6a38fda79"
 metafile = true
 
 [[files]]
@@ -3149,7 +3153,7 @@ metafile = true
 
 [[files]]
 file = "mods/mms-weapons.pw.toml"
-hash = "bf4adadac422a1191a37b32ada2364a421ae528f0d8545727d3949e784c6c357"
+hash = "a59f60747c18476104a162596c60b26641fcec6acecf798d60dfc7320a872a23"
 metafile = true
 
 [[files]]
