@@ -1,5 +1,6 @@
 import groovy.json.JsonSlurper
 import java.nio.file.Files
+import java.nio.file.StandardCopyOption
 import java.util.zip.ZipFile
 
 def devSiblingRoot = providers.gradleProperty("mmsSiblingRoot").getOrElse("..")
@@ -114,7 +115,12 @@ tasks.register("syncDevMods") {
                 }
                 def source = newestBuild(jar)
                 def link = new File(folder, source.name)
-                if (!link.exists()) {
+                if (!link.exists() && source != jar) {
+                    Files.copy(
+                        source.toPath(),
+                        link.toPath()
+                    )
+                } else if (!link.exists()) {
                     Files.createSymbolicLink(
                         link.toPath(),
                         source.toPath()
@@ -122,23 +128,26 @@ tasks.register("syncDevMods") {
                 }
             }
         }
-        def instanceConfig = new File(devInstance, "config")
+        def configSources = [
+            new File(devInstance, "config"),
+            file("${devSiblingRoot}/mms-pack/pack/config")
+        ]
         def ownConfig = { String path ->
             def name = path.tokenize("/").first().replace("-", "_").replaceFirst(/\.[^.]*$/, "")
             return name == ownId.replace("-", "_") || name.startsWith("${ownId.replace("-", "_")}_")
         }
-        if (instanceConfig.isDirectory()) {
-            instanceConfig.eachFileRecurse { source ->
-                def path = instanceConfig.toPath().relativize(source.toPath()).toString()
+        configSources.findAll { it.isDirectory() }.each { configSource ->
+            configSource.eachFileRecurse { source ->
+                def path = configSource.toPath().relativize(source.toPath()).toString()
                 def target = new File(runConfig, path)
-                if (source.isDirectory()) {
-                    target.mkdirs()
-                } else if (source.name != ".DS_Store" && (!target.exists() || !ownConfig(path))) {
-                    target.delete()
+                def newer = !target.exists() || (!ownConfig(path) && source.lastModified() > target.lastModified())
+                if (source.isFile() && source.name != ".DS_Store" && newer) {
                     target.parentFile.mkdirs()
                     Files.copy(
                         source.toPath(),
-                        target.toPath()
+                        target.toPath(),
+                        StandardCopyOption.REPLACE_EXISTING,
+                        StandardCopyOption.COPY_ATTRIBUTES
                     )
                 }
             }
